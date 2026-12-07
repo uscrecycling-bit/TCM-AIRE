@@ -1,0 +1,19 @@
+# 多 Agent 角色与权限（与 AGENTS.md 保持一致）
+roles:
+  architect:  { paths: [docs/architecture, src/tcm_aire/common], may_review: true }
+  data:       { paths: [src/tcm_aire/knowledge, src/tcm_aire/privacy, database, data], may_review: true }
+  algorithm:  { paths: [src/tcm_aire/math, src/tcm_aire/syndrome, src/tcm_aire/pathogenesis, src/tcm_aire/formula], may_review: true }
+  safety:     { paths: [src/tcm_aire/safety], may_review: true, requires_human_cosign: true }
+  validation: { paths: [src/tcm_aire/validation, reports], may_review: true }
+  evolution:  { paths: [src/tcm_aire/evolution, src/tcm_aire/research], may_review: false }
+  reviewer:   { paths: [], may_review: true, may_commit: false }
+
+rules:
+  four_eyes: true                 # 作者与审核者不得相同
+  human_required_paths:           # 需人类维护者批准
+    - src/tcm_aire/safety
+    - src/tcm_aire/governance
+    - src/tcm_aire/privacy
+    - .github/workflows
+    - database/schema
+  agents_may_approve_clinical: false

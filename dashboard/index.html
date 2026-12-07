@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TCM-AIRE 研究看板</title>
+<style>
+:root{--bg:#f7f6f2;--fg:#1d2321;--mut:#6b726f;--card:#fff;--line:#e4e2dc;--ok:#2f7d5b;--fail:#b4442f;--acc:#7a5c2e}
+@media (prefers-color-scheme:dark){:root{--bg:#151816;--fg:#e8e6e1;--mut:#9aa19d;--card:#1e2220;--line:#2d322f}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 -apple-system,"PingFang SC","Noto Sans SC",sans-serif;background:var(--bg);color:var(--fg)}
+header{padding:28px 20px 8px;max-width:1100px;margin:auto}h1{margin:0;font-size:24px}h1 small{color:var(--acc);font-weight:500;margin-left:8px}
+.banner{max-width:1100px;margin:12px auto;padding:10px 20px;border-left:4px solid var(--fail);background:var(--card)}
+main{max-width:1100px;margin:auto;padding:0 20px 40px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}h2{font-size:17px;margin:28px 0 10px}h3{margin:0;font-size:15px;display:flex;justify-content:space-between}
+.muted{color:var(--mut);font-size:13px;margin:4px 0}ul{list-style:none;padding:0;margin:8px 0 0}li{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:4px 0;font-size:13px}
+.ok{color:var(--ok)}.fail{color:var(--fail)}.dots{display:flex;gap:3px;flex-wrap:wrap}.dots i{width:9px;height:9px;border-radius:2px;background:var(--ok)}.dots i.fail{background:var(--fail)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}td,th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mut);font-weight:500}
+.st{padding:1px 8px;border-radius:10px;font-size:12px;border:1px solid var(--line)}.st.validated_research{color:var(--ok)}.st.rolled_back,.st.deprecated{color:var(--mut)}
+</style></head><body>
+<header><h1>TCM-AIRE<small>中医自主智能研究与治疗辅助引擎 · 研究看板</small></h1><p class="muted">更新于 2026-12-07 22:53 UTC</p></header>
+<div class="banner">研究用途，不构成诊疗建议。未经独立医学验证的模型禁止用于临床治疗。</div>
+<main>
+<h2>自动研究任务</h2><div class="grid"><section class='card'><h3>每日研究</h3><p class='muted'>尚无运行记录</p></section><section class='card'><h3>每周研究</h3><p class='muted'>尚无运行记录</p></section><section class='card'><h3>每月研究</h3><p class='muted'>尚无运行记录</p></section></div>
+<h2>模型注册表</h2><table><tr><th>模型</th><th>版本</th><th>模块</th><th>状态</th><th>生效</th></tr><tr><td colspan='5' class='muted'>尚无注册模型</td></tr></table>
+<h2>模块</h2><table><tr><th>#</th><th>模块</th><th>包</th><th>版本</th></tr><tr><td>M1</td><td>中医知识数据库</td><td><code>knowledge</code></td><td>framework</td></tr><tr><td>M2</td><td>中医数学研究库</td><td><code>math</code></td><td>framework</td></tr><tr><td>M3</td><td>辨证推理模型</td><td><code>syndrome</code></td><td>0.1.0</td></tr><tr><td>M4</td><td>病机演变模型</td><td><code>pathogenesis</code></td><td>0.1.0</td></tr><tr><td>M5</td><td>中药与方剂研究模型</td><td><code>formula</code></td><td>0.1.0</td></tr><tr><td>M6</td><td>现代医学与医疗安全模型</td><td><code>safety</code></td><td>0.1.0</td></tr><tr><td>M7</td><td>临床疗效验证引擎</td><td><code>validation</code></td><td>0.1.0</td></tr><tr><td>M8</td><td>自主学习与进化引擎</td><td><code>evolution</code></td><td>framework</td></tr></table>
+</main></body></html>

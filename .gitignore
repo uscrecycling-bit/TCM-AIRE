@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# 本地数据与密钥：永不提交
+.env
+*.key
+secrets/
+raw_data/
+private/
+*.sqlite
+!database/registry.sqlite

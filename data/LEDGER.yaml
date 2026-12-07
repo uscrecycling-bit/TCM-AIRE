@@ -1,0 +1,23 @@
+# 数据授权台账：data/ 下每个文件都必须在 files 中登记，否则 CI 失败。
+licenses:
+  public-domain:
+    name: Public Domain
+    allows_redistribution: true
+  CC0-1.0:
+    name: Creative Commons Zero 1.0
+    url: https://creativecommons.org/publicdomain/zero/1.0/
+    allows_redistribution: true
+  CC-BY-4.0:
+    name: Creative Commons Attribution 4.0
+    url: https://creativecommons.org/licenses/by/4.0/
+    allows_redistribution: true
+  synthetic:
+    name: 本项目生成的合成数据
+    allows_redistribution: true
+
+files: {}
+#  示例：
+#  classics/shanghanlun.jsonl:
+#    title: 伤寒论（宋本，公有领域底本）
+#    source_id: shanghanlun-song-edition
+#    license_id: public-domain

@@ -1,0 +1,21 @@
+name: Research · Weekly
+
+on:
+  schedule:
+    - cron: "43 20 * * 0"   # 每周日 UTC 20:43
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: research-weekly
+  cancel-in-progress: false
+
+jobs:
+  run:
+    uses: ./.github/workflows/_research.yml
+    with:
+      cadence: weekly

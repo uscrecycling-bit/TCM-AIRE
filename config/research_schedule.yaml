@@ -1,0 +1,25 @@
+# 自动研究任务计划。任务名对应 src/tcm_aire/research/tasks.py 中的 TASKS；
+# 未实现的任务以骨架形式运行并在报告中标注。
+
+daily:
+  - math_regression          # 数学库数值回归
+  - schema_check             # 数据库结构自检
+  - phi_scan                 # 数据目录隐私扫描
+  - literature_collect       # 公开文献增量采集（V1.1：PubMed/CNKI 开放元数据）
+  - knowledge_consistency    # 知识库一致性：孤立术语、缺失出处
+
+weekly:
+  - math_regression
+  - schema_check
+  - phi_scan
+  - syndrome_retrain_research   # 辨证模型重训练（仅研究态）
+  - baseline_comparison         # 与基线对照
+  - safety_rule_regression      # 安全规则全量回归
+
+monthly:
+  - math_regression
+  - schema_check
+  - phi_scan
+  - full_validation             # M7 全量验证
+  - drift_analysis              # 数据与性能漂移
+  - upgrade_proposal            # M8 生成升级提案（自动开 PR，人工审核）

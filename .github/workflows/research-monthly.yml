@@ -1,0 +1,21 @@
+name: Research · Monthly
+
+on:
+  schedule:
+    - cron: "29 21 1 * *"   # 每月 1 日 UTC 21:29
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: research-monthly
+  cancel-in-progress: false
+
+jobs:
+  run:
+    uses: ./.github/workflows/_research.yml
+    with:
+      cadence: monthly

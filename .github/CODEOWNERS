@@ -1,0 +1,9 @@
+# 将 @OWNER 替换为你的 GitHub 用户名或团队（例如 @your-name 或 @org/medical-safety）。
+*                               @OWNER
+/src/tcm_aire/safety/           @OWNER
+/src/tcm_aire/governance/       @OWNER
+/src/tcm_aire/privacy/          @OWNER
+/.github/workflows/             @OWNER
+/database/schema/               @OWNER
+/tests/test_release_gate.py     @OWNER
+/tests/test_safety.py           @OWNER

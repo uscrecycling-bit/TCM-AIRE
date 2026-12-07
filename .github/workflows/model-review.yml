@@ -1,0 +1,73 @@
+# 模型晋级 / 回滚。必须手动触发，并经 GitHub Environment "model-review" 的人工审批。
+# 本工作流不能把模型推进到 clinical_* 状态：release_gate 会拒绝 automation 身份，
+# scripts/check_workflows.py 也会在 CI 中拦截任何此类写法。
+name: Model Review
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "promote 或 rollback"
+        required: true
+        type: choice
+        options: [promote, rollback]
+      model_id:
+        required: true
+        type: string
+      version:
+        description: "promote 时必填"
+        required: false
+        type: string
+      to_status:
+        description: "promote 目标状态（仅 research / validated_research）"
+        required: false
+        type: choice
+        options: [research, validated_research]
+      reason:
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    environment: model-review   # 在仓库 Settings → Environments 配置必需审核人
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]"
+      - name: Full test suite must pass
+        run: pytest -q
+      - name: Apply decision via release gate
+        # 输入经环境变量传递，避免脚本注入
+        env:
+          ACTOR: ${{ github.actor }}
+          IN_ACTION: ${{ inputs.action }}
+          IN_MODEL: ${{ inputs.model_id }}
+          IN_VERSION: ${{ inputs.version }}
+          IN_STATUS: ${{ inputs.to_status }}
+          IN_REASON: ${{ inputs.reason }}
+        run: >
+          python scripts/model_review.py
+          --action "$IN_ACTION" --model-id "$IN_MODEL" --version "$IN_VERSION"
+          --to-status "$IN_STATUS" --reason "$IN_REASON" --actor "$ACTOR"
+      - name: Submit registry change as PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IN_ACTION: ${{ inputs.action }}
+          IN_MODEL: ${{ inputs.model_id }}
+        run: |
+          BR="review/${IN_MODEL//[^A-Za-z0-9._-]/_}/$(date -u +%Y%m%d-%H%M)"
+          git config user.name  "tcm-aire-bot"
+          git config user.email "tcm-aire-bot@users.noreply.github.com"
+          git checkout -b "$BR"
+          git add database/registry.sqlite
+          git commit -m "model(governance): $IN_ACTION $IN_MODEL"
+          git push origin "$BR"
+          gh pr create --base main --head "$BR" --title "[review] $IN_ACTION $IN_MODEL" \
+            --body "由 Model Review 工作流生成，已通过 release gate 与环境人工审批。"
