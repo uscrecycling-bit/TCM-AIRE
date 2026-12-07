@@ -60,3 +60,7 @@ def test_phi_scanner_detects():
     kinds = {h[1] for h in hits}
     assert {"patient_name_field", "cn_mobile", "cn_id_card"} <= kinds
     assert scan_text("舌淡红，苔薄白，脉浮紧") == []
+
+
+def test_phi_scanner_ignores_hashes():
+    assert scan_text("commit c0c971c50fe16271a28f65bd19658936627d6de1") == []

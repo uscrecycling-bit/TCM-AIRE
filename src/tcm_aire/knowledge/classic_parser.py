@@ -1,0 +1,238 @@
+"""经典条文解析器（V1.1：《伤寒论》宋本）。
+
+纯函数，不做 I/O，便于测试。输入是已加句读的条文原文（繁体），输出结构化的
+方剂、药物剂量、方证关系、症状与脉象。所有抽取结果都是**自动抽取，需专家复核**。
+
+剂量只保留原文（如“三兩”“十八銖”），不做现代克数折算：汉代度量衡折算存在学术争议
+（1 两约合 15.6 g 与约合 3 g 等不同主张），折算须由专家另行标注依据。
+"""
+
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+
+NUMERALS = "一二三四五六七八九十百半"
+UNITS = ("方寸匕", "錢匕", "兩", "銖", "斤", "升", "合", "枚", "個", "箇", "分", "尺", "把", "株", "莖", "雞子大", "斗")
+# 名称中自带数字的药物，避免被当成剂量切开
+HERBS_WITH_NUMERALS = ("五味子", "太一禹餘糧")
+# 字形规范化（OpenCC 输出中的异体字 → 常用繁体）
+CHAR_NORMALIZE = str.maketrans({"眞": "真", "呉": "吳", "鷄": "雞", "衞": "衛", "竜": "龍", "倶": "俱", "沈": "沉"})
+
+FORMULA_SUFFIX = ("湯", "散", "丸")
+RELATION_PREFIXES = (  # 长的在前；值为规范化的方证关系
+    ("不可與", "不可與"), ("不可服", "不可與"), ("不中與", "不可與"),
+    ("可與", "可與"), ("宜服", "宜"), ("宜", "宜"), ("先與", "與"), ("更與", "與"), ("復與", "與"),
+    ("當與", "與"), ("與", "與"), ("可服", "可與"), ("服", "與"), ("屬", "屬"), ("後以", "與"), ("當以", "與"),
+    ("以", "與"),
+)
+PUNCT = "、。；，：！？"
+PULSE_CHARS = "浮沉遲數緩緊弦滑澀濇細微洪大弱實虛促結代長短芤動伏散小"
+
+
+@dataclass(frozen=True)
+class HerbDose:
+    herb: str
+    amount_text: str          # 原文剂量，如“三兩”“一兩六銖”；空字符串表示原文未写
+    processing: str = ""      # 炮制/修治，如“去皮”“炙”
+
+    @property
+    def raw(self) -> str:
+        return f"{self.herb}{self.amount_text}" + (f"（{self.processing}）" if self.processing else "")
+
+
+@dataclass
+class FormulaBlock:
+    name: str
+    herbs: list[HerbDose]
+    preparation: str          # “右N味……”煎服法原文
+    name_method: str          # 'heading' | 'inferred_last_mentioned'
+
+
+@dataclass
+class FormulaMention:
+    name: str
+    relation: str             # 主之 | 宜 | 與 | 可與 | 不可與 | 屬 | 提及
+    negated: bool = False
+
+
+@dataclass
+class ClauseParse:
+    text: str                 # 条文正文（不含方药）
+    formulas: list[FormulaBlock] = field(default_factory=list)
+    mentions: list[FormulaMention] = field(default_factory=list)
+
+
+def _clean(s: str) -> str:
+    return s.strip().rstrip("。").strip()
+
+
+def parse_herb_line(line: str) -> list[HerbDose]:
+    """解析药物行：以全角空格分隔，支持“各三兩”共用剂量。"""
+    tokens = [t for t in re.split(r"[　\s]+", _clean(line)) if t]
+    out: list[HerbDose] = []
+    pending: list[tuple[str, str]] = []   # (药名, 本药自己的炮制)，剂量待后面的“各”给出
+    for tok in tokens:
+        procs = re.findall(r"（([^）]*)）", tok)
+        processing = "、".join(procs)
+        tok = re.sub(r"（[^）]*）", "", tok)
+        shared = re.match(rf"^(.+?)各((?:[{NUMERALS}]+|等).*)$", tok)
+        if shared:
+            # 共用剂量；炮制只属于各自的药，不向前传播
+            out += [HerbDose(n, "各" + shared.group(2), p) for n, p in pending]
+            out.append(HerbDose(shared.group(1), "各" + shared.group(2), processing))
+            pending = []
+            continue
+        name, amount = _split_name_amount(tok)
+        if not amount:
+            pending.append((name, processing))
+            continue
+        out += [HerbDose(n, "", p) for n, p in pending]
+        pending = []
+        out.append(HerbDose(name, amount, processing))
+    out += [HerbDose(n, "", p) for n, p in pending]
+    return out
+
+
+def _split_name_amount(tok: str) -> tuple[str, str]:
+    for special in HERBS_WITH_NUMERALS:
+        if tok.startswith(special):
+            return special, tok[len(special):]
+    m = re.search(r"如.+大$", tok)
+    if m and m.start() > 0:                     # 石膏如雞子大
+        return tok[: m.start()], tok[m.start():]
+    m = re.search(rf"[{NUMERALS}]", tok[1:])    # 从第 2 字起找数字，避免“半夏”的“半”
+    if not m:
+        return tok, ""
+    start = m.start() + 1
+    name, amount = tok[:start], tok[start:]
+    for size in ("大者", "小者"):              # 附子大者一枚 → 附子 / 大者一枚
+        if name.endswith(size) and len(name) > len(size):
+            name, amount = name[: -len(size)], size + amount
+    if not any(u in amount for u in UNITS):
+        return tok, ""
+    return name, amount
+
+
+HAN = r"一-鿿"
+NAME_TAILS = r"主之|下之|小和之|微發汗|發汗|攻之|和之"
+
+
+def _formula_names_in(text: str, known: frozenset[str] = frozenset()) -> list[FormulaMention]:
+    """从条文正文中找出方名及其方证关系（按出现顺序）。
+
+    known：已知方名集合（全书“××方”标题与核对清单）。若候选串以某个已知方名结尾，
+    取最长的已知方名，以去掉混入的叙述文字。
+    """
+    out: list[FormulaMention] = []
+    for seg in re.split(rf"[{PUNCT}]", text):
+        seg = re.sub(r"（[^）]*）", "", seg).strip()
+        m = (re.search(rf"([{HAN}]{{1,16}}?(?:湯|散|丸|蜜煎導))(主之|下之|方)?$", seg)
+             or re.search(rf"([{HAN}]{{1,16}}?(?:湯|散|丸))({NAME_TAILS})", seg))
+        if not m or seg[m.end(1):m.end(1) + 1] == "藥":
+            continue
+        name, tail = m.group(1), m.group(2) or ""
+        head = seg[: m.start()]
+        relation = "主之" if tail == "主之" else "提及"
+        for pre, rel in RELATION_PREFIXES:
+            if name.startswith(pre) and len(name) > len(pre) + 1:
+                name = name[len(pre):]
+                relation = relation if relation == "主之" else rel
+                break
+            if head.endswith(pre):
+                relation = relation if relation == "主之" else rel
+                break
+        if known:
+            hits = [k for k in known if name.endswith(k)]
+            if hits:
+                name = max(hits, key=len)
+        if tail and tail not in ("主之", "方") and relation == "提及":
+            relation = "與"
+        if len(name) < 2 or name in ("湯", "散", "丸"):
+            continue
+        out.append(FormulaMention(name, relation, relation == "不可與"))
+    return out
+
+
+def parse_clause(original: str, known: frozenset[str] = frozenset()) -> ClauseParse:
+    """original：某条“原文”部分（多段，空行分隔，繁体）。"""
+    original = original.translate(CHAR_NORMALIZE)
+    paras = [p.strip() for p in original.strip().split("\n\n") if p.strip()]
+    text_parts: list[str] = []
+    blocks: list[FormulaBlock] = []
+    i = 0
+    heading: str | None = None
+    while i < len(paras):
+        p = paras[i]
+        nxt = paras[i + 1] if i + 1 < len(paras) else ""
+        if re.fullmatch(r"[一-鿿]{2,14}方", p.rstrip("。")):
+            heading = p.rstrip("。")[:-1]
+            i += 1
+            continue
+        if nxt.startswith(("右", "上")) and "味" in nxt[:6]:
+            herbs = parse_herb_line(p)
+            shared = re.search(r"[右上][一二三四五六七八九十]+味、?(各[^、。]*?(?:分|兩|銖)|等分)", nxt)
+            if shared and all(not h.amount_text for h in herbs):   # 剂量写在煎服法中：“右四味、各十分”“右三味、等分”
+                herbs = [HerbDose(h.herb, shared.group(1), h.processing) for h in herbs]
+            blocks.append(FormulaBlock(heading or "", herbs, nxt, "heading" if heading else ""))
+            heading = None
+            i += 2
+            continue
+        if not blocks:
+            text_parts.append(p)
+        i += 1
+
+    text = "\n".join(text_parts)
+    mentions = _formula_names_in(text, known)
+    unnamed = [b for b in blocks if not b.name]
+    if unnamed and mentions:
+        # 没有标题的方块：依次取条文中最后提到的、尚未被命名的方名
+        named = {b.name for b in blocks if b.name}
+        candidates = [m.name for m in mentions if m.name not in named]
+        for b, name in zip(reversed(unnamed), reversed(candidates), strict=False):
+            b.name, b.name_method = name, "inferred_last_mentioned"
+    for b in blocks:
+        if not b.name_method:
+            b.name_method = "unresolved"
+    return ClauseParse(text, blocks, mentions)
+
+
+def extract_pulses(text: str) -> list[str]:
+    """脉象：把“脈浮緊”拆成 ['浮','緊']。"""
+    found: list[str] = []
+    for m in re.finditer(rf"脈(?:陰陽俱|陰陽|寸口|寸緩關|俱|皆)?([{PULSE_CHARS}]+)", text):
+        run = m.group(1)
+        j = 0
+        while j < len(run):
+            two = run[j:j + 2]
+            if two in ("洪大", "微細", "沉細"):
+                parts = [two] if two == "洪大" else list(two)
+                j += 2
+            else:
+                parts = [run[j]]
+                j += 1
+            for q in parts:
+                if q not in found:
+                    found.append(q)
+    return found
+
+
+def match_lexicon(text: str, lexicon: list[str]) -> list[str]:
+    """最长优先、不重叠的词表匹配。词表中显式列出否定形式（如“無汗”“不惡寒”），
+    以保证“不惡寒”不会被误抽为“惡寒”。"""
+    terms = sorted(set(lexicon), key=len, reverse=True)
+    taken = [False] * len(text)
+    hits: list[tuple[int, str]] = []
+    for t in terms:
+        start = 0
+        while (k := text.find(t, start)) != -1:
+            if not any(taken[k:k + len(t)]):
+                for x in range(k, k + len(t)):
+                    taken[x] = True
+                hits.append((k, t))
+            start = k + 1
+    seen: list[str] = []
+    for _, t in sorted(hits):
+        if t not in seen:
+            seen.append(t)
+    return seen
