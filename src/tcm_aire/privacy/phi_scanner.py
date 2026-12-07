@@ -11,15 +11,16 @@ import sys
 from pathlib import Path
 
 PATTERNS: dict[str, re.Pattern[str]] = {
-    "cn_id_card": re.compile(r"(?<!\d)[1-9]\d{5}(18|19|20)\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])\d{3}[\dXx](?!\d)"),
-    "cn_mobile": re.compile(r"(?<!\d)1[3-9]\d{9}(?!\d)"),
+    # 边界排除字母数字，避免把 git 哈希、UUID 中的数字串误判为证件号/手机号
+    "cn_id_card": re.compile(r"(?<![0-9A-Za-z])[1-9]\d{5}(18|19|20)\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])\d{3}[\dXx](?![0-9A-Za-z])"),
+    "cn_mobile": re.compile(r"(?<![0-9A-Za-z])1[3-9]\d{9}(?![0-9A-Za-z])"),
     "email": re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}"),
     "medical_record_no": re.compile(r"(病历号|住院号|门诊号|MRN)\s*[:：]?\s*[A-Za-z0-9-]{4,}"),
     "patient_name_field": re.compile(r"(患者姓名|病人姓名|patient[_ ]name)\s*[:：=]\s*\S+", re.I),
     "us_ssn": re.compile(r"(?<!\d)\d{3}-\d{2}-\d{4}(?!\d)"),
 }
 
-SCAN_SUFFIXES = {".py", ".md", ".txt", ".csv", ".json", ".yaml", ".yml", ".sql", ".tsv", ".html"}
+SCAN_SUFFIXES = {".py", ".md", ".txt", ".csv", ".json", ".jsonl", ".yaml", ".yml", ".sql", ".tsv", ".html"}
 SKIP_DIRS = {".git", ".venv", "venv", "node_modules", "__pycache__", ".pytest_cache"}
 ALLOW_MARK = "phi-scan: allow"
 # 允许出现在文档中的项目联系邮箱等

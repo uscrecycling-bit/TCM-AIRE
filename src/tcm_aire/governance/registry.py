@@ -10,19 +10,27 @@ from pathlib import Path
 
 from .release_gate import TransitionRequest, check_transition
 
-SCHEMA = Path(__file__).resolve().parents[3] / "database" / "schema" / "001_core.sql"
+SCHEMA_DIR = Path(__file__).resolve().parents[3] / "database" / "schema"
 
 
 def _now() -> str:
     return datetime.now(UTC).isoformat(timespec="seconds")
 
 
-def connect(path: str | Path = ":memory:", schema: Path = SCHEMA) -> sqlite3.Connection:
+def connect(path: str | Path = ":memory:", schema_dir: Path = SCHEMA_DIR) -> sqlite3.Connection:
+    """打开数据库，并按文件名顺序应用尚未执行的迁移（database/schema/NNN_*.sql）。"""
     con = sqlite3.connect(path)
     con.execute("PRAGMA foreign_keys = ON")
-    has = con.execute("SELECT 1 FROM sqlite_master WHERE name='model_registry'").fetchone()
-    if not has:
-        con.executescript(schema.read_text(encoding="utf-8"))
+    con.execute("CREATE TABLE IF NOT EXISTS schema_migration (name TEXT PRIMARY KEY, applied_at TEXT NOT NULL)")
+    done = {r[0] for r in con.execute("SELECT name FROM schema_migration")}
+    if not done and con.execute("SELECT 1 FROM sqlite_master WHERE name='model_registry'").fetchone():
+        done = {"001_core.sql"}  # V1.0 创建、尚无迁移记录的旧库
+        con.execute("INSERT INTO schema_migration VALUES (?, ?)", ("001_core.sql", _now()))
+    for f in sorted(schema_dir.glob("[0-9][0-9][0-9]_*.sql")):
+        if f.name not in done:
+            con.executescript(f.read_text(encoding="utf-8"))
+            con.execute("INSERT INTO schema_migration VALUES (?, ?)", (f.name, _now()))
+    con.commit()
     return con
 
 

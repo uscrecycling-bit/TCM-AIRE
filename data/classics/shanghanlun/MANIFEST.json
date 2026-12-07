@@ -1,0 +1,35 @@
+{
+  "dataset": "傷寒論（宋本·趙開美翻刻本系統）結構化數據 V1.1",
+  "generated_at": "2026-12-07T23:14:25+00:00",
+  "source": {
+    "repo": "https://github.com/medicalcloud/shokanron",
+    "commit": "c0c971c50fe16271a28f65bd19658936627d6de1",
+    "attribution": "傷寒論（宋本）原文・注・現代語訳（Hideaki Takata） https://github.com/medicalcloud/shokanron"
+  },
+  "license": "CC BY-SA 4.0（派生數據）；古籍原文為公有領域",
+  "conversion": "OpenCC jp2t（日本新字體→繁體）、t2s（繁體→簡體）",
+  "counts": {
+    "clauses": 398,
+    "formulas": 113,
+    "herbs": 85,
+    "clauses_with_symptoms": 321,
+    "unresolved_formula_blocks": []
+  },
+  "checklist": {
+    "expected": 114,
+    "missing": [],
+    "not_in_checklist": []
+  },
+  "notes": [
+    "全部自動抽取，needs_review=true，須經中醫專家複核後方可用於模型訓練評估。",
+    "劑量僅保留原文，不做現代克數折算；amount_text 為 null 表示原文未載劑量（如柴胡桂枝湯之桂枝）。",
+    "症狀含或然症（“或……”）在內，未區分主症與或然症。",
+    "113 方含重出的麻黃杏子甘草石膏湯（第162條）與蜜煎導；禹餘糧丸宋本原缺組成，未計入。",
+    "方名以宋本為準；個別方名異寫（如“梔子甘草湯豉”）保留底本原樣，待校勘。"
+  ],
+  "sha256": {
+    "clauses.jsonl": "2cf4db8f2989cfc0f8763237d0ec8c10745735728123f024519ec1f2b29162a5",
+    "formulas.jsonl": "3ec7944b891a4542f3bdd781169864f54b1b177131e4bff24fa0994c1ddc3915",
+    "herbs.jsonl": "f0bde3432d9a2c382ec47be39e16f8550726137815e7e071f3418a191b664c2c"
+  }
+}
