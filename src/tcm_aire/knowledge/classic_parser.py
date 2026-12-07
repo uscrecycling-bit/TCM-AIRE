@@ -236,3 +236,48 @@ def match_lexicon(text: str, lexicon: list[str]) -> list[str]:
         if t not in seen:
             seen.append(t)
     return seen
+
+
+# ---------- 舌象 ----------
+# 规范化特征码：舌色 / 舌態 / 苔色 / 苔質 / 舌面（润燥）
+_TONGUE_BODY_COLOR = {"淡": "淡", "紅": "紅", "絳": "絳", "青": "青", "紫": "紫"}
+_COAT_COLOR = {"白": "白", "黃": "黃", "黑": "黑", "灰": "灰"}
+_COAT_QUALITY = {"滑": "滑", "膩": "膩", "厚": "厚", "薄": "薄", "剝": "剝"}
+_SURFACE = {"燥": "燥", "乾": "乾", "潤": "潤"}
+_MOTION = {"強": "強", "縱": "縱", "痿": "痿", "卷": "卷", "難言": "難言"}
+
+
+def extract_tongue(text: str) -> list[dict]:
+    """抽取舌象片段及规范化特征。
+
+    返回 [{"phrase": "舌上白胎滑", "features": ["苔色:白", "苔質:滑"]}, ...]
+    “胎”是古籍“苔”的写法。“舌上如胎”（似苔非苔）记为 苔質:如胎。
+    """
+    out: list[dict] = []
+    for m in re.finditer(r"舌[上本]?[^、。；，：（）]{0,6}", text):
+        phrase = m.group(0)
+        rest = phrase[1:]
+        feats: list[str] = []
+        if "如胎" in rest:
+            feats.append("苔質:如胎")
+        elif "胎" in rest or "苔" in rest:
+            k = max(rest.find("胎"), rest.find("苔"))
+            before, after = rest[:k], rest[k + 1:]
+            feats += [f"苔色:{v}" for c, v in _COAT_COLOR.items() if c in before]
+            feats += [f"苔質:{v}" for c, v in _COAT_QUALITY.items() if c in after or c in before]
+            if not any(f.startswith(("苔色", "苔質")) for f in feats):
+                feats.append("苔:有")
+        else:
+            body = rest.lstrip("上本")
+            if body[:1] in _TONGUE_BODY_COLOR:
+                feats.append(f"舌色:{_TONGUE_BODY_COLOR[body[:1]]}")
+            elif body[:1] == "黃":   # 古籍“舌黃”未分舌质或舌苔，后世注家多解为苔黄
+                feats.append("舌苔色未分:黃")
+            feats += [f"舌態:{v}" for c, v in _MOTION.items() if c in body[:3]]
+        surface = [v for c, v in _SURFACE.items() if c in rest[:4]]
+        if "燥" in surface:
+            surface = ["燥"]      # “乾燥”只记一次
+        feats += [f"舌面:{v}" for v in surface]
+        if feats:
+            out.append({"phrase": phrase, "features": list(dict.fromkeys(feats))})
+    return out

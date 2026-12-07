@@ -148,3 +148,10 @@ def test_load_into_sqlite():
     ).fetchone()
     assert row == ("不可與",)
     assert con.execute("SELECT COUNT(*) FROM clause_finding WHERE needs_review=0").fetchone()[0] == 0
+
+
+def test_tongue_findings_loaded():
+    con = connect(":memory:")
+    load(con)
+    n = con.execute("SELECT COUNT(DISTINCT clause_id) FROM clause_finding WHERE finding_type='tongue'").fetchone()[0]
+    assert n == 7   # 第 129、130、137、168、221、222、230 条
