@@ -45,6 +45,8 @@ python scripts/build_dashboard.py           # 生成 dashboard/index.html
 
 ## 文档
 
+- [V2.0 研究模型卡与 CLI](docs/design/RESEARCH_MODEL_V2.md)
+
 - [系统总体架构 V1.0](docs/architecture/ARCHITECTURE_V1.0.md)
 - [统一开发协议](docs/protocol/DEVELOPMENT_PROTOCOL.md)
 - [多 AI Agent 协作规则](AGENTS.md)

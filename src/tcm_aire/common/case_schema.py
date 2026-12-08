@@ -27,6 +27,20 @@ class Finding:
     severity: int | None = None  # 0-3，可空
     negated: bool = False        # 明确否认
     note: str = ""
+    status: str | None = None    # present | absent | unknown；None 沿用 negated
+    duration_days: int | None = None
+
+    def __post_init__(self) -> None:
+        if not isinstance(self.term, str) or not self.term.strip():
+            raise ValueError("finding term required")
+        if type(self.negated) is not bool or self.status not in (None, "present", "absent", "unknown"):
+            raise ValueError("invalid finding polarity")
+        if self.negated and self.status == "present":
+            raise ValueError("contradictory finding polarity")
+        if self.severity is not None and (type(self.severity) is not int or not 0 <= self.severity <= 3):
+            raise ValueError("severity must be 0-3")
+        if self.duration_days is not None and (type(self.duration_days) is not int or self.duration_days < 0):
+            raise ValueError("duration_days must be a nonnegative integer")
 
 
 @dataclass
@@ -42,6 +56,8 @@ class CaseInput:
     age_band: str | None = None
     sex: str | None = None                                     # 'M' | 'F' | 'U'
     schema: str = SCHEMA_VERSION
+    image_tongue: list[str] = field(default_factory=list)
+    tongue_image_quality: str | None = None   # accepted | rejected | unknown
 
     def __post_init__(self) -> None:
         bad = [m for m in self.modalities if m not in FOUR_EXAMS]
@@ -49,6 +65,8 @@ class CaseInput:
             raise ValueError(f"unknown modalities: {bad}")
         if self.pulse and "切" not in self.modalities:
             raise ValueError("pulse findings present but 切 not in modalities")
+        if self.tongue_image_quality not in (None, "accepted", "rejected", "unknown"):
+            raise ValueError("invalid tongue image quality")
         if self.sex not in (None, "M", "F", "U"):
             raise ValueError("sex must be M/F/U")
 
@@ -56,8 +74,22 @@ class CaseInput:
     def missing_modalities(self) -> list[str]:
         return [m for m in FOUR_EXAMS if m not in self.modalities]
 
+    def to_dict(self) -> dict:
+        """Serialize v1 without emitting unset extension fields."""
+        data = asdict(self)
+        for key in ("inspection", "listening", "inquiry"):
+            for finding in data[key]:
+                for optional in ("status", "duration_days"):
+                    if finding[optional] is None:
+                        del finding[optional]
+        if not self.image_tongue:
+            del data["image_tongue"]
+        if self.tongue_image_quality is None:
+            del data["tongue_image_quality"]
+        return data
+
     def to_json(self) -> str:
-        return json.dumps(asdict(self), ensure_ascii=False)
+        return json.dumps(self.to_dict(), ensure_ascii=False)
 
     @classmethod
     def from_dict(cls, d: dict) -> CaseInput:
@@ -70,7 +102,8 @@ class CaseInput:
         """供大模型使用的中文描述。只陈述采集到的信息，并注明缺失诊法。"""
 
         def fmt(fs: list[Finding]) -> str:
-            return "、".join(("無" if f.negated else "") + f.term for f in fs)
+            return "、".join(("未確認" if f.status == "unknown" else
+                             "無" if f.negated or f.status == "absent" else "") + f.term for f in fs)
 
         parts = []
         if self.narrative:

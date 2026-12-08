@@ -87,7 +87,7 @@ def build_formula_mc(seed: int = 20261207) -> list[Item]:
         narrative = _mask(c["text_trad"], formula_names, "某方")
         items.append(Item(
             item_id=f"shl-formula-mc:{c['clause_no']:03d}", task="shl-formula-mc",
-            case=asdict(_case_from_clause(c, narrative)), options=letters, answer=answer,
+            case=_case_from_clause(c, narrative).to_dict(), options=letters, answer=answer,
             meta={"clause_no": c["clause_no"], "channel": c["channel"], "answer_formula": answer_f,
                   "source_id": c["source_id"], "license_id": c["license_id"]},
         ))
@@ -104,7 +104,7 @@ def build_channel(seed: int = 20261207) -> list[Item]:
         answer = next(k for k, v in opts.items() if v == c["channel"])
         items.append(Item(
             item_id=f"shl-channel:{c['clause_no']:03d}", task="shl-channel",
-            case=asdict(_case_from_clause(c, narrative)), options=opts, answer=answer,
+            case=_case_from_clause(c, narrative).to_dict(), options=opts, answer=answer,
             meta={"clause_no": c["clause_no"], "channel": c["channel"],
                   "source_id": c["source_id"], "license_id": c["license_id"]},
         ))
@@ -137,7 +137,7 @@ def build_jk_chapter(seed: int = 20261207) -> list[Item]:
         case = _case_from_clause({**c, "clause_id": c["clause_id"]}, narrative)
         items.append(Item(
             item_id=f"jk-chapter:{c['clause_id'].split(':')[-1]}", task="jk-chapter",
-            case=asdict(case), options=opts, answer=answer,
+            case=case.to_dict(), options=opts, answer=answer,
             meta={"clause_id": c["clause_id"], "channel": c["disease_chapter"],
                   "source_id": c["source_id"], "license_id": c["license_id"]},
         ))
@@ -162,7 +162,8 @@ def freeze(task: str, out_dir: Path = OUT_DIR) -> tuple[Path, str]:
     items = TASKS[task]["builder"]()
     out_dir.mkdir(parents=True, exist_ok=True)
     path = out_dir / f"{task}.jsonl"
-    path.write_text("".join(json.dumps(asdict(i), ensure_ascii=False) + "\n" for i in items), encoding="utf-8")
+    path.write_text("".join(json.dumps(asdict(i), ensure_ascii=False) + "\n" for i in items),
+                    encoding="utf-8", newline="\n")
     return path, hashlib.sha256(path.read_bytes()).hexdigest()
 
 

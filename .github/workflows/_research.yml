@@ -22,7 +22,16 @@ jobs:
       - name: Run ${{ inputs.cadence }} tasks
         id: tasks
         continue-on-error: true
-        run: python -m tcm_aire.research.tasks ${{ inputs.cadence }}
+        env:
+          CADENCE: ${{ inputs.cadence }}
+        run: |
+          rc=0
+          python -m tcm_aire.research.tasks "$CADENCE" || rc=$?
+          case "$rc" in
+            0) echo "state=completed" >> "$GITHUB_OUTPUT" ;;
+            2) echo "state=blocked" >> "$GITHUB_OUTPUT" ;;
+            *) echo "state=failed" >> "$GITHUB_OUTPUT" ;;
+          esac
 
       - name: Privacy scan on outputs
         run: python -m tcm_aire.privacy.phi_scanner reports
@@ -30,31 +39,65 @@ jobs:
       - name: Build dashboard
         run: python scripts/build_dashboard.py
 
+      - name: Upload research report
+        uses: actions/upload-artifact@v4
+        with:
+          name: tcm-aire-research-${{ inputs.cadence }}
+          path: reports/${{ inputs.cadence }}/*.json
+          if-no-files-found: error
+          retention-days: 30
+
       - name: Open PR with results
+        if: github.ref_name == 'main'
         env:
           GH_TOKEN: ${{ github.token }}
+          CADENCE: ${{ inputs.cadence }}
         run: |
-          BR="auto/${{ inputs.cadence }}/$(date -u +%Y%m%d-%H%M)"
+          BR="auto/$CADENCE/$(date -u +%Y%m%d)"
+          if [[ $(gh pr list --head "$BR" --state all --json number --jq length) != 0 ]]; then exit 0; fi
           git config user.name  "tcm-aire-bot"
           git config user.email "tcm-aire-bot@users.noreply.github.com"
-          git checkout -b "$BR"
-          git add reports dashboard
-          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "data(research): ${{ inputs.cadence }} report $(date -u +%F)"
-          git push origin "$BR"
+          if ! git ls-remote --exit-code --heads origin "$BR" >/dev/null; then
+            git checkout -b "$BR"
+            git add reports dashboard
+            if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+            git commit -m "data(research): $CADENCE report $(date -u +%F)"
+            git push origin "$BR"
+          fi
           gh label create automated --color BFD4F2 --force >/dev/null 2>&1 || true
           gh pr create --base main --head "$BR" \
-            --title "[auto] ${{ inputs.cadence }} research report $(date -u +%F)" \
-            --body "自动研究任务结果。仅报告与看板更新，不改变任何模型状态。需人工审核后合并。" \
+            --title "[auto] $CADENCE research report $(date -u +%F)" \
+            --body "自动研究任务结果。仅研究报告与看板更新。需人工审核后合并。" \
             --label automated
 
       - name: Open issue on failure
-        if: steps.tasks.outcome == 'failure'
+        if: always() && github.ref_name == 'main' && steps.tasks.outputs.state == 'failed'
         env:
           GH_TOKEN: ${{ github.token }}
+          CADENCE: ${{ inputs.cadence }}
         run: |
+          prior=$(gh run list --workflow "research-$CADENCE.yml" --branch main --limit 3 \
+            --json databaseId,status --jq "map(select(.databaseId != $GITHUB_RUN_ID)) | .[:2] | .[] | select(.status == \"completed\") | .databaseId")
+          [[ $(wc -w <<< "$prior") == 2 ]] || exit 0
+          for id in $prior; do
+            failed=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/jobs" \
+              --jq '[.jobs[].steps[] | select(.name == "Mark operational failure" and .conclusion == "failure")] | length')
+            [[ "$failed" != 0 ]] || exit 0
+          done
+          title="[auto] $CADENCE research failed three consecutive runs"
+          count=$(gh issue list --state open --search "\"$title\" in:title" --json title \
+            --jq '[.[] | select(.title == "'"$title"'")] | length')
+          [[ "$count" == 0 ]] || exit 0
           gh label create automated --color BFD4F2 --force >/dev/null 2>&1 || true
-          gh issue create --title "[auto] ${{ inputs.cadence }} research run failed $(date -u +%F)" \
-            --body "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
-            --label automated
-          exit 1
+          gh issue create --title "$title" --label automated \
+            --body "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+
+      - name: Mark operational failure
+        if: always() && steps.tasks.outputs.state == 'failed'
+        run: exit 1
+
+      - name: Mark incomplete research
+        if: always() && steps.tasks.outputs.state == 'blocked'
+        run: |
+          echo "## Research blocked — see task statuses in the report" >> "$GITHUB_STEP_SUMMARY"
+          exit 2

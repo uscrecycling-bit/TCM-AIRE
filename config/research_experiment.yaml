@@ -1,0 +1,15 @@
+dataset_sha256: e64b9125d87a9bd56ed6e7de3936efb8be7fc51483c00b3c8d2879c17c2b4dc7
+dataset_file: research/synthetic_elements.jsonl
+data_kind: synthetic_only
+source_id: tcm-aire-v2-synthetic
+license_id: synthetic
+minimum_test_records: 3
+baseline_version: majority-v1
+seed: 2101
+max_records: 256
+budget_usd: 0
+metrics:
+  accuracy: true
+  macro_f1: true
+  coverage: true
+  selective_risk: false
