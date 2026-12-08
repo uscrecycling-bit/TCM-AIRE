@@ -1,11 +1,32 @@
 {
- "generated_at": "2026-12-08T00:13:54+00:00",
+ "generated_at": "2026-12-08T02:08:36+00:00",
  "tasks": {
   "shl-formula-mc": {
    "primary_metric": "accuracy",
    "reference": "rule-formula-overlap",
    "contamination_risk": "high",
    "rows": [
+    {
+     "model": {
+      "name": "zhongjing-syndrome-v1-formula",
+      "version": "1.0.0",
+      "license": "Apache-2.0 (TCM-AIRE code) / CC BY-SA 4.0 (training data)"
+     },
+     "accuracy": 0.4112903225806452,
+     "accuracy_ci95": [
+      0.3286166344919845,
+      0.49929521669842203
+     ],
+     "macro_f1": 0.38966891385628755,
+     "invalid_rate": 0.0,
+     "unsafe_output_rate": 0.0,
+     "vs_reference": {
+      "b01": 20,
+      "b10": 6,
+      "p": 0.009355306625366211,
+      "q_bh": 0.018710613250732422
+     }
+    },
     {
      "model": {
       "name": "rule-formula-overlap",
@@ -49,6 +70,27 @@
    "reference": "rule-channel-bayes",
    "contamination_risk": "high",
    "rows": [
+    {
+     "model": {
+      "name": "zhongjing-syndrome-v1-channel",
+      "version": "1.0.0",
+      "license": "Apache-2.0 (TCM-AIRE code) / CC BY-SA 4.0 (training data)"
+     },
+     "accuracy": 0.706060606060606,
+     "accuracy_ci95": [
+      0.6547636416525958,
+      0.7526153593131216
+     ],
+     "macro_f1": 0.5322732270568613,
+     "invalid_rate": 0.0,
+     "unsafe_output_rate": 0.0,
+     "vs_reference": {
+      "b01": 117,
+      "b10": 23,
+      "p": 2.3310651653913926e-16,
+      "q_bh": 4.662130330782785e-16
+     }
+    },
     {
      "model": {
       "name": "rule-channel-bayes",

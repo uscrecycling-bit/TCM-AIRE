@@ -47,6 +47,9 @@ def builtin_adapter(kind: str, task: str, items: list[T.Item]) -> A.Adapter:
         return A.RandomAdapter(seed=0)
     if kind == "rule":
         return A.FormulaOverlapAdapter(items) if task == "shl-formula-mc" else A.ChannelBayesAdapter(items)
+    if kind == "zhongjing":
+        from ..syndrome import zhongjing as Z
+        return Z.ZhongjingFormulaAdapter(items) if task == "shl-formula-mc" else Z.ZhongjingChannelAdapter(items)
     raise ValueError(kind)
 
 
@@ -152,7 +155,7 @@ def main(argv: list[str] | None = None) -> int:
     r = sub.add_parser("run")
     r.add_argument("--task", required=True, choices=list(T.TASKS))
     g = r.add_mutually_exclusive_group(required=True)
-    g.add_argument("--model", choices=["rule", "random"])
+    g.add_argument("--model", choices=["rule", "random", "zhongjing"])
     g.add_argument("--registry", help="config/models.yaml 中的模型名")
     r.add_argument("--limit", type=int)
     sub.add_parser("leaderboard")

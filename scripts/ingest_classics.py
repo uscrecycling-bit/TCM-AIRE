@@ -152,6 +152,7 @@ def ingest_jinkui(src: Path) -> dict:
                 if name.startswith(prefix) and len(name) > len(prefix) + 1:
                     attributed, name = prefix, name[len(prefix):]
                     break
+            name = re.sub(r"^方", "", name) if len(name) > 3 else name     # “千金方越婢加朮湯”
             defined.append(name)
             rec = formulas.setdefault(name, {
                 "formula_id": f"{kind}:{name}", "kind": kind, "name_trad": name, "name_simp": to_simp(name),
