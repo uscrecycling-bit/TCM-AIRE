@@ -17,7 +17,6 @@ import math
 import sqlite3
 import sys
 from collections import Counter, defaultdict
-from itertools import combinations
 from pathlib import Path
 
 from ..common.contracts import DISCLAIMER
