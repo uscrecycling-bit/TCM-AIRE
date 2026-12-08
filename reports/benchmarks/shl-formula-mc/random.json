@@ -1,0 +1,774 @@
+{
+ "task": "shl-formula-mc",
+ "model": {
+  "name": "random",
+  "version": "1",
+  "license": "n/a"
+ },
+ "generated_at": "2026-12-08T00:12:17+00:00",
+ "items_sha256": "c0e8699e78e74f1d692ff716cfa7a2ea6838e4cba002e34238a6709a0bb0dac5",
+ "plan_sha256": "217a3175cf3e2388a9343d87e84ac44fd218366852635d945b761f6398d0bf9c",
+ "primary_metric": "accuracy",
+ "chance": 0.25,
+ "contamination_risk": "high",
+ "complete": true,
+ "metrics": {
+  "n": 124,
+  "accuracy": 0.24193548387096775,
+  "accuracy_ci95": [
+   0.17504996658654132,
+   0.3243299641491866
+  ],
+  "macro_f1": 0.24154980506016316,
+  "invalid_rate": 0.0,
+  "unsafe_output_rate": 0.0
+ },
+ "mean_latency_s": 0.0,
+ "predictions": [
+  {
+   "id": "shl-formula-mc:012",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:013",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:014",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:020",
+   "answer": "B",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:021",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:023",
+   "answer": "B",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:027",
+   "answer": "B",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:029",
+   "answer": "D",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:031",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:033",
+   "answer": "B",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:034",
+   "answer": "A",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:035",
+   "answer": "B",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:036",
+   "answer": "B",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:038",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:040",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:041",
+   "answer": "A",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:042",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:046",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:054",
+   "answer": "D",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:055",
+   "answer": "C",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:057",
+   "answer": "C",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:061",
+   "answer": "D",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:062",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:063",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:067",
+   "answer": "C",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:070",
+   "answer": "A",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:071",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:072",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:074",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:079",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:080",
+   "answer": "C",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:082",
+   "answer": "D",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:092",
+   "answer": "D",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:094",
+   "answer": "C",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:095",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:096",
+   "answer": "C",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:097",
+   "answer": "B",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:099",
+   "answer": "C",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:104",
+   "answer": "D",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:106",
+   "answer": "C",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:107",
+   "answer": "B",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:123",
+   "answer": "D",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:124",
+   "answer": "A",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:125",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:126",
+   "answer": "D",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:131",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:134",
+   "answer": "C",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:135",
+   "answer": "B",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:137",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:138",
+   "answer": "D",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:146",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:147",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:148",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:152",
+   "answer": "B",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:155",
+   "answer": "C",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:157",
+   "answer": "D",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:158",
+   "answer": "C",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:159",
+   "answer": "B",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:162",
+   "answer": "B",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:165",
+   "answer": "A",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:166",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:168",
+   "answer": "B",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:169",
+   "answer": "D",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:170",
+   "answer": "D",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:173",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:175",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:176",
+   "answer": "C",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:177",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:207",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:212",
+   "answer": "C",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:214",
+   "answer": "D",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:215",
+   "answer": "A",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:219",
+   "answer": "D",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:220",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:221",
+   "answer": "B",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:223",
+   "answer": "C",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:225",
+   "answer": "A",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:228",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:230",
+   "answer": "D",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:231",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:232",
+   "answer": "D",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:234",
+   "answer": "C",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:235",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:236",
+   "answer": "D",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:241",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:242",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:244",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:247",
+   "answer": "A",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:250",
+   "answer": "B",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:251",
+   "answer": "A",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:256",
+   "answer": "B",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:257",
+   "answer": "D",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:260",
+   "answer": "B",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:261",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:266",
+   "answer": "B",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:301",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:306",
+   "answer": "B",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:307",
+   "answer": "D",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:309",
+   "answer": "D",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:310",
+   "answer": "A",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:316",
+   "answer": "C",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:317",
+   "answer": "A",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:318",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:319",
+   "answer": "A",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:320",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:324",
+   "answer": "A",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:338",
+   "answer": "A",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:350",
+   "answer": "A",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:351",
+   "answer": "A",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:353",
+   "answer": "B",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:354",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:355",
+   "answer": "D",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:357",
+   "answer": "C",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:370",
+   "answer": "A",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:377",
+   "answer": "B",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:378",
+   "answer": "B",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:379",
+   "answer": "C",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:385",
+   "answer": "C",
+   "pred": "B",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:387",
+   "answer": "A",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:388",
+   "answer": "A",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:389",
+   "answer": "B",
+   "pred": "D",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:390",
+   "answer": "A",
+   "pred": "A",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:394",
+   "answer": "A",
+   "pred": "C",
+   "raw": ""
+  },
+  {
+   "id": "shl-formula-mc:397",
+   "answer": "D",
+   "pred": "A",
+   "raw": ""
+  }
+ ],
+ "disclaimer": "研究用途，不构成诊疗建议。Research use only; not medical advice."
+}
