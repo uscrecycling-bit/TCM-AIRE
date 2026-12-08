@@ -64,7 +64,7 @@ def _approved(payload: dict) -> bool:
     registry = yaml.safe_load(SOURCE_REGISTRY.read_text(encoding="utf-8"))
     ledger = yaml.safe_load((ROOT / "data/LEDGER.yaml").read_text(encoding="utf-8"))
     for source in registry["sources"]:
-        if source.get("reviewed_for_public_research") is not True or any(
+        if source.get("reviewed_for_public_research") is not True or source.get("contains_patient_records") is not False or any(
             source.get(k) != v for k, v in provenance.items()
         ):
             continue

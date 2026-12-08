@@ -1,8 +1,10 @@
 import json
 import os
+import shutil
 import subprocess
 import sys
 from dataclasses import replace
+from pathlib import Path
 
 import pytest
 import yaml
@@ -94,6 +96,7 @@ def test_authorized_source_requires_exact_frozen_record(tmp_path, monkeypatch):
     registry = tmp_path / "registry.yaml"
     registry.write_text(yaml.safe_dump({"sources": [{**provenance, "file": filename,
                                                     "sha256": experiment.sha(body),
+                                                    "contains_patient_records": False,
                                                     "reviewed_for_public_research": True}]}), encoding="utf-8")
     monkeypatch.setattr(inference, "ROOT", tmp_path)
     monkeypatch.setattr(inference, "SOURCE_REGISTRY", registry)
@@ -104,7 +107,7 @@ def test_authorized_source_requires_exact_frozen_record(tmp_path, monkeypatch):
     assert inference.infer(record)["outputs"]["reason"] == "unregistered_research_source"
 
 
-def test_budget_frozen_split_and_idempotent_report(tmp_path, monkeypatch):
+def test_budget_frozen_split_and_idempotent_report(tmp_path):
     first = experiment.run_experiment()
     assert first == experiment.run_experiment()
     assert first["split_sizes"] == {"train": 6, "validation": 3, "test": 3}
@@ -116,14 +119,36 @@ def test_budget_frozen_split_and_idempotent_report(tmp_path, monkeypatch):
     monthly = tasks.run_cadence("monthly", tmp_path)
     assert monthly["status"] == "blocked"
     assert next(r for r in monthly["results"] if r["task"] == "drift_analysis")["status"] == "not_implemented"
+    approved_fixture = experiment.ROOT / "data" / first["config"]["dataset_file"]
     with pytest.raises(experiment.ExperimentBlocked, match="record_budget_exhausted"):
-        experiment._frozen(experiment.DATA, {**first["config"], "max_records": 1})
+        experiment._frozen(approved_fixture, {**first["config"], "max_records": 1})
     source = tmp_path / "collision.jsonl"
-    source.write_bytes(experiment.DATA.read_bytes().replace(b'"source":"synthetic-heldout"',
-                                                             b'"source":"synthetic-authoring"'))
-    monkeypatch.setattr(experiment, "DATA", source)
+    source.write_bytes(approved_fixture.read_bytes().replace(b'"source":"synthetic-heldout"',
+                                                              b'"source":"synthetic-authoring"'))
     with pytest.raises(experiment.ExperimentBlocked, match="split_leakage"):
         experiment._frozen(source, {**first["config"], "dataset_sha256": experiment.sha(source.read_bytes())})
+
+
+def test_training_requires_license_nonpatient_data_and_independent_review(tmp_path, monkeypatch):
+    source = {"source_id": "external-fixture", "license_id": "test-license"}
+    filename = "research/approved.jsonl"
+    plan = {"dataset_file": filename, "data_kind": "authorized_nonpatient", **source}
+    ledger = {"licenses": {"test-license": {"allows_redistribution": True}}, "files": {filename: {
+        **source, "allows_research_training": True, "contains_patient_records": False,
+    }}}
+    monkeypatch.setattr(experiment, "ROOT", tmp_path)
+    path = tmp_path / "data/LEDGER.yaml"
+    path.parent.mkdir()
+    path.write_text(yaml.safe_dump(ledger), encoding="utf-8")
+    with pytest.raises(experiment.ExperimentBlocked, match="independent_review_missing"):
+        experiment._dataset_provenance(plan)
+    ledger["files"][filename]["independent_test_review"] = "independent-review-fixture"
+    path.write_text(yaml.safe_dump(ledger), encoding="utf-8")
+    assert experiment._dataset_provenance(plan)["source_id"] == source["source_id"]
+    ledger["files"][filename]["contains_patient_records"] = True
+    path.write_text(yaml.safe_dump(ledger), encoding="utf-8")
+    with pytest.raises(experiment.ExperimentBlocked, match="independent_review_missing"):
+        experiment._dataset_provenance(plan)
 
 
 def test_upgrade_rejects_invalid_or_unverified_comparisons():
@@ -139,3 +164,32 @@ def test_upgrade_rejects_invalid_or_unverified_comparisons():
                                  ({"accuracy": "0.9"}, {"accuracy": True}), ({"accuracy": True}, {"accuracy": True}),
                                  ({"accuracy": 0.4}, {"accuracy": True}), ({"accuracy": 0.9}, {})):
         assert not propose(args[0], candidate, args[2], direction, evidence=evidence).recommended
+
+
+@pytest.mark.skipif(sys.platform == "win32" or shutil.which("bash") is None, reason="Linux workflow uses Bash")
+@pytest.mark.parametrize(("failed", "existing", "opened"), [("1", "0", True), ("0", "0", False), ("1", "1", False)])
+def test_failure_alert_requires_streak_and_deduplicates(tmp_path, failed, existing, opened):
+    path = Path(__file__).resolve().parents[1] / ".github/workflows/_research.yml"
+    workflow = yaml.safe_load(path.read_text(encoding="utf-8"))
+    run = next(step["run"] for step in workflow["jobs"]["research"]["steps"]
+               if step["name"] == "Open issue on failure")
+    fake = tmp_path / "gh"
+    fake.write_text(
+        '#!/usr/bin/env bash\n'
+        'case "$1 $2" in\n'
+        '  "run list") printf "101\\n100\\n" ;;\n'
+        '  api*) echo "$FAILED" ;;\n'
+        '  "issue list") echo "$EXISTING" ;;\n'
+        '  "issue create") touch "$OPENED" ;;\n'
+        '  "label create") : ;;\n'
+        '  *) exit 1 ;;\n'
+        'esac\n',
+        encoding="utf-8",
+    )
+    fake.chmod(0o755)
+    marker = tmp_path / "issue-created"
+    env = {**os.environ, "PATH": f"{tmp_path}{os.pathsep}{os.environ['PATH']}", "FAILED": failed,
+           "EXISTING": existing, "OPENED": str(marker), "CADENCE": "weekly", "GITHUB_RUN_ID": "102",
+           "GITHUB_SERVER_URL": "https://example.invalid", "GITHUB_REPOSITORY": "example/test"}
+    subprocess.run(["bash", "-eu", "-o", "pipefail", "-c", run], env=env, check=True)
+    assert marker.exists() is opened

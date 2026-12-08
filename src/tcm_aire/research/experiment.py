@@ -19,9 +19,9 @@ from .inference import SYNTHETIC, code_commit, infer
 
 ROOT = Path(__file__).resolve().parents[3]
 PLAN = ROOT / "config/research_experiment.yaml"
-DATA = ROOT / "data/research/synthetic_elements.jsonl"
 MODEL_ID = "synthetic-observation-counts"
 VERSION = "0.1.0"
+SOURCE_KEYS = ("source_id", "license_id")
 
 
 class ExperimentBlocked(ValueError):
@@ -37,6 +37,24 @@ def _encoded(value: object) -> bytes:
     return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"), allow_nan=False).encode()
 
 
+def _dataset_provenance(plan: dict) -> dict:
+    ledger = yaml.safe_load((ROOT / "data/LEDGER.yaml").read_text(encoding="utf-8"))
+    entry = ledger["files"].get(plan["dataset_file"], {})
+    provenance = {key: plan[key] for key in SOURCE_KEYS}
+    if any(entry.get(k) != v for k, v in provenance.items()):
+        raise ExperimentBlocked("unregistered_source")
+    if plan.get("data_kind") == "synthetic_only" and provenance == SYNTHETIC:
+        return provenance
+    review = entry.get("independent_test_review")
+    if (plan.get("data_kind") != "authorized_nonpatient"
+            or ledger["licenses"].get(entry.get("license_id"), {}).get("allows_redistribution") is not True
+            or entry.get("allows_research_training") is not True
+            or entry.get("contains_patient_records") is not False
+            or not isinstance(review, str) or not review.strip()):
+        raise ExperimentBlocked("training_authorization_or_independent_review_missing")
+    return {**provenance, "independent_test_review": review}
+
+
 def _frozen(path: Path, plan: dict) -> tuple[dict, str]:
     if (type(plan.get("budget_usd")) is not int or plan["budget_usd"] != 0
             or type(plan.get("max_records")) is not int or not 1 <= plan["max_records"] <= 1000):
@@ -44,10 +62,6 @@ def _frozen(path: Path, plan: dict) -> tuple[dict, str]:
     if not path.is_file() or path.stat().st_size > 256_000:
         raise ExperimentBlocked("dataset_unavailable_or_budget_exhausted")
     raw = path.read_bytes().replace(b"\r\n", b"\n")
-    ledger = yaml.safe_load((ROOT / "data/LEDGER.yaml").read_text(encoding="utf-8"))
-    registered = ledger["files"].get("research/synthetic_elements.jsonl", {})
-    if path.resolve() != DATA.resolve() or any(registered.get(k) != v for k, v in SYNTHETIC.items()):
-        raise ExperimentBlocked("unregistered_source")
     if sha(raw) != plan["dataset_sha256"] or scan_text(raw.decode()):
         raise ExperimentBlocked("dataset_hash_or_privacy_check_failed")
     rows = [json.loads(line) for line in raw.splitlines() if line.strip()]
@@ -70,7 +84,9 @@ def _frozen(path: Path, plan: dict) -> tuple[dict, str]:
                 raise ExperimentBlocked("split_leakage")
         splits[split].append(row)
     label_sets = [{r["label"] for r in rows} for rows in splits.values()]
-    if len(label_sets[0]) < 2 or any(labels != label_sets[0] for labels in label_sets[1:]):
+    minimum = plan.get("minimum_test_records")
+    if (type(minimum) is not int or minimum < 1 or len(splits["test"]) < minimum
+            or len(label_sets[0]) < 2 or any(labels != label_sets[0] for labels in label_sets[1:])):
         raise ExperimentBlocked("insufficient_independent_splits")
     return splits, sha(raw)
 
@@ -118,7 +134,13 @@ def _evaluate(rows: list[dict], model: dict, baseline: str, seed: int) -> dict:
 def run_experiment() -> dict:
     """Train from the frozen train partition and score validation and held-out partitions."""
     plan = yaml.safe_load(PLAN.read_text(encoding="utf-8"))
-    splits, digest = _frozen(DATA, plan)
+    provenance = _dataset_provenance(plan)
+    path = (ROOT / "data" / plan["dataset_file"]).resolve()
+    if not path.is_relative_to((ROOT / "data/research").resolve()):
+        raise ExperimentBlocked("invalid_dataset_location")
+    if plan["baseline_version"] != "majority-v1":
+        raise ExperimentBlocked("unrecognized_baseline")
+    splits, digest = _frozen(path, plan)
     model, baseline = _train(splits["train"])
     safety_regression = all(
         infer({"provenance": SYNTHETIC, "red_flag_screened": screened,
@@ -135,7 +157,7 @@ def run_experiment() -> dict:
         "split_sha256": {key: sha(_encoded(value)) for key, value in splits.items()},
         "split_sizes": {key: len(value) for key, value in splits.items()},
         "candidate": model, "candidate_sha256": sha(_encoded(model)), "cost_usd": 0,
-        "data_kind": "synthetic_only", "provenance": SYNTHETIC, "safety_regression": safety_regression,
+        "data_kind": plan["data_kind"], "provenance": provenance, "safety_regression": safety_regression,
         "evaluation": {key: _evaluate(splits[key], model, baseline, plan["seed"])
                        for key in ("validation", "test")},
         "clinical_validation": "absent", "calibration": "not_evaluated_on_synthetic_fixture",
@@ -148,10 +170,12 @@ def assess(report: dict) -> UpgradeProposal:
     directions = plan["metrics"]
     test = report["evaluation"]["test"]
     candidate, baseline = ({k: test[role].get(k) for k in directions} for role in ("candidate", "baseline"))
+    empirical = (report.get("data_kind") == "authorized_nonpatient"
+                 and bool(report["provenance"].get("independent_test_review")))
     return propose(MODEL_ID, candidate, baseline, directions, evidence=EvaluationEvidence(
         report["plan_sha256"], report["split_sha256"]["train"], report["split_sha256"]["test"],
-        plan["baseline_version"], independent_test=True, safety_passed=report["safety_regression"],
-        data_authorized=report["provenance"] == SYNTHETIC, synthetic_only=True,
+        plan["baseline_version"], independent_test=empirical, safety_passed=report["safety_regression"],
+        data_authorized=empirical, synthetic_only=not empirical,
     ))
 
 
