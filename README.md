@@ -68,9 +68,9 @@ draft → research → validated_research → clinical_candidate ⇢ clinical_ap
 
 ## 开发状态
 
-`V1.1 知识库首批数据` — 在 V1.0 框架之上，加入《伤寒论》宋本结构化数据：
-398 条、113 方、85 味药，含方证关系、症状与脉象（自动抽取，待专家复核）。
-见 [data/classics/shanghanlun](data/classics/shanghanlun/README.md)。
+`V1.5` — 知识库收录《伤寒论》《金匮要略》《神农本草经》《难经》；建立张仲景知识图谱；
+首个研究态模型 **zhongjing-syndrome-v1**（六经归属 70.6%、方证对应 41.1%，均显著优于基线）。
+见 [模型卡](docs/models/zhongjing-syndrome-v1.md) 与看板排行榜。
 
 ## 授权
 
