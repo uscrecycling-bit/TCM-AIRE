@@ -172,7 +172,7 @@ def test_failure_alert_requires_streak_and_deduplicates(tmp_path, failed, existi
     path = Path(__file__).resolve().parents[1] / ".github/workflows/_research.yml"
     workflow = yaml.safe_load(path.read_text(encoding="utf-8"))
     run = next(step["run"] for step in workflow["jobs"]["research"]["steps"]
-               if step["name"] == "Open issue on failure")
+               if step.get("name") == "Open issue on failure")
     fake = tmp_path / "gh"
     fake.write_text(
         '#!/usr/bin/env bash\n'
