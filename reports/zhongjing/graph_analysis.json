@@ -1,0 +1,690 @@
+{
+ "disclaimer": "研究用途，不构成诊疗建议。Research use only; not medical advice. 统计反映古籍文本中的共现，不等于现代疗效证据。",
+ "graph_size": {
+  "nodes": 1732,
+  "edges": 6174,
+  "clause": 993,
+  "book": 2,
+  "chapter": 35,
+  "channel": 8,
+  "finding": 135,
+  "formula": 259,
+  "herb": 178,
+  "bencao": 122
+ },
+ "formulas_with_composition": 259,
+ "top_herbs": [
+  {
+   "herb": "甘草",
+   "formulas": 131,
+   "share": 0.506
+  },
+  {
+   "herb": "桂枝",
+   "formulas": 77,
+   "share": 0.297
+  },
+  {
+   "herb": "生姜",
+   "formulas": 70,
+   "share": 0.27
+  },
+  {
+   "herb": "大枣",
+   "formulas": 62,
+   "share": 0.239
+  },
+  {
+   "herb": "芍药",
+   "formulas": 54,
+   "share": 0.208
+  },
+  {
+   "herb": "干姜",
+   "formulas": 43,
+   "share": 0.166
+  },
+  {
+   "herb": "半夏",
+   "formulas": 43,
+   "share": 0.166
+  },
+  {
+   "herb": "人参",
+   "formulas": 42,
+   "share": 0.162
+  },
+  {
+   "herb": "茯苓",
+   "formulas": 37,
+   "share": 0.143
+  },
+  {
+   "herb": "附子",
+   "formulas": 36,
+   "share": 0.139
+  },
+  {
+   "herb": "麻黄",
+   "formulas": 33,
+   "share": 0.127
+  },
+  {
+   "herb": "大黄",
+   "formulas": 33,
+   "share": 0.127
+  },
+  {
+   "herb": "白术",
+   "formulas": 30,
+   "share": 0.116
+  },
+  {
+   "herb": "黄芩",
+   "formulas": 29,
+   "share": 0.112
+  },
+  {
+   "herb": "杏仁",
+   "formulas": 21,
+   "share": 0.081
+  },
+  {
+   "herb": "枳实",
+   "formulas": 18,
+   "share": 0.069
+  },
+  {
+   "herb": "石膏",
+   "formulas": 18,
+   "share": 0.069
+  },
+  {
+   "herb": "细辛",
+   "formulas": 17,
+   "share": 0.066
+  },
+  {
+   "herb": "当归",
+   "formulas": 16,
+   "share": 0.062
+  },
+  {
+   "herb": "厚朴",
+   "formulas": 15,
+   "share": 0.058
+  }
+ ],
+ "top_herb_pairs": [
+  {
+   "pair": [
+    "桂枝",
+    "甘草"
+   ],
+   "formulas": 60,
+   "pmi": 0.62
+  },
+  {
+   "pair": [
+    "大枣",
+    "甘草"
+   ],
+   "formulas": 56,
+   "pmi": 0.84
+  },
+  {
+   "pair": [
+    "甘草",
+    "生姜"
+   ],
+   "formulas": 53,
+   "pmi": 0.58
+  },
+  {
+   "pair": [
+    "大枣",
+    "生姜"
+   ],
+   "formulas": 52,
+   "pmi": 1.63
+  },
+  {
+   "pair": [
+    "甘草",
+    "芍药"
+   ],
+   "formulas": 40,
+   "pmi": 0.55
+  },
+  {
+   "pair": [
+    "桂枝",
+    "生姜"
+   ],
+   "formulas": 39,
+   "pmi": 0.91
+  },
+  {
+   "pair": [
+    "大枣",
+    "桂枝"
+   ],
+   "formulas": 37,
+   "pmi": 1.01
+  },
+  {
+   "pair": [
+    "桂枝",
+    "芍药"
+   ],
+   "formulas": 33,
+   "pmi": 1.04
+  },
+  {
+   "pair": [
+    "生姜",
+    "芍药"
+   ],
+   "formulas": 29,
+   "pmi": 0.99
+  },
+  {
+   "pair": [
+    "大枣",
+    "芍药"
+   ],
+   "formulas": 28,
+   "pmi": 1.12
+  },
+  {
+   "pair": [
+    "甘草",
+    "麻黄"
+   ],
+   "formulas": 27,
+   "pmi": 0.69
+  },
+  {
+   "pair": [
+    "人参",
+    "甘草"
+   ],
+   "formulas": 27,
+   "pmi": 0.35
+  },
+  {
+   "pair": [
+    "干姜",
+    "甘草"
+   ],
+   "formulas": 26,
+   "pmi": 0.26
+  },
+  {
+   "pair": [
+    "半夏",
+    "甘草"
+   ],
+   "formulas": 26,
+   "pmi": 0.26
+  },
+  {
+   "pair": [
+    "半夏",
+    "生姜"
+   ],
+   "formulas": 20,
+   "pmi": 0.78
+  },
+  {
+   "pair": [
+    "人参",
+    "大枣"
+   ],
+   "formulas": 19,
+   "pmi": 0.92
+  },
+  {
+   "pair": [
+    "甘草",
+    "附子"
+   ],
+   "formulas": 19,
+   "pmi": 0.06
+  },
+  {
+   "pair": [
+    "人参",
+    "半夏"
+   ],
+   "formulas": 18,
+   "pmi": 1.37
+  },
+  {
+   "pair": [
+    "人参",
+    "生姜"
+   ],
+   "formulas": 18,
+   "pmi": 0.67
+  },
+  {
+   "pair": [
+    "甘草",
+    "黄芩"
+   ],
+   "formulas": 18,
+   "pmi": 0.3
+  }
+ ],
+ "association_rules": [
+  {
+   "if": "五味子",
+   "then": "细辛",
+   "support": 0.031,
+   "confidence": 0.889,
+   "lift": 13.54
+  },
+  {
+   "if": "厚朴",
+   "then": "枳实",
+   "support": 0.031,
+   "confidence": 0.533,
+   "lift": 7.67
+  },
+  {
+   "if": "柴胡",
+   "then": "黄芩",
+   "support": 0.035,
+   "confidence": 0.818,
+   "lift": 7.31
+  },
+  {
+   "if": "桃仁",
+   "then": "大黄",
+   "support": 0.031,
+   "confidence": 0.8,
+   "lift": 6.28
+  },
+  {
+   "if": "黄连",
+   "then": "黄芩",
+   "support": 0.031,
+   "confidence": 0.571,
+   "lift": 5.1
+  },
+  {
+   "if": "石膏",
+   "then": "麻黄",
+   "support": 0.042,
+   "confidence": 0.611,
+   "lift": 4.8
+  },
+  {
+   "if": "杏仁",
+   "then": "麻黄",
+   "support": 0.042,
+   "confidence": 0.524,
+   "lift": 4.11
+  },
+  {
+   "if": "白术",
+   "then": "茯苓",
+   "support": 0.058,
+   "confidence": 0.5,
+   "lift": 3.5
+  },
+  {
+   "if": "细辛",
+   "then": "干姜",
+   "support": 0.035,
+   "confidence": 0.529,
+   "lift": 3.19
+  },
+  {
+   "if": "生姜",
+   "then": "大枣",
+   "support": 0.201,
+   "confidence": 0.743,
+   "lift": 3.1
+  },
+  {
+   "if": "大枣",
+   "then": "生姜",
+   "support": 0.201,
+   "confidence": 0.839,
+   "lift": 3.1
+  },
+  {
+   "if": "当归",
+   "then": "芍药",
+   "support": 0.039,
+   "confidence": 0.625,
+   "lift": 3.0
+  },
+  {
+   "if": "牡蛎",
+   "then": "桂枝",
+   "support": 0.031,
+   "confidence": 0.727,
+   "lift": 2.45
+  },
+  {
+   "if": "芍药",
+   "then": "大枣",
+   "support": 0.108,
+   "confidence": 0.519,
+   "lift": 2.17
+  },
+  {
+   "if": "芍药",
+   "then": "桂枝",
+   "support": 0.127,
+   "confidence": 0.611,
+   "lift": 2.06
+  },
+  {
+   "if": "大枣",
+   "then": "桂枝",
+   "support": 0.143,
+   "confidence": 0.597,
+   "lift": 2.01
+  },
+  {
+   "if": "芍药",
+   "then": "生姜",
+   "support": 0.112,
+   "confidence": 0.537,
+   "lift": 1.99
+  },
+  {
+   "if": "生姜",
+   "then": "桂枝",
+   "support": 0.151,
+   "confidence": 0.557,
+   "lift": 1.87
+  },
+  {
+   "if": "桂枝",
+   "then": "生姜",
+   "support": 0.151,
+   "confidence": 0.506,
+   "lift": 1.87
+  },
+  {
+   "if": "大枣",
+   "then": "甘草",
+   "support": 0.216,
+   "confidence": 0.903,
+   "lift": 1.79
+  }
+ ],
+ "formula_families": {
+  "桂枝去芍药汤": [
+   "内补当归建中汤",
+   "厚朴七物汤",
+   "大青龙汤",
+   "小建中汤",
+   "括蒌桂枝汤",
+   "桂姜草枣黄辛附汤",
+   "桂枝二越婢一汤",
+   "桂枝二麻黄一汤",
+   "桂枝加厚朴杏子汤",
+   "桂枝加大黄汤",
+   "桂枝加桂汤",
+   "桂枝加芍药汤",
+   "桂枝加芍药生姜各一两人参三两新加汤",
+   "桂枝加葛根汤",
+   "桂枝加附子汤",
+   "桂枝加黄耆汤",
+   "桂枝加龙骨牡蛎汤",
+   "桂枝去芍药加皂荚汤",
+   "桂枝去芍药加蜀漆牡蛎龙骨救逆汤",
+   "桂枝去芍药加附子汤",
+   "桂枝附子汤",
+   "桂枝麻黄各半汤",
+   "葛根加半夏汤",
+   "葛根汤"
+  ],
+  "越婢汤": [
+   "大青龙汤",
+   "文蛤汤",
+   "桂枝二越婢一汤",
+   "越婢加半夏汤",
+   "越婢加术汤"
+  ],
+  "麻黄汤": [
+   "大青龙汤",
+   "桂枝二麻黄一汤",
+   "桂枝麻黄各半汤",
+   "麻黄加术汤"
+  ],
+  "干姜黄芩黄连人参汤": [
+   "半夏泻心汤",
+   "甘草泻心汤",
+   "生姜泻心汤"
+  ]
+ },
+ "finding_formula_associations": [
+  {
+   "finding": "便脓血",
+   "formula": "桃花汤",
+   "clauses": 3,
+   "lift": 96.33
+  },
+  {
+   "finding": "下利清谷",
+   "formula": "通脉四逆汤",
+   "clauses": 3,
+   "lift": 57.8
+  },
+  {
+   "finding": "舌面:燥",
+   "formula": "白虎加人参汤",
+   "clauses": 3,
+   "lift": 30.96
+  },
+  {
+   "finding": "结胸",
+   "formula": "大陷胸汤",
+   "clauses": 4,
+   "lift": 25.69
+  },
+  {
+   "finding": "心中懊憹",
+   "formula": "栀子豉汤",
+   "clauses": 3,
+   "lift": 24.08
+  },
+  {
+   "finding": "渴欲饮水",
+   "formula": "白虎加人参汤",
+   "clauses": 3,
+   "lift": 15.48
+  },
+  {
+   "finding": "咳",
+   "formula": "小青龙汤",
+   "clauses": 3,
+   "lift": 14.45
+  },
+  {
+   "finding": "潮热",
+   "formula": "小承气汤",
+   "clauses": 3,
+   "lift": 14.45
+  },
+  {
+   "finding": "渴欲饮水",
+   "formula": "五苓散",
+   "clauses": 3,
+   "lift": 9.85
+  },
+  {
+   "finding": "无汗",
+   "formula": "麻黄汤",
+   "clauses": 3,
+   "lift": 9.63
+  },
+  {
+   "finding": "往来寒热",
+   "formula": "小柴胡汤",
+   "clauses": 3,
+   "lift": 9.03
+  },
+  {
+   "finding": "下利",
+   "formula": "桃花汤",
+   "clauses": 3,
+   "lift": 9.03
+  },
+  {
+   "finding": "能食",
+   "formula": "大承气汤",
+   "clauses": 3,
+   "lift": 8.03
+  },
+  {
+   "finding": "渴",
+   "formula": "白虎加人参汤",
+   "clauses": 4,
+   "lift": 7.18
+  },
+  {
+   "finding": "厥",
+   "formula": "四逆汤",
+   "clauses": 3,
+   "lift": 6.67
+  },
+  {
+   "finding": "不大便",
+   "formula": "大承气汤",
+   "clauses": 6,
+   "lift": 5.84
+  },
+  {
+   "finding": "喘",
+   "formula": "麻黄汤",
+   "clauses": 3,
+   "lift": 5.67
+  },
+  {
+   "finding": "潮热",
+   "formula": "大承气汤",
+   "clauses": 5,
+   "lift": 5.35
+  },
+  {
+   "finding": "脉浮",
+   "formula": "麻黄汤",
+   "clauses": 6,
+   "lift": 4.82
+  },
+  {
+   "finding": "渴",
+   "formula": "五苓散",
+   "clauses": 4,
+   "lift": 4.57
+  }
+ ],
+ "herb_nature_distribution_bencao": {
+  "未載": 51,
+  "平": 49,
+  "溫": 33,
+  "寒": 33,
+  "微寒": 8,
+  "微溫": 4
+ },
+ "degree_top_formulas_by_clauses": [
+  {
+   "formula": "大承气汤",
+   "clauses": 27
+  },
+  {
+   "formula": "桂枝汤",
+   "clauses": 18
+  },
+  {
+   "formula": "小柴胡汤",
+   "clauses": 16
+  },
+  {
+   "formula": "五苓散",
+   "clauses": 11
+  },
+  {
+   "formula": "四逆汤",
+   "clauses": 10
+  },
+  {
+   "formula": "麻黄汤",
+   "clauses": 9
+  },
+  {
+   "formula": "白虎加人参汤",
+   "clauses": 7
+  },
+  {
+   "formula": "调胃承气汤",
+   "clauses": 6
+  },
+  {
+   "formula": "栀子豉汤",
+   "clauses": 6
+  },
+  {
+   "formula": "小承气汤",
+   "clauses": 6
+  },
+  {
+   "formula": "大陷胸汤",
+   "clauses": 5
+  },
+  {
+   "formula": "小青龙汤",
+   "clauses": 4
+  },
+  {
+   "formula": "小建中汤",
+   "clauses": 4
+  },
+  {
+   "formula": "大柴胡汤",
+   "clauses": 4
+  },
+  {
+   "formula": "猪苓汤",
+   "clauses": 4
+  },
+  {
+   "formula": "葛根汤",
+   "clauses": 3
+  },
+  {
+   "formula": "抵当汤",
+   "clauses": 3
+  },
+  {
+   "formula": "十枣汤",
+   "clauses": 3
+  },
+  {
+   "formula": "白虎汤",
+   "clauses": 3
+  },
+  {
+   "formula": "吴茱萸汤",
+   "clauses": 3
+  }
+ ],
+ "_types": {
+  "clause": 993,
+  "book": 2,
+  "chapter": 35,
+  "channel": 8,
+  "finding": 135,
+  "formula": 259,
+  "herb": 178,
+  "bencao": 122
+ }
+}

@@ -57,3 +57,6 @@ files:
   classics/bencao/MANIFEST.json:   {<<: *bc, title: 數據清單、來源 commit、校驗和}
   classics/nanjing/clauses.jsonl:  {<<: *nj, title: 難經 八十一難正文}
   classics/nanjing/MANIFEST.json:  {<<: *nj, title: 數據清單、來源 commit、校驗和}
+  graph/zhongjing_graph.json:      {<<: *shl, title: 張仲景知識圖譜（由傷寒論、金匱要略、本經數據派生；同時繼承 jinkui-sbck、bencao-sun-xingyan 授權）}
+  graph/zhongjing_nodes.csv:       {<<: *shl, title: 張仲景知識圖譜節點表}
+  graph/zhongjing_edges.csv:       {<<: *shl, title: 張仲景知識圖譜邊表}

@@ -12,7 +12,8 @@ license = { text = "Apache-2.0" }
 dependencies = ["PyYAML>=6", "numpy>=1.26", "Pillow>=10"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff>=0.6"]
+dev = ["pytest>=8", "ruff>=0.6", "scikit-learn>=1.4"]
+ml = ["scikit-learn>=1.4"]   # 仲景辨证模型
 ingest = ["opencc>=1.1"]   # 仅重新生成经典数据时需要
 
 [tool.setuptools.packages.find]
