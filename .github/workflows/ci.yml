@@ -22,6 +22,34 @@ jobs:
         run: ruff check src tests scripts
       - name: Unit tests
         run: pytest -q
+      - name: Validate scheduled research shell steps
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from subprocess import run
+          import yaml
+
+          for path in (Path(".github/workflows/_research.yml"), *Path(".github/workflows").glob("research-*.yml")):
+              for job in yaml.safe_load(path.read_text(encoding="utf-8"))["jobs"].values():
+                  for step in job.get("steps", []):
+                      if "run" in step:
+                          run(["bash", "-n"], input=step["run"], text=True, check=True)
+          PY
+      - name: Reproduce weekly candidate and monthly blocked proposal
+        run: |
+          python -m tcm_aire.research.tasks weekly --out verification
+          rc=0
+          python -m tcm_aire.research.tasks monthly --out verification || rc=$?
+          test "$rc" -eq 2
+          python -m tcm_aire.privacy.phi_scanner verification
+      - name: Upload synthetic research verification
+        uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-research-verification
+          path: |
+            verification/weekly/*.json
+            verification/monthly/*.json
+          if-no-files-found: error
 
   privacy:
     runs-on: ubuntu-latest

@@ -31,10 +31,24 @@ def latest_reports() -> dict[str, dict]:
     return out
 
 
-def history(cadence: str, n: int = 30) -> list[tuple[str, bool]]:
+def history(cadence: str, n: int = 30) -> list[tuple[str, str]]:
     d = REPORTS / cadence
     files = sorted(d.glob("*.json"))[-n:] if d.exists() else []
-    return [(f.stem, json.loads(f.read_text(encoding="utf-8"))["ok"]) for f in files]
+    return [(f.stem, report_state(json.loads(f.read_text(encoding="utf-8")))) for f in files]
+
+
+STATE_LABEL = {"completed": ("ok", "已完成"), "failed": ("fail", "失败"),
+               "blocked": ("muted", "受阻"), "not_implemented": ("muted", "未实现")}
+
+
+def report_state(report: dict) -> str:
+    if report.get("note", "").find("骨架") >= 0:
+        return "not_implemented"
+    if "status" in report:
+        return report["status"] if report["status"] in STATE_LABEL else "failed"
+    if any(report_state(task) == "not_implemented" for task in report.get("results", [])):
+        return "blocked"
+    return "completed" if report.get("ok") else "failed"
 
 
 def models() -> list[tuple]:
@@ -97,13 +111,14 @@ def render() -> str:
     for cad, label in (("daily", "每日"), ("weekly", "每周"), ("monthly", "每月")):
         r = reps.get(cad)
         if r:
-            state = "ok" if r["ok"] else "fail"
+            state, description = STATE_LABEL[report_state(r)]
             rows = "".join(
-                f"<li class='{ 'ok' if t['ok'] else 'fail' }'>{esc(t['task'])}"
-                f"<span>{'✓' if t['ok'] else '✗'}</span></li>" for t in r["results"]
+                f"<li class='{style}'>{esc(t['task'])}<span>{meaning}</span></li>"
+                for t in r["results"] for style, meaning in (STATE_LABEL[report_state(t)],)
             )
-            dots = "".join(f"<i class='{'ok' if ok else 'fail'}' title='{esc(d)}'></i>" for d, ok in history(cad))
-            cards += (f"<section class='card'><h3>{label}研究 <b class='{state}'>{'正常' if r['ok'] else '失败'}</b></h3>"
+            dots = "".join(f"<i class='{STATE_LABEL[s][0]}' title='{esc(d)} {STATE_LABEL[s][1]}'></i>"
+                           for d, s in history(cad))
+            cards += (f"<section class='card'><h3>{label}研究 <b class='{state}'>{description}</b></h3>"
                       f"<p class='muted'>{esc(r['generated_at'])}</p><div class='dots'>{dots}</div><ul>{rows}</ul></section>")
         else:
             cards += f"<section class='card'><h3>{label}研究</h3><p class='muted'>尚无运行记录</p></section>"

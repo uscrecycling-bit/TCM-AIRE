@@ -1,0 +1,12 @@
+{"id":"a","source":"synthetic-authoring","group":"train-1","split":"train","features":["便溏","乏力"],"label":"digestive"}
+{"id":"b","source":"synthetic-authoring","group":"train-2","split":"train","features":["便溏","納差"],"label":"digestive"}
+{"id":"c","source":"synthetic-authoring","group":"train-3","split":"train","features":["小便澀痛","小便黃"],"label":"urinary"}
+{"id":"d","source":"synthetic-authoring","group":"train-4","split":"train","features":["小便澀痛","小便不利"],"label":"urinary"}
+{"id":"e","source":"synthetic-authoring","group":"train-5","split":"train","features":["肛門灼熱","下重"],"label":"anorectal"}
+{"id":"f","source":"synthetic-authoring","group":"train-6","split":"train","features":["肛門灼熱","內痔"],"label":"anorectal"}
+{"id":"g","source":"synthetic-validation","group":"validation-1","split":"validation","features":["便溏","腹滿"],"label":"digestive"}
+{"id":"h","source":"synthetic-validation","group":"validation-2","split":"validation","features":["小便澀痛","夜尿多"],"label":"urinary"}
+{"id":"i","source":"synthetic-validation","group":"validation-3","split":"validation","features":["肛門灼熱","大便硬"],"label":"anorectal"}
+{"id":"j","source":"synthetic-heldout","group":"test-1","split":"test","features":["便溏","嘔"],"label":"digestive"}
+{"id":"k","source":"synthetic-heldout","group":"test-2","split":"test","features":["小便澀痛","會陰脹痛"],"label":"urinary"}
+{"id":"l","source":"synthetic-heldout","group":"test-3","split":"test","features":["肛門灼熱","大便黏滯"],"label":"anorectal"}

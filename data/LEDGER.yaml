@@ -43,6 +43,7 @@ _nj: &nj
   upstream_commit: 55292b759ae9eb8f1af5e88970f7983d2d9996d8
 
 files:
+  research/synthetic_elements.jsonl: {source_id: tcm-aire-v2-synthetic, license_id: synthetic, title: 工程验证用合成观测与人工标签}
   classics/shanghanlun/clauses.jsonl:  {<<: *shl, title: 傷寒論宋本 398 條（繁/簡、六經、方證關係、症狀、脈象）}
   classics/shanghanlun/formulas.jsonl: {<<: *shl, title: 傷寒論宋本 113 方（組成、原文劑量、煎服法）}
   classics/shanghanlun/herbs.jsonl:    {<<: *shl, title: 傷寒論用藥 85 味（頻次、所在方）}

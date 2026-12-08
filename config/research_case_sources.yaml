@@ -1,0 +1,4 @@
+# Only reviewed, redistributable rows listed in data/LEDGER.yaml may be enabled.
+# Each registration requires source_id, license_id, file (under research/cases/),
+# sha256, and reviewed_for_public_research. The public registry starts empty.
+sources: []

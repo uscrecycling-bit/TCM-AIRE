@@ -38,7 +38,8 @@ def test_evolution_only_proposes():
 
 def test_daily_cadence(tmp_path):
     rep = run_cadence("daily", tmp_path)
-    assert rep["ok"]
+    assert not rep["ok"] and rep["status"] == "blocked"
+    assert {r["task"]: r["status"] for r in rep["results"]}["knowledge_consistency"] == "completed"
     assert list((tmp_path / "daily").glob("*.json"))
 
 
