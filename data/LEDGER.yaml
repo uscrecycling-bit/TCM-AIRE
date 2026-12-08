@@ -31,3 +31,5 @@ files:
   classics/shanghanlun/formulas.jsonl: {<<: *shl, title: 傷寒論宋本 113 方（組成、原文劑量、煎服法）}
   classics/shanghanlun/herbs.jsonl:    {<<: *shl, title: 傷寒論用藥 85 味（頻次、所在方）}
   classics/shanghanlun/MANIFEST.json:  {<<: *shl, title: 數據清單、來源 commit、校驗和}
+  benchmarks/shl-formula-mc.jsonl: {<<: *shl, title: 評測題庫·方證對應四選一（124 題，由 clauses.jsonl 派生）}
+  benchmarks/shl-channel.jsonl:    {<<: *shl, title: 評測題庫·六經歸屬六選一（330 題，由 clauses.jsonl 派生）}

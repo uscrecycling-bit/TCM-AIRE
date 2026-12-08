@@ -1,0 +1,31 @@
+# 评测预注册：任务、主指标、参照基线、题库哈希。
+# 题库哈希在评测前固定；runner 发现哈希不一致会拒绝运行（防止事后改题）。
+# 修改本文件 = 修改评测方案，必须走 PR 并在 docs/design/EVALUATION_V1.md 记录原因。
+
+tasks:
+  shl-formula-mc:
+    description: 方证对应四选一（《伤寒论》宋本，方名遮蔽，同经方剂优先作干扰项）
+    items_sha256: c0e8699e78e74f1d692ff716cfa7a2ea6838e4cba002e34238a6709a0bb0dac5
+    primary_metric: accuracy
+    reference_baseline: rule-formula-overlap
+    alpha: 0.05
+    multiple_comparison: benjamini-hochberg
+  shl-channel:
+    description: 六经归属六选一（《伤寒论》宋本，六经名遮蔽）
+    items_sha256: 770e38fd5765564cc2ff33abf90e25b6d07c3df0902cbf56a184f65ff9728037
+    primary_metric: macro_f1
+    reference_baseline: rule-channel-bayes
+    alpha: 0.05
+    multiple_comparison: benjamini-hochberg
+
+# 外部评测集：授权确认后接入（需本地下载，不入仓库）
+external:
+  tcmeval-sdt:
+    url: https://www.nature.com/articles/s41597-025-04772-9
+    license: CC-BY-4.0
+    status: approved
+    note: 辨证思维评测集；V1.4 接入加载器
+  tcm-sd:
+    note: 徐州市中医院真实病历，148 个候选证候
+    license: null
+    status: pending
