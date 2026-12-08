@@ -155,3 +155,10 @@ def test_tongue_findings_loaded():
     load(con)
     n = con.execute("SELECT COUNT(DISTINCT clause_id) FROM clause_finding WHERE finding_type='tongue'").fetchone()[0]
     assert n == 7   # 第 129、130、137、168、221、222、230 条
+
+
+def test_data_files_use_lf_only():
+    """哈希预登记依赖字节一致：数据与题库文件不得含 CR（见 .gitattributes）。"""
+    root = DATA.parents[1]
+    for p in [*root.rglob("*.jsonl"), *root.rglob("*.json"), *root.rglob("*.yaml")]:
+        assert b"\r" not in p.read_bytes(), p
