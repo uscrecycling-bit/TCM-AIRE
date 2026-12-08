@@ -45,6 +45,10 @@ python scripts/build_dashboard.py           # 生成 dashboard/index.html
 
 ## 文档
 
+每日研究任务校验仓库中的《伤寒论》数据并重建 SQLite 知识库。本地快照在
+`reports/daily/knowledge.sqlite`；成功的 GitHub Actions 运行提供
+`tcm-aire-knowledge-snapshot` 下载包，内含快照和上游署名清单，保留 30 天。
+
 - [系统总体架构 V1.0](docs/architecture/ARCHITECTURE_V1.0.md)
 - [统一开发协议](docs/protocol/DEVELOPMENT_PROTOCOL.md)
 - [多 AI Agent 协作规则](AGENTS.md)

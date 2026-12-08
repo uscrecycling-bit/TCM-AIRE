@@ -1,5 +1,8 @@
+import hashlib
+import sqlite3
 import subprocess
 import sys
+from contextlib import closing
 from pathlib import Path
 
 from tcm_aire.common.contracts import ModuleRequest
@@ -40,6 +43,29 @@ def test_daily_cadence(tmp_path):
     rep = run_cadence("daily", tmp_path)
     assert rep["ok"]
     assert list((tmp_path / "daily").glob("*.json"))
+    snapshot = tmp_path / "daily" / "knowledge.sqlite"
+    knowledge = next(result for result in rep["results"] if result["task"] == "knowledge_consistency")
+    assert knowledge["sha256"] == hashlib.sha256(snapshot.read_bytes()).hexdigest()
+    with closing(sqlite3.connect(snapshot)) as con:
+        assert con.execute("SELECT COUNT(*) FROM classic_clause").fetchone() == (398,)
+        assert con.execute("PRAGMA foreign_key_check").fetchall() == []
+
+
+def test_daily_cadence_preserves_snapshot_on_manifest_failure(tmp_path, monkeypatch):
+    from tcm_aire.knowledge import load_classics
+
+    assert run_cadence("daily", tmp_path)["ok"]
+    snapshot = tmp_path / "daily" / "knowledge.sqlite"
+    original = snapshot.read_bytes()
+    source = tmp_path / "source"
+    source.mkdir()
+    (source / "MANIFEST.json").write_bytes((load_classics.DATA / "MANIFEST.json").read_bytes())
+    (source / "clauses.jsonl").write_text("{}\n", encoding="utf-8")
+    monkeypatch.setattr(load_classics, "DATA", source)
+
+    report = run_cadence("daily", tmp_path)
+    assert not report["ok"]
+    assert snapshot.read_bytes() == original
 
 
 def test_guard_scripts_pass():

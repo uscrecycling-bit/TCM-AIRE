@@ -6,7 +6,7 @@ daily:
   - schema_check             # 数据库结构自检
   - phi_scan                 # 数据目录隐私扫描
   - literature_collect       # 公开文献增量采集（V1.1：PubMed/CNKI 开放元数据）
-  - knowledge_consistency    # 知识库一致性：孤立术语、缺失出处
+  - knowledge_consistency    # 校验古籍快照，重建并检查 SQLite 知识库
 
 weekly:
   - math_regression

@@ -8,12 +8,15 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import sys
 import time
 import traceback
+from contextlib import closing
 from datetime import UTC, datetime
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import yaml
 
@@ -42,6 +45,34 @@ def _task_phi_scan() -> dict:
     return {"ok": not hits, "findings": len(hits)}
 
 
+def _task_knowledge_consistency(snapshot: Path) -> dict:
+    from ..governance.registry import connect
+    from ..knowledge.load_classics import DATA, load
+
+    manifest = json.loads((DATA / "MANIFEST.json").read_text(encoding="utf-8"))
+    for name in ("clauses.jsonl", "formulas.jsonl", "herbs.jsonl"):
+        content = (DATA / name).read_bytes().replace(b"\r\n", b"\n")
+        if hashlib.sha256(content).hexdigest() != manifest["sha256"][name]:
+            raise ValueError(f"Classics manifest hash mismatch: {name}")
+
+    with TemporaryDirectory(dir=snapshot.parent) as directory:
+        candidate = Path(directory) / snapshot.name
+        with closing(connect(candidate)) as con:
+            counts = load(con)
+            if counts["clauses"] != manifest["counts"]["clauses"] or not counts["clauses"]:
+                raise ValueError("Imported clause count does not match the classics manifest")
+            if con.execute("PRAGMA integrity_check").fetchall() != [("ok",)]:
+                raise ValueError("SQLite integrity check failed")
+            if con.execute("PRAGMA foreign_key_check").fetchone():
+                raise ValueError("SQLite foreign key check failed")
+        with candidate.open("rb") as fh:
+            digest = hashlib.file_digest(fh, "sha256").hexdigest()
+        candidate.replace(snapshot)
+
+    return {"ok": True, "counts": counts, "sha256": digest, "source": manifest["source"],
+            "license": manifest["license"], "snapshot": snapshot.name}
+
+
 def _task_placeholder(name: str):
     def run() -> dict:
         return {"ok": True, "note": f"{name}: V1.0 骨架，V1.1+ 接入"}
@@ -56,10 +87,14 @@ TASKS = {
 
 
 def run_cadence(cadence: str, out: Path) -> dict:
+    """Run the configured research tasks and write their report."""
     schedule = yaml.safe_load((ROOT / "config" / "research_schedule.yaml").read_text(encoding="utf-8"))
+    d = out / cadence
+    d.mkdir(parents=True, exist_ok=True)
+    tasks = {**TASKS, "knowledge_consistency": lambda: _task_knowledge_consistency(d / "knowledge.sqlite")}
     results = []
     for task in schedule[cadence]:
-        fn = TASKS.get(task, _task_placeholder(task))
+        fn = tasks.get(task, _task_placeholder(task))
         t0 = time.time()
         try:
             res = fn()
@@ -73,8 +108,6 @@ def run_cadence(cadence: str, out: Path) -> dict:
         "ok": all(r["ok"] for r in results),
         "results": results,
     }
-    d = out / cadence
-    d.mkdir(parents=True, exist_ok=True)
     (d / f"{report['generated_at'][:10]}.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     return report
 

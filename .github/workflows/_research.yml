@@ -30,6 +30,17 @@ jobs:
       - name: Build dashboard
         run: python scripts/build_dashboard.py
 
+      - name: Upload daily knowledge snapshot
+        if: inputs.cadence == 'daily' && steps.tasks.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: tcm-aire-knowledge-snapshot
+          path: |
+            reports/daily/knowledge.sqlite
+            data/classics/shanghanlun/MANIFEST.json
+          if-no-files-found: error
+          retention-days: 30
+
       - name: Open PR with results
         env:
           GH_TOKEN: ${{ github.token }}
