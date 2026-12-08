@@ -1,0 +1,65 @@
+# 古籍配伍与妊娠禁忌规则（公有领域）。研究用途；规则的严重程度分级须经医学审核。
+# 药名使用规范名（繁体）；members 列出该规则覆盖的常见写法与后世扩展（extension=true 为后世扩展，非歌诀原文）。
+# severity：contraindicated（禁用，阻断）/ avoid（避免，阻断）/ caution（慎用，警告）
+
+sources:
+  rumen_shiqin:
+    title: 儒門事親 卷十四（張從正，金代）——十八反歌最早出處
+    license_id: public-domain
+  taiping_shenghui:
+    title: 太平聖惠方 卷二「藥相反」（王懷隱等，北宋）——現存最早完整列舉十八反
+    license_id: public-domain
+  yijing_xiaoxue:
+    title: 十九畏歌（通常歸於劉純《醫經小學》，明代）
+    license_id: public-domain
+  renshen_jinji_ge:
+    title: 妊娠服藥禁忌歌（見《珍珠囊補遺藥性賦》等，歷代傳本文字略有出入）
+    license_id: public-domain
+  bencao_xupian:
+    title: 神農本草經 序錄（孫星衍輯本）：下藥「多毒，不可久服」
+    license_id: public-domain
+
+eighteen_incompatible:     # 十八反：一组药 与 另一组药 相反
+  - rule_id: 18F-GC
+    a: {name: 甘草, members: [甘草]}
+    b: [{name: 甘遂}, {name: 大戟}, {name: 海藻}, {name: 芫花}]
+    source: rumen_shiqin
+    verse: 藻戟遂芫俱戰草
+  - rule_id: 18F-WT
+    a: {name: 烏頭, members: [烏頭, 川烏, 草烏, 附子, 天雄], extension: [附子, 天雄]}
+    b: [{name: 半夏}, {name: 栝樓, members: [栝樓根, 栝樓實, 瓜蔞, 天花粉]},
+        {name: 貝母, members: [貝母, 川貝母, 浙貝母]}, {name: 白蘞}, {name: 白及, members: [白及, 白芨]}]
+    source: rumen_shiqin
+    verse: 半蔞貝蘞及攻烏
+    note: 附子、天雄與烏頭同株，列入為後世擴展；《太平聖惠方》所列不含白及
+  - rule_id: 18F-LL
+    a: {name: 藜蘆}
+    b: [{name: 人參}, {name: 沙參}, {name: 丹參}, {name: 玄參, members: [玄參, 元參]}, {name: 苦參},
+        {name: 細辛}, {name: 芍藥, members: [芍藥, 白芍, 赤芍]}]
+    source: rumen_shiqin
+    verse: 諸參辛芍叛藜蘆
+
+nineteen_fear:             # 十九畏：两药相畏
+  - {rule_id: 19W-01, a: 硫黃, b: 朴硝, b_members: [朴硝, 芒硝]}
+  - {rule_id: 19W-02, a: 水銀, b: 砒霜}
+  - {rule_id: 19W-03, a: 狼毒, b: 密陀僧}
+  - {rule_id: 19W-04, a: 巴豆, b: 牽牛, b_members: [牽牛, 牽牛子]}
+  - {rule_id: 19W-05, a: 丁香, b: 鬱金}
+  - {rule_id: 19W-06, a: 烏頭, a_members: [川烏, 草烏, 烏頭], b: 犀角}
+  - {rule_id: 19W-07, a: 牙硝, b: 三棱, b_members: [三棱, 荊三棱]}
+  - {rule_id: 19W-08, a: 桂, a_members: [官桂, 肉桂, 桂枝, 桂], b: 赤石脂}
+  - {rule_id: 19W-09, a: 人參, b: 五靈脂}
+
+pregnancy:                 # 妊娠服藥禁忌歌（severity 為 TCM-AIRE 初步分級，待醫學審核）
+  source: renshen_jinji_ge
+  avoid: [斑蝥, 蚖青, 水蛭, 虻蟲, 烏頭, 附子, 天雄, 野葛, 水銀, 巴豆, 蜈蚣, 三棱, 芫花, 麝香, 大戟,
+          雄黃, 雌黃, 硇砂, 乾漆, 地膽, 牽牛]
+  caution: [牛膝, 薏苡仁, 代赭石, 蟬蛻, 牙硝, 芒硝, 牡丹皮, 桂枝, 肉桂, 槐花, 皂莢, 半夏, 天南星,
+            通草, 瞿麥, 乾薑, 桃仁, 蟹爪, 茅根]
+  aliases: {代赭: 代赭石, 薏苡: 薏苡仁, 牡丹: 牡丹皮, 桂: 桂枝, 皂角: 皂莢, 南星: 天南星, 牽牛子: 牽牛}
+  note: 歌訣為歷史文獻；其中乾薑、半夏、桂枝、桃仁等仲景用於妊娠病（如乾薑人參半夏丸、桂枝茯苓丸），故列為 caution 而非阻斷。
+
+bencao_lower_grade:
+  source: bencao_xupian
+  severity: caution
+  note: 本經序錄謂下品「多毒，不可久服」；為歷史分類，不等於現代毒理結論，僅作提示。
