@@ -1,0 +1,190 @@
+{"herb_id": "herb:甘草", "name_trad": "甘草", "name_simp": "甘草", "formula_count": 76, "formulas": ["人參湯", "内補當歸建中湯", "升麻鼈甲湯", "半夏瀉心湯", "厚朴七物湯", "去桂加白朮湯", "去齒下湯", "四逆湯", "大青龍湯", "大黃䗪蟲丸", "大黃甘草湯", "奔豚湯", "小建中湯", "小柴胡湯", "小青龍加石膏湯", "小青龍湯", "括蔞桂枝湯", "排膿湯", "救溺死", "文蛤湯", "方越婢加朮湯", "朮附湯", "柴胡桂湯", "柴胡桂薑湯", "桂枝加桂湯", "桂枝加黃耆湯", "桂枝加龍骨牡蠣湯", "桂枝去芍藥加皂莢湯", "桂枝芍藥知母湯", "桂枝附子湯", "桂苓五味甘草湯", "桂苓味甘去桂四薑辛夏湯", "桂薑草棗黃辛附湯", "桔梗湯", "橘皮竹茹湯", "溫經湯", "澤漆湯", "炙甘草湯", "烏頭湯", "牡蠣湯", "王不留行散", "甘草乾薑茯苓白朮湯", "甘草小麥大棗湯", "甘草瀉心湯", "甘草粉蜜湯", "甘草附子湯", "甘草麻黃湯", "生薑甘草湯", "白虎人參湯", "白頭翁加甘草阿膠湯", "竹皮大丸", "竹葉湯", "紫參湯", "芎歸膠艾湯", "苓甘五味薑辛湯", "苓甘薑味辛夏仁黃湯", "苓芍薑味辛夏仁湯", "茯桂甘白湯", "茯苓杏仁甘草湯", "茯苓桂枝甘草大棗湯", "茯苓澤瀉湯", "葛根湯", "薯蕷丸", "越婢加半夏湯", "越婢湯", "通脈四逆湯", "酸棗湯", "防巳地黃湯", "防巳茯苓湯", "附子粳米湯", "風引湯", "麥門冬湯", "麻黃加朮湯", "麻黃附子湯", "黃土湯", "黃芩加半夏生薑湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:桂枝", "name_trad": "桂枝", "name_simp": "桂枝", "formula_count": 48, "formulas": ["侯氏黑散", "八味丸", "内補當歸建中湯", "厚朴七物湯", "土瓜根散", "大青龍湯", "天雄散", "小建中湯", "小青龍加石膏湯", "小青龍湯", "括蔞桂枝湯", "木防巳加茯苓芒硝湯", "木防巳湯", "柴胡桂湯", "柴胡桂薑湯", "桂枝加桂湯", "桂枝加黃耆湯", "桂枝加龍骨牡蠣湯", "桂枝去芍藥加皂莢湯", "桂枝湯", "桂枝芍藥知母湯", "桂枝茯苓丸", "桂枝附子湯", "桂苓五味甘草湯", "桂薑枳實湯", "桂薑草棗黃辛附湯", "治傷寒令愈不復紫石寒食散", "溫經湯", "澤漆湯", "炙甘草湯", "烏梅丸", "甘草附子湯", "竹皮大丸", "竹葉湯", "腎氣丸", "茯桂甘白湯", "茯苓桂枝甘草大棗湯", "茯苓澤瀉湯", "葛根湯", "薯蕷丸", "蜘蛛散", "防巳地黃湯", "防巳茯苓湯", "風引湯", "麻黃加朮湯", "黃耆桂枝五物湯", "黃耆桂苦酒湯", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:生薑", "name_trad": "生薑", "name_simp": "生姜", "formula_count": 42, "formulas": ["内補當歸建中湯", "半夏厚朴湯", "厚朴七物湯", "去桂加白朮湯", "大柴胡湯", "大青龍湯", "奔豚湯", "射干麻黃湯", "小半夏加茯苓湯", "小半夏湯", "小建中湯", "小柴胡湯", "括蔞桂枝湯", "排膿湯", "文蛤湯", "方越婢加朮湯", "柴胡桂湯", "桂枝加桂湯", "桂枝加黃耆湯", "桂枝加龍骨牡蠣湯", "桂枝去芍藥加皂莢湯", "桂枝芍藥知母湯", "桂枝附子湯", "桂薑枳實湯", "桂薑草棗黃辛附湯", "橘枳薑湯", "橘皮湯", "橘皮竹茹湯", "溫經湯", "澤漆湯", "炙甘草湯", "生薑甘草湯", "當歸生薑羊肉湯", "竹葉湯", "茯苓澤瀉湯", "茯苓飲", "茱萸湯", "葛根湯", "越婢加半夏湯", "越婢湯", "黃耆桂枝五物湯", "黃芩加半夏生薑湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:大棗", "name_trad": "大棗", "name_simp": "大枣", "formula_count": 36, "formulas": ["内補當歸建中湯", "半夏瀉心湯", "厚朴七物湯", "去桂加白朮湯", "大柴胡湯", "大青龍湯", "射干麻黃湯", "小建中湯", "小柴胡湯", "括蔞桂枝湯", "排膿湯", "文蛤湯", "方越婢加朮湯", "柴胡桂湯", "桂枝加桂湯", "桂枝加黃耆湯", "桂枝加龍骨牡蠣湯", "桂枝去芍藥加皂莢湯", "桂枝附子湯", "桂薑草棗黃辛附湯", "橘皮竹茹湯", "炙甘草湯", "甘草小麥大棗湯", "甘草瀉心湯", "生薑甘草湯", "竹葉湯", "茯苓桂枝甘草大棗湯", "茱萸湯", "葛根湯", "薯蕷丸", "越婢加半夏湯", "越婢湯", "附子粳米湯", "麥門冬湯", "黃耆桂枝五物湯", "黃芩加半夏生薑湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:芍藥", "name_trad": "芍藥", "name_simp": "芍药", "formula_count": 31, "formulas": ["内補當歸建中湯", "土瓜根散", "大柴胡湯", "大黃䗪蟲丸", "奔豚湯", "小建中湯", "小青龍加石膏湯", "小青龍湯", "括蔞桂枝湯", "排膿散", "枳實芍藥散", "柴胡桂湯", "桂枝加桂湯", "桂枝加黃耆湯", "桂枝加龍骨牡蠣湯", "桂枝芍藥知母湯", "桂枝茯苓丸", "溫經湯", "烏頭湯", "王不留行散", "甘遂半夏湯", "當歸散", "當歸芍藥散", "芎歸膠艾湯", "葛根湯", "薯蕷丸", "麻子仁丸", "黃耆桂枝五物湯", "黃耆桂苦酒湯", "黃芩加半夏生薑湯", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:半夏", "name_trad": "半夏", "name_simp": "半夏", "formula_count": 30, "formulas": ["乾薑人參半夏丸", "半夏乾薑散", "半夏厚朴湯", "半夏瀉心湯", "半夏麻黃丸", "厚朴麻黃湯", "大半夏湯", "大柴胡湯", "奔豚湯", "小半夏加茯苓湯", "小半夏湯", "小柴胡湯", "小青龍加石膏湯", "小青龍湯", "括蔞薤白半夏湯", "柴胡桂湯", "桂苓味甘去桂四薑辛夏湯", "溫經湯", "澤漆湯", "甘草瀉心湯", "甘遂半夏湯", "生薑半夏湯", "苓甘薑味辛夏仁黃湯", "苓芍薑味辛夏仁湯", "赤丸", "越婢加半夏湯", "附子粳米湯", "麥門冬湯", "黃芩加半夏生薑湯", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:茯苓", "name_trad": "茯苓", "name_simp": "茯苓", "formula_count": 29, "formulas": ["五苓散", "侯氏黑散", "八味丸", "半夏厚朴湯", "小半夏加茯苓湯", "括蔞瞿麥丸", "木防巳加茯苓芒硝湯", "桂枝茯苓丸", "桂苓五味甘草湯", "桂苓味甘去桂四薑辛夏湯", "甘草乾薑茯苓白朮湯", "當歸芍藥散", "腎氣丸", "苓甘五味薑辛湯", "苓甘薑味辛夏仁黃湯", "苓芍薑味辛夏仁湯", "茯桂甘白湯", "茯苓戎鹽湯", "茯苓杏仁甘草湯", "茯苓桂枝甘草大棗湯", "茯苓澤瀉湯", "茯苓飲", "葵子茯苓散", "薯蕷丸", "豬苓散", "豬苓湯", "赤丸", "酸棗湯", "防巳茯苓湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:乾薑", "name_trad": "乾薑", "name_simp": "干姜", "formula_count": 28, "formulas": ["九痛丸", "乾薑人參半夏丸", "人參湯", "侯氏黑散", "半夏乾薑散", "半夏瀉心湯", "厚朴麻黃湯", "四逆湯", "大建中湯", "小青龍加石膏湯", "小青龍湯", "柏葉湯", "柴胡桂薑湯", "桂苓味甘去桂四薑辛夏湯", "桃花湯", "治傷寒令愈不復紫石寒食散", "烏梅丸", "王不留行散", "甘草乾薑茯苓白朮湯", "甘草瀉心湯", "苓甘五味薑辛湯", "苓甘薑味辛夏仁黃湯", "苓芍薑味辛夏仁湯", "薯蕷丸", "赤石脂丸", "通脈四逆湯", "風引湯", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:人參", "name_trad": "人參", "name_simp": "人参", "formula_count": 25, "formulas": ["九痛丸", "乾薑人參半夏丸", "人參湯", "侯氏黑散", "半夏瀉心湯", "大半夏湯", "大建中湯", "小柴胡湯", "木防巳加茯苓芒硝湯", "木防巳湯", "柴胡桂湯", "橘皮竹茹湯", "溫經湯", "澤漆湯", "炙甘草湯", "烏梅丸", "甘草瀉心湯", "生薑甘草湯", "白虎人參湯", "竹葉湯", "茯苓飲", "茱萸湯", "薯蕷丸", "麥門冬湯", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:大黃", "name_trad": "大黃", "name_simp": "大黄", "formula_count": 23, "formulas": ["下瘀血湯", "厚朴七物湯", "厚朴三物湯", "厚朴大黃湯", "大承氣湯", "大柴胡湯", "大黃䗪蟲丸", "大黃牡丹湯", "大黃甘草湯", "大黃甘遂湯", "大黃硝石湯", "大黃附子湯", "小承氣湯", "抵當湯", "救溺死", "梔子大黃湯", "瀉心湯", "苓甘薑味辛夏仁黃湯", "茵陳湯", "防椒葶黃丸", "風引湯", "麻子仁丸", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:白朮", "name_trad": "白朮", "name_simp": "白术", "formula_count": 23, "formulas": ["五苓散", "人參湯", "侯氏黑散", "去桂加白朮湯", "天雄散", "方越婢加朮湯", "朮附湯", "枳朮湯", "桂枝芍藥知母湯", "澤瀉湯", "甘草乾薑茯苓白朮湯", "甘草附子湯", "當歸散", "當歸芍藥散", "白朮散", "茯桂甘白湯", "茯苓戎鹽湯", "茯苓澤瀉湯", "茯苓飲", "薯蕷丸", "豬苓散", "麻黃加朮湯", "黃土湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:麻黃", "name_trad": "麻黃", "name_simp": "麻黄", "formula_count": 21, "formulas": ["三黃湯", "半夏麻黃丸", "厚朴麻黃湯", "去齒下湯", "大青龍湯", "射干麻黃湯", "小青龍加石膏湯", "小青龍湯", "文蛤湯", "方越婢加朮湯", "桂枝芍藥知母湯", "桂薑草棗黃辛附湯", "烏頭湯", "牡蠣湯", "甘草麻黃湯", "葛根湯", "越婢加半夏湯", "越婢湯", "麻黃加朮湯", "麻黃醇酒湯", "麻黃附子湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:附子", "name_trad": "附子", "name_simp": "附子", "formula_count": 20, "formulas": ["九痛丸", "八味丸", "去桂加白朮湯", "四逆湯", "大黃附子湯", "括蔞瞿麥丸", "朮附湯", "桂枝芍藥知母湯", "桂枝附子湯", "桂薑草棗黃辛附湯", "烏梅丸", "甘草附子湯", "竹葉湯", "腎氣丸", "薏苡附子敗醬散", "赤石脂丸", "通脈四逆湯", "附子粳米湯", "麻黃附子湯", "黃土湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:黃芩", "name_trad": "黃芩", "name_simp": "黄芩", "formula_count": 18, "formulas": ["三物黃芩湯", "三黃湯", "侯氏黑散", "半夏瀉心湯", "大柴胡湯", "大黃䗪蟲丸", "奔豚湯", "小柴胡湯", "柴胡桂湯", "柴胡桂薑湯", "澤漆湯", "瀉心湯", "王不留行散", "甘草瀉心湯", "當歸散", "黃土湯", "黃芩加半夏生薑湯", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:枳實", "name_trad": "枳實", "name_simp": "枳实", "formula_count": 15, "formulas": ["厚朴七物湯", "厚朴三物湯", "厚朴大黃湯", "大承氣湯", "大柴胡湯", "小承氣湯", "排膿散", "枳實芍藥散", "枳朮湯", "桂枝湯", "桂薑枳實湯", "梔子大黃湯", "橘枳薑湯", "茯苓飲", "麻子仁丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:細辛", "name_trad": "細辛", "name_simp": "细辛", "formula_count": 14, "formulas": ["三黃湯", "侯氏黑散", "厚朴麻黃湯", "大黃附子湯", "射干麻黃湯", "小青龍加石膏湯", "小青龍湯", "桂苓味甘去桂四薑辛夏湯", "桂薑草棗黃辛附湯", "烏梅丸", "苓甘五味薑辛湯", "苓甘薑味辛夏仁黃湯", "苓芍薑味辛夏仁湯", "赤丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:杏仁", "name_trad": "杏仁", "name_simp": "杏仁", "formula_count": 13, "formulas": ["厚朴麻黃湯", "去齒下湯", "大青龍湯", "大黃䗪蟲丸", "文蛤湯", "治食馬肉中毒欲死", "礬石丸", "苓甘薑味辛夏仁黃湯", "苓芍薑味辛夏仁湯", "茯苓杏仁甘草湯", "薯蕷丸", "麻子仁丸", "麻黃加朮湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:當歸", "name_trad": "當歸", "name_simp": "当归", "formula_count": 13, "formulas": ["侯氏黑散", "内補當歸建中湯", "升麻鼈甲湯", "奔豚湯", "溫經湯", "烏梅丸", "當歸散", "當歸生薑羊肉湯", "當歸芍藥散", "當歸貝母苦參丸", "芎歸膠艾湯", "薯蕷丸", "赤小豆當歸散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:厚朴", "name_trad": "厚朴", "name_simp": "厚朴", "formula_count": 12, "formulas": ["半夏厚朴湯", "厚朴七物湯", "厚朴三物湯", "厚朴大黃湯", "厚朴麻黃湯", "大承氣湯", "小承氣湯", "桂枝湯", "王不留行散", "退五臟虛熱四時加減柴胡飲子", "麻子仁丸", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:石膏", "name_trad": "石膏", "name_simp": "石膏", "formula_count": 11, "formulas": ["厚朴麻黃湯", "大青龍湯", "小青龍加石膏湯", "文蛤湯", "方越婢加朮湯", "木防巳湯", "白虎人參湯", "竹皮大丸", "越婢加半夏湯", "越婢湯", "風引湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:阿膠", "name_trad": "阿膠", "name_simp": "阿胶", "formula_count": 9, "formulas": ["大黃甘遂湯", "溫經湯", "炙甘草湯", "白頭翁加甘草阿膠湯", "芎歸膠艾湯", "薯蕷丸", "豬苓湯", "黃土湯", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:桃仁", "name_trad": "桃仁", "name_simp": "桃仁", "formula_count": 8, "formulas": ["下瘀血湯", "大黃䗪蟲丸", "大黃牡丹湯", "抵當湯", "救溺死", "桂枝茯苓丸", "葦莖湯", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:桔梗", "name_trad": "桔梗", "name_simp": "桔梗", "formula_count": 7, "formulas": ["侯氏黑散", "排膿散", "排膿湯", "桔梗湯", "治傷寒令愈不復紫石寒食散", "竹葉湯", "薯蕷丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:乾地黃", "name_trad": "乾地黃", "name_simp": "干地黄", "formula_count": 7, "formulas": ["三物黃芩湯", "八味丸", "大黃䗪蟲丸", "腎氣丸", "芎歸膠艾湯", "薯蕷丸", "黃土湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:澤瀉", "name_trad": "澤瀉", "name_simp": "泽泻", "formula_count": 7, "formulas": ["五苓散", "八味丸", "澤瀉湯", "當歸芍藥散", "腎氣丸", "茯苓澤瀉湯", "豬苓湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:黃連", "name_trad": "黃連", "name_simp": "黄连", "formula_count": 6, "formulas": ["半夏瀉心湯", "瀉心湯", "烏梅丸", "甘草瀉心湯", "白頭翁加甘草阿膠湯", "白頭翁湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:柴胡", "name_trad": "柴胡", "name_simp": "柴胡", "formula_count": 6, "formulas": ["大柴胡湯", "小柴胡湯", "柴胡桂湯", "柴胡桂薑湯", "薯蕷丸", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:牡蠣", "name_trad": "牡蠣", "name_simp": "牡蛎", "formula_count": 6, "formulas": ["侯氏黑散", "柴胡桂薑湯", "桂枝加龍骨牡蠣湯", "牡蠣湯", "白朮散", "風引湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:防風", "name_trad": "防風", "name_simp": "防风", "formula_count": 6, "formulas": ["侯氏黑散", "桂枝芍藥知母湯", "治傷寒令愈不復紫石寒食散", "竹葉湯", "薯蕷丸", "防巳地黃湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:芎藭", "name_trad": "芎藭", "name_simp": "芎䓖", "formula_count": 6, "formulas": ["侯氏黑散", "奔豚湯", "溫經湯", "當歸芍藥散", "薯蕷丸", "酸棗湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:五味子", "name_trad": "五味子", "name_simp": "五味子", "formula_count": 5, "formulas": ["厚朴麻黃湯", "射干麻黃湯", "小青龍加石膏湯", "小青龍湯", "桂苓五味甘草湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:括蔞根", "name_trad": "括蔞根", "name_simp": "括蒌根", "formula_count": 4, "formulas": ["括蔞桂枝湯", "括蔞瞿麥丸", "柴胡桂薑湯", "治傷寒令愈不復紫石寒食散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:粳米", "name_trad": "粳米", "name_simp": "粳米", "formula_count": 4, "formulas": ["桃花湯", "白虎人參湯", "附子粳米湯", "麥門冬湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:龍骨", "name_trad": "龍骨", "name_simp": "龙骨", "formula_count": 4, "formulas": ["天雄散", "桂枝加龍骨牡蠣湯", "蜀漆散", "風引湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:礬石", "name_trad": "礬石", "name_simp": "矾石", "formula_count": 4, "formulas": ["侯氏黑散", "消礬散", "礬石丸", "礬石湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:滑石", "name_trad": "滑石", "name_simp": "滑石", "formula_count": 4, "formulas": ["滑石白魚散", "蒲灰散", "豬苓湯", "風引湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:赤石脂", "name_trad": "赤石脂", "name_simp": "赤石脂", "formula_count": 4, "formulas": ["桃花湯", "治傷寒令愈不復紫石寒食散", "赤石脂丸", "風引湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:黃耆", "name_trad": "黃耆", "name_simp": "黄耆", "formula_count": 4, "formulas": ["桂枝加黃耆湯", "防巳茯苓湯", "黃耆桂枝五物湯", "黃耆桂苦酒湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:麥門冬", "name_trad": "麥門冬", "name_simp": "麦门冬", "formula_count": 4, "formulas": ["溫經湯", "炙甘草湯", "薯蕷丸", "麥門冬湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:橘皮", "name_trad": "橘皮", "name_simp": "橘皮", "formula_count": 4, "formulas": ["橘枳薑湯", "橘皮湯", "橘皮竹茹湯", "茯苓飲"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:五味", "name_trad": "五味", "name_simp": "五味", "formula_count": 4, "formulas": ["桂苓味甘去桂四薑辛夏湯", "苓甘五味薑辛湯", "苓甘薑味辛夏仁黃湯", "苓芍薑味辛夏仁湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:梔子", "name_trad": "梔子", "name_simp": "栀子", "formula_count": 4, "formulas": ["大黃硝石湯", "梔子大黃湯", "梔子豉湯", "茵陳湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:知母", "name_trad": "知母", "name_simp": "知母", "formula_count": 3, "formulas": ["桂枝芍藥知母湯", "白虎人參湯", "酸棗湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:葶藶", "name_trad": "葶藶", "name_simp": "葶苈", "formula_count": 3, "formulas": ["小兒疳蟲蝕齒", "防椒葶黃丸", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:牡丹", "name_trad": "牡丹", "name_simp": "牡丹", "formula_count": 3, "formulas": ["大黃牡丹湯", "桂枝茯苓丸", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:牡丹皮", "name_trad": "牡丹皮", "name_simp": "牡丹皮", "formula_count": 3, "formulas": ["八味丸", "溫經湯", "腎氣丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:䗪蟲", "name_trad": "䗪蟲", "name_simp": "䗪虫", "formula_count": 3, "formulas": ["下瘀血湯", "土瓜根散", "大黃䗪蟲丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:薏苡仁", "name_trad": "薏苡仁", "name_simp": "薏苡仁", "formula_count": 3, "formulas": ["葦莖湯", "薏苡附子敗醬散", "薏苡附子散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:薤白", "name_trad": "薤白", "name_simp": "薤白", "formula_count": 3, "formulas": ["括蔞薤白半夏湯", "括蔞薤白白酒湯", "桂枝湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蜀椒", "name_trad": "蜀椒", "name_simp": "蜀椒", "formula_count": 3, "formulas": ["大建中湯", "白朮散", "赤石脂丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:烏頭", "name_trad": "烏頭", "name_simp": "乌头", "formula_count": 3, "formulas": ["烏頭桂枝湯", "赤丸", "赤石脂丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:吳茱萸", "name_trad": "吳茱萸", "name_simp": "吴茱萸", "formula_count": 3, "formulas": ["九痛丸", "溫經湯", "茱萸湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:甘遂", "name_trad": "甘遂", "name_simp": "甘遂", "formula_count": 3, "formulas": ["十棗湯", "大黃甘遂湯", "甘遂半夏湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:豬苓", "name_trad": "豬苓", "name_simp": "猪苓", "formula_count": 3, "formulas": ["五苓散", "豬苓散", "豬苓湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:文蛤", "name_trad": "文蛤", "name_simp": "文蛤", "formula_count": 3, "formulas": ["文蛤散", "文蛤湯", "治傷寒令愈不復紫石寒食散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:芎窮", "name_trad": "芎窮", "name_simp": "芎穷", "formula_count": 3, "formulas": ["當歸散", "白朮散", "芎歸膠艾湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:葛根", "name_trad": "葛根", "name_simp": "葛根", "formula_count": 2, "formulas": ["竹葉湯", "葛根湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:芒硝", "name_trad": "芒硝", "name_simp": "芒硝", "formula_count": 2, "formulas": ["大承氣湯", "木防巳加茯苓芒硝湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:赤小豆", "name_trad": "赤小豆", "name_simp": "赤小豆", "formula_count": 2, "formulas": ["瓜蒂散", "赤小豆當歸散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:雄黃", "name_trad": "雄黃", "name_simp": "雄黄", "formula_count": 2, "formulas": ["升麻鼈甲湯", "小兒疳蟲蝕齒"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:瞿麥", "name_trad": "瞿麥", "name_simp": "瞿麦", "formula_count": 2, "formulas": ["括蔞瞿麥丸", "鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蜀漆", "name_trad": "蜀漆", "name_simp": "蜀漆", "formula_count": 2, "formulas": ["牡蠣湯", "蜀漆散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:紫石英", "name_trad": "紫石英", "name_simp": "紫石英", "formula_count": 2, "formulas": ["治傷寒令愈不復紫石寒食散", "風引湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:防已", "name_trad": "防已", "name_simp": "防已", "formula_count": 2, "formulas": ["防巳地黃湯", "防巳茯苓湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:大附子", "name_trad": "大附子", "name_simp": "大附子", "formula_count": 2, "formulas": ["薏苡附子散", "頭風摩散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:山茱萸", "name_trad": "山茱萸", "name_simp": "山茱萸", "formula_count": 2, "formulas": ["八味丸", "腎氣丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:署蕷", "name_trad": "署蕷", "name_simp": "署蓣", "formula_count": 2, "formulas": ["八味丸", "腎氣丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:薯蕷", "name_trad": "薯蕷", "name_simp": "薯蓣", "formula_count": 2, "formulas": ["括蔞瞿麥丸", "薯蕷丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蝱蟲", "name_trad": "蝱蟲", "name_simp": "蝱虫", "formula_count": 2, "formulas": ["大黃䗪蟲丸", "抵當湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:水蛭", "name_trad": "水蛭", "name_simp": "水蛭", "formula_count": 2, "formulas": ["大黃䗪蟲丸", "抵當湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:皂莢", "name_trad": "皂莢", "name_simp": "皂荚", "formula_count": 2, "formulas": ["桂枝去芍藥加皂莢湯", "皂莢丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:小麥", "name_trad": "小麥", "name_simp": "小麦", "formula_count": 2, "formulas": ["厚朴麻黃湯", "甘草小麥大棗湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:紫參", "name_trad": "紫參", "name_simp": "紫参", "formula_count": 2, "formulas": ["澤漆湯", "紫參湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:括蔞實", "name_trad": "括蔞實", "name_simp": "括蒌实", "formula_count": 2, "formulas": ["括蔞薤白半夏湯", "括蔞薤白白酒湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:白酒", "name_trad": "白酒", "name_simp": "白酒", "formula_count": 2, "formulas": ["括蔞薤白半夏湯", "括蔞薤白白酒湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:木防巳", "name_trad": "木防巳", "name_simp": "木防巳", "formula_count": 2, "formulas": ["木防巳加茯苓芒硝湯", "木防巳湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:亂髮", "name_trad": "亂髮", "name_simp": "乱发", "formula_count": 2, "formulas": ["救溺死", "滑石白魚散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:白頭翁", "name_trad": "白頭翁", "name_simp": "白头翁", "formula_count": 2, "formulas": ["白頭翁加甘草阿膠湯", "白頭翁湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:秦皮", "name_trad": "秦皮", "name_simp": "秦皮", "formula_count": 2, "formulas": ["白頭翁加甘草阿膠湯", "白頭翁湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:香豉", "name_trad": "香豉", "name_simp": "香豉", "formula_count": 2, "formulas": ["梔子豉湯", "治食馬肉中毒欲死"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:川椒", "name_trad": "川椒", "name_simp": "川椒", "formula_count": 2, "formulas": ["烏梅丸", "王不留行散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:苦參", "name_trad": "苦參", "name_simp": "苦参", "formula_count": 2, "formulas": ["三物黃芩湯", "當歸貝母苦參丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:升麻", "name_trad": "升麻", "name_simp": "升麻", "formula_count": 1, "formulas": ["升麻鼈甲湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蜀椒兩", "name_trad": "蜀椒兩", "name_simp": "蜀椒两", "formula_count": 1, "formulas": ["升麻鼈甲湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:鼈甲手指大一片", "name_trad": "鼈甲手指大一片", "name_simp": "鼈甲手指大一片", "formula_count": 1, "formulas": ["升麻鼈甲湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:鼈甲", "name_trad": "鼈甲", "name_simp": "鼈甲", "formula_count": 1, "formulas": ["鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:烏扇", "name_trad": "烏扇", "name_simp": "乌扇", "formula_count": 1, "formulas": ["鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:鼠婦", "name_trad": "鼠婦", "name_simp": "鼠妇", "formula_count": 1, "formulas": ["鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:石韋", "name_trad": "石韋", "name_simp": "石韦", "formula_count": 1, "formulas": ["鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:紫葳", "name_trad": "紫葳", "name_simp": "紫葳", "formula_count": 1, "formulas": ["鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蟲", "name_trad": "蟲", "name_simp": "虫", "formula_count": 1, "formulas": ["鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蜂巢", "name_trad": "蜂巢", "name_simp": "蜂巢", "formula_count": 1, "formulas": ["鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:赤消", "name_trad": "赤消", "name_simp": "赤消", "formula_count": 1, "formulas": ["鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蜣蜋", "name_trad": "蜣蜋", "name_simp": "蜣蜋", "formula_count": 1, "formulas": ["鼈甲煎丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:雲毋", "name_trad": "雲毋", "name_simp": "云毋", "formula_count": 1, "formulas": ["蜀漆散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:者。菊花", "name_trad": "者。菊花", "name_simp": "者。菊花", "formula_count": 1, "formulas": ["侯氏黑散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:寒水石", "name_trad": "寒水石", "name_simp": "寒水石", "formula_count": 1, "formulas": ["風引湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:白石脂", "name_trad": "白石脂", "name_simp": "白石脂", "formula_count": 1, "formulas": ["風引湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:鹽", "name_trad": "鹽", "name_simp": "盐", "formula_count": 1, "formulas": ["頭風摩散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:黃氐", "name_trad": "黃氐", "name_simp": "黄氐", "formula_count": 1, "formulas": ["烏頭湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:川烏", "name_trad": "川烏", "name_simp": "川乌", "formula_count": 1, "formulas": ["烏頭湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:獨活", "name_trad": "獨活", "name_simp": "独活", "formula_count": 1, "formulas": ["三黃湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:黃茋", "name_trad": "黃茋", "name_simp": "黄茋", "formula_count": 1, "formulas": ["三黃湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:天雄", "name_trad": "天雄", "name_simp": "天雄", "formula_count": 1, "formulas": ["天雄散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:膠飴", "name_trad": "膠飴", "name_simp": "胶饴", "formula_count": 1, "formulas": ["小建中湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:麯", "name_trad": "麯", "name_simp": "曲", "formula_count": 1, "formulas": ["薯蕷丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:豆黃卷", "name_trad": "豆黃卷", "name_simp": "豆黄卷", "formula_count": 1, "formulas": ["薯蕷丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:白歛", "name_trad": "白歛", "name_simp": "白歛", "formula_count": 1, "formulas": ["薯蕷丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:酸棗仁", "name_trad": "酸棗仁", "name_simp": "酸枣仁", "formula_count": 1, "formulas": ["酸棗湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:乾漆", "name_trad": "乾漆", "name_simp": "干漆", "formula_count": 1, "formulas": ["大黃䗪蟲丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蠐螬", "name_trad": "蠐螬", "name_simp": "蛴螬", "formula_count": 1, "formulas": ["大黃䗪蟲丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:麻仁", "name_trad": "麻仁", "name_simp": "麻仁", "formula_count": 1, "formulas": ["炙甘草湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:生地黃", "name_trad": "生地黃", "name_simp": "生地黄", "formula_count": 1, "formulas": ["炙甘草湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:射干", "name_trad": "射干", "name_simp": "射干", "formula_count": 1, "formulas": ["射干麻黃湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:紫苑", "name_trad": "紫苑", "name_simp": "紫苑", "formula_count": 1, "formulas": ["射干麻黃湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:欵冬花", "name_trad": "欵冬花", "name_simp": "欵冬花", "formula_count": 1, "formulas": ["射干麻黃湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:半夏大者、洗、", "name_trad": "半夏大者、洗、", "name_simp": "半夏大者、洗、", "formula_count": 1, "formulas": ["射干麻黃湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:澤漆", "name_trad": "澤漆", "name_simp": "泽漆", "formula_count": 1, "formulas": ["澤漆湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:白前", "name_trad": "白前", "name_simp": "白前", "formula_count": 1, "formulas": ["澤漆湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:葦莖", "name_trad": "葦莖", "name_simp": "苇茎", "formula_count": 1, "formulas": ["葦莖湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:瓜辦", "name_trad": "瓜辦", "name_simp": "瓜办", "formula_count": 1, "formulas": ["葦莖湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:生葛", "name_trad": "生葛", "name_simp": "生葛", "formula_count": 1, "formulas": ["奔豚湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:甘李根白皮", "name_trad": "甘李根白皮", "name_simp": "甘李根白皮", "formula_count": 1, "formulas": ["奔豚湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:括蔞", "name_trad": "括蔞", "name_simp": "括蒌", "formula_count": 1, "formulas": ["桂枝湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:生狼牙", "name_trad": "生狼牙", "name_simp": "生狼牙", "formula_count": 1, "formulas": ["九痛丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:巴豆", "name_trad": "巴豆", "name_simp": "巴豆", "formula_count": 1, "formulas": ["九痛丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:羊肉", "name_trad": "羊肉", "name_simp": "羊肉", "formula_count": 1, "formulas": ["當歸生薑羊肉湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:瓜蒂", "name_trad": "瓜蒂", "name_simp": "瓜蒂", "formula_count": 1, "formulas": ["瓜蒂散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:麻子仁", "name_trad": "麻子仁", "name_simp": "麻子仁", "formula_count": 1, "formulas": ["麻子仁丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:甘草如指大", "name_trad": "甘草如指大", "name_simp": "甘草如指大", "formula_count": 1, "formulas": ["甘遂半夏湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:芫花", "name_trad": "芫花", "name_simp": "芫花", "formula_count": 1, "formulas": ["十棗湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:大戟", "name_trad": "大戟", "name_simp": "大戟", "formula_count": 1, "formulas": ["十棗湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:防巳", "name_trad": "防巳", "name_simp": "防巳", "formula_count": 1, "formulas": ["防椒葶黃丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:椒目", "name_trad": "椒目", "name_simp": "椒目", "formula_count": 1, "formulas": ["防椒葶黃丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:桂", "name_trad": "桂", "name_simp": "桂", "formula_count": 1, "formulas": ["五苓散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蒲灰", "name_trad": "蒲灰", "name_simp": "蒲灰", "formula_count": 1, "formulas": ["蒲灰散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:白魚", "name_trad": "白魚", "name_simp": "白鱼", "formula_count": 1, "formulas": ["滑石白魚散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:戎鹽彈丸大", "name_trad": "戎鹽彈丸大", "name_simp": "戎盐弹丸大", "formula_count": 1, "formulas": ["茯苓戎鹽湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:茵陳蒿", "name_trad": "茵陳蒿", "name_simp": "茵陈蒿", "formula_count": 1, "formulas": ["茵陳湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:消石", "name_trad": "消石", "name_simp": "消石", "formula_count": 1, "formulas": ["消礬散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:豉", "name_trad": "豉", "name_simp": "豉", "formula_count": 1, "formulas": ["梔子大黃湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:豬膏", "name_trad": "豬膏", "name_simp": "猪膏", "formula_count": 1, "formulas": ["豬膏髮煎"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:亂髮如雞子大", "name_trad": "亂髮如雞子大", "name_simp": "乱发如鸡子大", "formula_count": 1, "formulas": ["豬膏髮煎"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:黃檗", "name_trad": "黃檗", "name_simp": "黄檗", "formula_count": 1, "formulas": ["大黃硝石湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:硝石", "name_trad": "硝石", "name_simp": "硝石", "formula_count": 1, "formulas": ["大黃硝石湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:柏葉", "name_trad": "柏葉", "name_simp": "柏叶", "formula_count": 1, "formulas": ["柏葉湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:艾", "name_trad": "艾", "name_simp": "艾", "formula_count": 1, "formulas": ["柏葉湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:竃中黃土", "name_trad": "竃中黃土", "name_simp": "竃中黄土", "formula_count": 1, "formulas": ["黃土湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:白蜜", "name_trad": "白蜜", "name_simp": "白蜜", "formula_count": 1, "formulas": ["大半夏湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:生薑汁", "name_trad": "生薑汁", "name_simp": "生姜汁", "formula_count": 1, "formulas": ["生薑半夏湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:竹茹", "name_trad": "竹茹", "name_simp": "竹茹", "formula_count": 1, "formulas": ["橘皮竹茹湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:黃柏", "name_trad": "黃柏", "name_simp": "黄柏", "formula_count": 1, "formulas": ["白頭翁湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:訶梨勒", "name_trad": "訶梨勒", "name_simp": "诃梨勒", "formula_count": 1, "formulas": ["訶梨勒散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:敗醬", "name_trad": "敗醬", "name_simp": "败酱", "formula_count": 1, "formulas": ["薏苡附子敗醬散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:瓜子", "name_trad": "瓜子", "name_simp": "瓜子", "formula_count": 1, "formulas": ["大黃牡丹湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:芒消", "name_trad": "芒消", "name_simp": "芒消", "formula_count": 1, "formulas": ["大黃牡丹湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:王不留行", "name_trad": "王不留行", "name_simp": "王不留行", "formula_count": 1, "formulas": ["王不留行散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蒴藋細葉", "name_trad": "蒴藋細葉", "name_simp": "蒴藋细叶", "formula_count": 1, "formulas": ["王不留行散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:桑東南根白皮", "name_trad": "桑東南根白皮", "name_simp": "桑东南根白皮", "formula_count": 1, "formulas": ["王不留行散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:雞屎白", "name_trad": "雞屎白", "name_simp": "鸡屎白", "formula_count": 1, "formulas": ["雞屎白散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蜘蛛", "name_trad": "蜘蛛", "name_simp": "蜘蛛", "formula_count": 1, "formulas": ["蜘蛛散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:粉", "name_trad": "粉", "name_simp": "粉", "formula_count": 1, "formulas": ["甘草粉蜜湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蜜", "name_trad": "蜜", "name_simp": "蜜", "formula_count": 1, "formulas": ["甘草粉蜜湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:烏梅", "name_trad": "烏梅", "name_simp": "乌梅", "formula_count": 1, "formulas": ["烏梅丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:黃蘗", "name_trad": "黃蘗", "name_simp": "黄蘗", "formula_count": 1, "formulas": ["烏梅丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:艾葉", "name_trad": "艾葉", "name_simp": "艾叶", "formula_count": 1, "formulas": ["芎歸膠艾湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:貝母", "name_trad": "貝母", "name_simp": "贝母", "formula_count": 1, "formulas": ["當歸貝母苦參丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:葵子", "name_trad": "葵子", "name_simp": "葵子", "formula_count": 1, "formulas": ["葵子茯苓散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:竹葉", "name_trad": "竹葉", "name_simp": "竹叶", "formula_count": 1, "formulas": ["竹葉湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:生竹茹", "name_trad": "生竹茹", "name_simp": "生竹茹", "formula_count": 1, "formulas": ["竹皮大丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:白薇", "name_trad": "白薇", "name_simp": "白薇", "formula_count": 1, "formulas": ["竹皮大丸"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蘗皮", "name_trad": "蘗皮", "name_simp": "蘗皮", "formula_count": 1, "formulas": ["白頭翁加甘草阿膠湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:乾蘇葉", "name_trad": "乾蘇葉", "name_simp": "干苏叶", "formula_count": 1, "formulas": ["半夏厚朴湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:土瓜根", "name_trad": "土瓜根", "name_simp": "土瓜根", "formula_count": 1, "formulas": ["土瓜根散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:旋覆花", "name_trad": "旋覆花", "name_simp": "旋覆花", "formula_count": 1, "formulas": ["旋覆花湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:葱", "name_trad": "葱", "name_simp": "葱", "formula_count": 1, "formulas": ["旋覆花湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:新絳少許", "name_trad": "新絳少許", "name_simp": "新绛少许", "formula_count": 1, "formulas": ["旋覆花湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:紅藍花", "name_trad": "紅藍花", "name_simp": "红蓝花", "formula_count": 1, "formulas": ["紅藍花酒"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:蛇床子仁", "name_trad": "蛇床子仁", "name_simp": "蛇床子仁", "formula_count": 1, "formulas": ["蛇床子散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:狼牙", "name_trad": "狼牙", "name_simp": "狼牙", "formula_count": 1, "formulas": ["狼牙湯"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:訶黎勒", "name_trad": "訶黎勒", "name_simp": "诃黎勒", "formula_count": 1, "formulas": ["退五臟虛熱四時加減柴胡飲子"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:陳皮", "name_trad": "陳皮", "name_simp": "陈皮", "formula_count": 1, "formulas": ["退五臟虛熱四時加減柴胡飲子"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:白石英", "name_trad": "白石英", "name_simp": "白石英", "formula_count": 1, "formulas": ["治傷寒令愈不復紫石寒食散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:鍾乳", "name_trad": "鍾乳", "name_simp": "钟乳", "formula_count": 1, "formulas": ["治傷寒令愈不復紫石寒食散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:鬼臼", "name_trad": "鬼臼", "name_simp": "鬼臼", "formula_count": 1, "formulas": ["治傷寒令愈不復紫石寒食散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:太", "name_trad": "太", "name_simp": "太", "formula_count": 1, "formulas": ["治傷寒令愈不復紫石寒食散"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:緋帛", "name_trad": "緋帛", "name_simp": "绯帛", "formula_count": 1, "formulas": ["救溺死"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:久用炊單布", "name_trad": "久用炊單布", "name_simp": "久用炊单布", "formula_count": 1, "formulas": ["救溺死"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:敗蒲一握三寸", "name_trad": "敗蒲一握三寸", "name_simp": "败蒲一握三寸", "formula_count": 1, "formulas": ["救溺死"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}
+{"herb_id": "herb:薺苨", "name_trad": "薺苨", "name_simp": "荠苨", "formula_count": 1, "formulas": ["食躁或躁"], "source_id": "jinkui-sbck", "license_id": "CC-BY-SA-4.0"}

@@ -1,0 +1,21 @@
+{
+  "dataset": "難經（王翰林集註·四部叢刊本） 結構化數據",
+  "generated_at": "2026-12-08T02:00:01+00:00",
+  "source": {
+    "repo": "https://github.com/medicalcloud/nangyo",
+    "commit": "55292b759ae9eb8f1af5e88970f7983d2d9996d8",
+    "attribution": "難経（王翰林集註）原文・注・現代語訳（Hideaki Takata） https://github.com/medicalcloud/nangyo"
+  },
+  "license": "CC BY-SA 4.0（派生數據）；古籍原文為公有領域",
+  "conversion": "OpenCC jp2t（日本新字體→繁體）、t2s（繁體→簡體）",
+  "counts": {
+    "clauses": 81,
+    "chapters": 13
+  },
+  "notes": [
+    "只收《難經》正文，不收集註注文。"
+  ],
+  "sha256": {
+    "clauses.jsonl": "d10926e4abdce41c9692e1dc74cdc8a521194b7dcc8cd199c064773fba299021"
+  }
+}
