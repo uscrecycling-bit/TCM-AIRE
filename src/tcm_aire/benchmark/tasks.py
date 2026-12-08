@@ -111,10 +111,46 @@ def build_channel(seed: int = 20261207) -> list[Item]:
     return items
 
 
+JINKUI_CLAUSES = ROOT / "data" / "classics" / "jinkui" / "clauses.jsonl"
+# 病名遮蔽：只遮“X病 / X之為病 / X家”中的病名，保留作为症状出现的同字（如单独的“下利”“咳”）
+DISEASE_NAMES = ["痓", "濕", "暍", "百合", "狐惑", "陰陽毒", "陰毒", "陽毒", "瘧", "中風", "歷節", "血痺", "虛勞", "肺痿", "肺癰",
+                 "咳嗽上氣", "上氣", "奔豚", "胸痺", "心痛", "短氣", "腹滿", "寒疝", "宿食", "積聚", "痰飲", "支飲",
+                 "懸飲", "溢飲", "消渴", "淋", "水氣", "風水", "皮水", "正水", "石水", "黃汗", "黃疸", "穀疸", "酒疸",
+                 "女勞疸", "驚悸", "吐衄", "下血", "瘀血", "嘔吐", "噦", "下利", "瘡癰", "腸癰", "浸淫", "趺蹶",
+                 "轉筋", "陰狐疝", "蚘蟲", "妊娠", "產後", "婦人", "黃", "水", "飲", "失精", "風", "勞", "痙", "痿", "痺"]
+
+
+def build_jk_chapter(seed: int = 20261207) -> list[Item]:
+    """金匮病篇归属：第 2–22 篇（排除总论第 1 篇与杂疗、禁忌第 23–25 篇），21 选 1。"""
+    import re as _re
+    rows = _rows(JINKUI_CLAUSES)
+    labels = sorted({c["disease_chapter"] for c in rows if 2 <= c["chapter_no"] <= 22},
+                    key=lambda t: next(c["chapter_no"] for c in rows if c["disease_chapter"] == t))
+    pat = _re.compile("(" + "|".join(sorted(map(_re.escape, DISEASE_NAMES), key=len, reverse=True)) + ")(?=之[為爲]病|[為爲]病|病|家)")
+    items = []
+    for c in rows:
+        if not 2 <= c["chapter_no"] <= 22 or len(c["text_trad"]) < 8:
+            continue
+        narrative = pat.sub("某", c["text_trad"])
+        opts = {f"L{i:02d}": t for i, t in enumerate(labels)}
+        answer = next(k for k, v in opts.items() if v == c["disease_chapter"])
+        case = _case_from_clause({**c, "clause_id": c["clause_id"]}, narrative)
+        items.append(Item(
+            item_id=f"jk-chapter:{c['clause_id'].split(':')[-1]}", task="jk-chapter",
+            case=asdict(case), options=opts, answer=answer,
+            meta={"clause_id": c["clause_id"], "channel": c["disease_chapter"],
+                  "source_id": c["source_id"], "license_id": c["license_id"]},
+        ))
+    return items
+
+
 TASKS = {
     "shl-formula-mc": {"builder": build_formula_mc, "metric": "accuracy", "chance": 0.25,
                        "question": "根據以下《傷寒論》條文與四診信息，原文所用之方是哪一個？只回答選項字母。",
                        "contamination_risk": "high"},
+    "jk-chapter": {"builder": build_jk_chapter, "metric": "macro_f1", "chance": 1 / 21,
+                   "question": "根據以下《金匱要略》條文（病名已遮蔽）與四診信息，此條屬於哪一篇（哪一類雜病）？只回答選項代號。",
+                   "contamination_risk": "high"},
     "shl-channel": {"builder": build_channel, "metric": "macro_f1", "chance": 1 / 6,
                     "question": "根據以下條文與四診信息，此證屬六經中的哪一經？只回答選項字母。",
                     "contamination_risk": "high"},

@@ -17,6 +17,13 @@ tasks:
     reference_baseline: rule-channel-bayes
     alpha: 0.05
     multiple_comparison: benjamini-hochberg
+  jk-chapter:
+    description: 金匮病篇归属二十一选一（第 2–22 篇；“X病/X之為病/X家”中的病名遮蔽）。V1.7 新增
+    items_sha256: 30927121dc9f32b912a2f7bd3a8805c788b235295248dd6e5658cdbbb3368a69
+    primary_metric: macro_f1
+    reference_baseline: rule-channel-bayes
+    alpha: 0.05
+    multiple_comparison: benjamini-hochberg
 
 # 外部评测集：授权确认后接入（需本地下载，不入仓库）
 external:

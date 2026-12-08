@@ -115,6 +115,8 @@ class ZhongjingFormulaAdapter(_Base):
         clauses = {c["clause_no"]: c["text_trad"] for c in _rows(T.CLAUSES)}
         for t in T.TASKS:
             for it in T.load(t)[0]:
+                if "clause_no" not in it.meta:      # 只对伤寒条文题做防泄漏（金匮病篇题另行处理）
+                    continue
                 bench_grams |= _grams(clauses[it.meta["clause_no"]], CONFIG["leak_ngram"])
         self.jinkui_docs: dict[str, list[str]] = defaultdict(list)
         self.jinkui_excluded = 0
