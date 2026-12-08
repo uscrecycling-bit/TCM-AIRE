@@ -35,16 +35,30 @@ class PopulationRule:
     source_id: str
 
 
+@dataclass(frozen=True)
+class HerbRule:
+    """单味药规则：监管禁用、品种鉴别、毒性提示。"""
+
+    rule_id: str
+    rule_type: str
+    herb: str
+    severity: str  # caution | avoid | contraindicated
+    finding: str
+    source_id: str
+
+
 class SafetyEngine:
     def __init__(
         self,
         pair_rules: Iterable[PairRule] = (),
         population_rules: Iterable[PopulationRule] = (),
         red_flags: Iterable[str] = (),
+        herb_rules: Iterable[HerbRule] = (),
     ) -> None:
         self.pair_rules = list(pair_rules)
         self.population_rules = list(population_rules)
         self.red_flags = set(red_flags)
+        self.herb_rules = list(herb_rules)
 
     def check_symptoms(self, symptoms: Iterable[str]) -> SafetyReport:
         flagged = sorted(self.red_flags & set(symptoms))
@@ -63,7 +77,12 @@ class SafetyEngine:
             if r.herb in hs and r.population in pops:
                 findings.append(f"{r.population}:{r.rule_id}")
                 worst = SafetyStatus.BLOCK if r.severity in ("contraindicated", "avoid") else max(worst, SafetyStatus.WARN, key=_rank)
-        return SafetyReport(worst, tuple(findings))
+        for r in self.herb_rules:
+            if r.herb in hs:
+                findings.append(f"{r.rule_type}:{r.rule_id}")
+                worst = (SafetyStatus.BLOCK if r.severity in ("contraindicated", "avoid")
+                         else max(worst, SafetyStatus.WARN, key=_rank))
+        return SafetyReport(worst, tuple(dict.fromkeys(findings)))
 
     def gate(self, result: ModuleResult, symptoms: Iterable[str] = (), herbs: Iterable[str] = (),
              populations: Iterable[str] = ()) -> ModuleResult:

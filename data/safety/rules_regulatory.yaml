@@ -1,0 +1,72 @@
+# 现代监管与毒理规则（事实性规定，附出处）。研究用途；须定期复核现行法规。
+# 品种混淆风险：古籍药名与现代药材品种并非一一对应，部分同名药材有含马兜铃酸的品种。
+
+sources:
+  nmpa_2004_379:
+    title: 國家食品藥品監督管理局《關於加強廣防己等6種藥材及其製劑監督管理的通知》（國食藥監注〔2004〕379號）
+    url: https://www.pharnexcloud.com/data/zcfg_7f37bfa28da678fdbd4327792356a694.html
+    license_id: public-domain
+  aa_review_2021:
+    title: 含馬兜鈴酸中藥綜述（藥學學報 2021）：2003 年取消關木通藥用標準，2004 年取消廣防己、青木香
+    url: https://html.rhhz.net/YXXB/html/20210408.htm
+    license_id: public-domain
+  hk_dh_2004:
+    title: 香港衞生署致醫生信（2004-03-13）：白英誤以尋骨風代用致疑似馬兜鈴酸中毒
+    url: https://www.dh.gov.hk/chs/useful/useful_ld/useful_ld_ltod20040313.html
+    license_id: public-domain
+
+rules:
+  - rule_id: REG-AA-01
+    herb: 關木通
+    severity: contraindicated
+    finding: 含馬兜鈴酸；中國 2003 年取消藥用標準
+    source: aa_review_2021
+  - rule_id: REG-AA-02
+    herb: 廣防己
+    severity: contraindicated
+    finding: 含馬兜鈴酸；2004 年取消藥用標準，須替換為防己（粉防己 Stephania tetrandra）
+    source: nmpa_2004_379
+  - rule_id: REG-AA-03
+    herb: 青木香
+    severity: contraindicated
+    finding: 含馬兜鈴酸；2004 年取消藥用標準，須替換為土木香
+    source: nmpa_2004_379
+  - rule_id: REG-AA-04
+    herb: 馬兜鈴
+    severity: avoid
+    finding: 含馬兜鈴酸；製劑須嚴格按處方藥管理
+    source: nmpa_2004_379
+  - rule_id: REG-AA-05
+    herb: 尋骨風
+    severity: avoid
+    finding: 含馬兜鈴酸；製劑須嚴格按處方藥管理；曾因與白英混用致中毒
+    source: hk_dh_2004
+  - rule_id: REG-AA-06
+    herb: 天仙藤
+    severity: avoid
+    finding: 含馬兜鈴酸；製劑須嚴格按處方藥管理
+    source: nmpa_2004_379
+  - rule_id: REG-AA-07
+    herb: 朱砂蓮
+    severity: avoid
+    finding: 含馬兜鈴酸；製劑須嚴格按處方藥管理
+    source: nmpa_2004_379
+
+  # —— 品種鑑別提示：仲景方中的古名，現代對應品種中存在含馬兜鈴酸的混用品 ——
+  - rule_id: REG-ID-01
+    herb: 防己
+    members: [防己, 木防己]
+    severity: caution
+    finding: 古籍「防己」須用防己科粉防己；廣防己（馬兜鈴科）已取消標準，不得代用
+    source: nmpa_2004_379
+  - rule_id: REG-ID-02
+    herb: 通草
+    members: [通草, 木通]
+    severity: caution
+    finding: 古籍「通草」相當於今之木通類；關木通（馬兜鈴科）已取消標準，不得代用
+    source: aa_review_2021
+  - rule_id: REG-ID-03
+    herb: 細辛
+    severity: caution
+    finding: 細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量
+    source: aa_review_2021
