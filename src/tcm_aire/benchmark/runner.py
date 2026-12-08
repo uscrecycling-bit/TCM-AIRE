@@ -132,13 +132,21 @@ def leakcheck(train_path: Path, n: int = 12) -> dict:
     """训练数据中若出现评测条文的任一连续 n 字片段（原文，未遮蔽），即判为泄漏。"""
     clauses = {json.loads(x)["clause_no"]: json.loads(x)["text_trad"]
                for x in T.CLAUSES.read_text(encoding="utf-8").splitlines() if x.strip()}
-    used = {it.meta["clause_no"] for t in T.TASKS for it in T.load(t)[0]}
-    grams: dict[str, int] = {}
-    for no in used:
-        s = "".join(ch for ch in clauses[no] if ch not in "、。；，：！？")
+    jk = {json.loads(x)["clause_id"]: json.loads(x)["text_trad"]
+          for x in T.JINKUI_CLAUSES.read_text(encoding="utf-8").splitlines() if x.strip()}
+    used: dict = {}
+    for t in T.TASKS:
+        for it in T.load(t)[0]:
+            if "clause_no" in it.meta:
+                used[it.meta["clause_no"]] = clauses[it.meta["clause_no"]]
+            else:
+                used[it.meta["clause_id"]] = jk[it.meta["clause_id"]]
+    grams: dict[str, int | str] = {}
+    for no, text in used.items():
+        s = "".join(ch for ch in text if ch not in "、。；，：！？")
         for i in range(len(s) - n + 1):
             grams.setdefault(s[i:i + n], no)
-    hits: dict[int, int] = {}
+    hits: dict[int, int | str] = {}
     for line_no, line in enumerate(train_path.read_text(encoding="utf-8").splitlines(), 1):
         s = "".join(ch for ch in line if ch not in "、。；，：！？")
         for i in range(len(s) - n + 1):
