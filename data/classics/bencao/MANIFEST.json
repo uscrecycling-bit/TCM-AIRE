@@ -1,0 +1,35 @@
+{
+  "dataset": "神農本草經（孫星衍、孫馮翼 輯本） 結構化數據",
+  "generated_at": "2026-12-08T02:03:46+00:00",
+  "source": {
+    "repo": "https://github.com/medicalcloud/shinnohonzokyo",
+    "commit": "6d0eed89c2f99b81a5407588b5a2a0e6e3043acd",
+    "attribution": "神農本草経（孫星衍輯本）原文・注・現代語訳（Hideaki Takata） https://github.com/medicalcloud/shinnohonzokyo"
+  },
+  "license": "CC BY-SA 4.0（派生數據）；古籍原文為公有領域",
+  "conversion": "OpenCC jp2t（日本新字體→繁體）、t2s（繁體→簡體）",
+  "counts": {
+    "drugs": 363,
+    "上品": 147,
+    "中品": 113,
+    "下品": 103,
+    "unparsed_taste_nature": [
+      "龍膽",
+      "文蛤",
+      "鐵精",
+      "馬先蒿",
+      "牛角䚡",
+      "戎鹽",
+      "鼠李",
+      "鸓鼠"
+    ]
+  },
+  "notes": [
+    "孫星衍輯本正文；行間考證（括注）已從 text_trad 中去除。",
+    "“久服輕身”“不老神仙”等為歷史文獻記載，不構成現代用藥或保健依據（long_term_use_claim 標記）。",
+    "本經多數藥物未載毒性；有毒與否須以現代藥典與毒理資料為準（見 M6 安全模塊）。"
+  ],
+  "sha256": {
+    "drugs.jsonl": "5ab61c76caa381c8c613a64b0014045f83c0ca96fc41ea838061cfef21497815"
+  }
+}
