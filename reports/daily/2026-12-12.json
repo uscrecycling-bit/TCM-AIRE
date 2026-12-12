@@ -1,0 +1,36 @@
+{
+  "cadence": "daily",
+  "generated_at": "2026-12-12T10:08:42+00:00",
+  "ok": true,
+  "results": [
+    {
+      "ok": true,
+      "task": "math_regression",
+      "seconds": 0.032
+    },
+    {
+      "ok": true,
+      "tables": 24,
+      "task": "schema_check",
+      "seconds": 0.11
+    },
+    {
+      "ok": true,
+      "findings": 0,
+      "task": "phi_scan",
+      "seconds": 0.003
+    },
+    {
+      "ok": true,
+      "note": "literature_collect: V1.0 骨架，V1.1+ 接入",
+      "task": "literature_collect",
+      "seconds": 0.0
+    },
+    {
+      "ok": true,
+      "note": "knowledge_consistency: V1.0 骨架，V1.1+ 接入",
+      "task": "knowledge_consistency",
+      "seconds": 0.0
+    }
+  ]
+}
