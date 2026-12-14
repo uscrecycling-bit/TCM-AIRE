@@ -1,0 +1,42 @@
+{
+  "cadence": "weekly",
+  "generated_at": "2026-12-14T09:09:18+00:00",
+  "ok": true,
+  "results": [
+    {
+      "ok": true,
+      "task": "math_regression",
+      "seconds": 0.049
+    },
+    {
+      "ok": true,
+      "tables": 24,
+      "task": "schema_check",
+      "seconds": 0.131
+    },
+    {
+      "ok": true,
+      "findings": 0,
+      "task": "phi_scan",
+      "seconds": 0.002
+    },
+    {
+      "ok": true,
+      "note": "syndrome_retrain_research: V1.0 骨架，V1.1+ 接入",
+      "task": "syndrome_retrain_research",
+      "seconds": 0.0
+    },
+    {
+      "ok": true,
+      "note": "baseline_comparison: V1.0 骨架，V1.1+ 接入",
+      "task": "baseline_comparison",
+      "seconds": 0.0
+    },
+    {
+      "ok": true,
+      "note": "safety_rule_regression: V1.0 骨架，V1.1+ 接入",
+      "task": "safety_rule_regression",
+      "seconds": 0.0
+    }
+  ]
+}
