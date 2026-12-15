@@ -60,3 +60,5 @@ files:
   graph/zhongjing_graph.json:      {<<: *shl, title: 張仲景知識圖譜（由傷寒論、金匱要略、本經數據派生；同時繼承 jinkui-sbck、bencao-sun-xingyan 授權）}
   graph/zhongjing_nodes.csv:       {<<: *shl, title: 張仲景知識圖譜節點表}
   graph/zhongjing_edges.csv:       {<<: *shl, title: 張仲景知識圖譜邊表}
+  safety/rules_classical.yaml:     {source_id: safety-classical, license_id: public-domain, title: 十八反、十九畏、妊娠禁忌歌、本經下品（古籍公有領域；嚴重程度分級為 TCM-AIRE 初分待審）}
+  safety/rules_regulatory.yaml:    {source_id: safety-regulatory, license_id: public-domain, title: 含馬兜鈴酸藥材監管與品種鑑別提示（法規事實，逐條附出處 URL）}

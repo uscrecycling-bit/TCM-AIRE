@@ -1,0 +1,6116 @@
+{
+ "disclaimer": "研究用途，不构成诊疗建议。Research use only; not medical advice. 古方中的禁忌配伍僅作標註，不評價原方，不構成用藥建議。",
+ "summary": {
+  "formulas": 291,
+  "status": {
+   "pass": 115,
+   "warn": 172,
+   "block": 4
+  },
+  "status_pregnancy": {
+   "warn": 169,
+   "block": 56,
+   "pass": 66
+  },
+  "with_eighteen_incompatible": [
+   "括蔞瞿麥丸",
+   "甘遂半夏湯",
+   "赤丸",
+   "附子粳米湯"
+  ],
+  "with_nineteen_fear": [
+   "治傷寒令愈不復紫石寒食散",
+   "風引湯"
+  ],
+  "with_species_identification_note": [
+   "三黃湯",
+   "侯氏黑散",
+   "厚朴麻黃湯",
+   "大黃附子湯",
+   "射干麻黃湯",
+   "小青龍加石膏湯",
+   "小青龍湯",
+   "木防巳加茯苓芒硝湯",
+   "木防巳湯",
+   "桂苓味甘去桂四薑辛夏湯",
+   "桂薑草棗黃辛附湯",
+   "烏梅丸",
+   "當歸四逆加吳茱萸生薑湯",
+   "當歸四逆湯",
+   "苓甘五味薑辛湯",
+   "苓甘薑味辛夏仁黃湯",
+   "苓芍薑味辛夏仁湯",
+   "赤丸",
+   "防巳地黃湯",
+   "防巳茯苓湯",
+   "防椒葶黃丸",
+   "麻黃細辛附子湯"
+  ]
+ },
+ "formulas": [
+  {
+   "book": "傷寒論",
+   "formula": "桂枝湯",
+   "herbs": [
+    "桂枝",
+    "芍藥",
+    "甘草",
+    "生薑",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝加葛根湯",
+   "herbs": [
+    "葛根",
+    "麻黃",
+    "芍藥",
+    "生薑",
+    "甘草",
+    "大棗",
+    "桂枝"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝加附子湯",
+   "herbs": [
+    "桂枝",
+    "芍藥",
+    "甘草",
+    "生薑",
+    "大棗",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝去芍藥湯",
+   "herbs": [
+    "桂枝",
+    "甘草",
+    "生薑",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝去芍藥加附子湯",
+   "herbs": [
+    "桂枝",
+    "甘草",
+    "生薑",
+    "大棗",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝麻黃各半湯",
+   "herbs": [
+    "桂枝",
+    "芍藥",
+    "生薑",
+    "甘草",
+    "麻黃",
+    "大棗",
+    "杏仁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝二麻黃一湯",
+   "herbs": [
+    "桂枝",
+    "芍藥",
+    "麻黃",
+    "生薑",
+    "杏仁",
+    "甘草",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "白虎加人參湯",
+   "herbs": [
+    "知母",
+    "石膏",
+    "甘草",
+    "粳米",
+    "人參"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝二越婢一湯",
+   "herbs": [
+    "桂枝",
+    "芍藥",
+    "麻黃",
+    "甘草",
+    "大棗",
+    "生薑",
+    "石膏"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝去桂加茯苓白朮湯",
+   "herbs": [
+    "芍藥",
+    "甘草",
+    "生薑",
+    "白朮",
+    "茯苓",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "甘草乾薑湯",
+   "herbs": [
+    "甘草",
+    "乾薑"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "芍藥甘草湯",
+   "herbs": [
+    "芍藥",
+    "甘草"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "調胃承氣湯",
+   "herbs": [
+    "大黃",
+    "甘草",
+    "芒消"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "芒硝"
+   ],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "四逆湯",
+   "herbs": [
+    "甘草",
+    "乾薑",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "葛根湯",
+   "herbs": [
+    "葛根",
+    "麻黃",
+    "桂枝",
+    "生薑",
+    "甘草",
+    "芍藥",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "葛根加半夏湯",
+   "herbs": [
+    "葛根",
+    "麻黃",
+    "甘草",
+    "芍藥",
+    "桂枝",
+    "生薑",
+    "半夏",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "葛根黃芩黃連湯",
+   "herbs": [
+    "葛根",
+    "甘草",
+    "黃芩",
+    "黃連"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "麻黃湯",
+   "herbs": [
+    "麻黃",
+    "桂枝",
+    "甘草",
+    "杏仁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "小柴胡湯",
+   "herbs": [
+    "柴胡",
+    "黃芩",
+    "人參",
+    "甘草",
+    "生薑",
+    "大棗",
+    "半夏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "大青龍湯",
+   "herbs": [
+    "麻黃",
+    "桂枝",
+    "甘草",
+    "杏仁",
+    "生薑",
+    "大棗",
+    "石膏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "小青龍湯",
+   "herbs": [
+    "麻黃",
+    "芍藥",
+    "細辛",
+    "乾薑",
+    "甘草",
+    "桂枝",
+    "五味子",
+    "半夏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "乾薑",
+    "半夏",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝加厚朴杏子湯",
+   "herbs": [
+    "桂枝",
+    "甘草",
+    "生薑",
+    "芍藥",
+    "大棗",
+    "厚朴",
+    "杏仁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "乾薑附子湯",
+   "herbs": [
+    "乾薑",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝加芍藥生薑各一兩人參三兩新加湯",
+   "herbs": [
+    "桂枝",
+    "芍藥",
+    "甘草",
+    "人參",
+    "大棗",
+    "生薑"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "麻黃杏仁甘草石膏湯",
+   "herbs": [
+    "麻黃",
+    "杏仁",
+    "甘草",
+    "石膏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝甘草湯",
+   "herbs": [
+    "桂枝",
+    "甘草"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "茯苓桂枝甘草大棗湯",
+   "herbs": [
+    "茯苓",
+    "桂枝",
+    "甘草",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "厚朴生薑半夏甘草人參湯",
+   "herbs": [
+    "厚朴",
+    "生薑",
+    "半夏",
+    "甘草",
+    "人參"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "茯苓桂枝白朮甘草湯",
+   "herbs": [
+    "茯苓",
+    "桂枝",
+    "白朮",
+    "甘草"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "芍藥甘草附子湯",
+   "herbs": [
+    "芍藥",
+    "甘草",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "茯苓四逆湯",
+   "herbs": [
+    "茯苓",
+    "人參",
+    "附子",
+    "甘草",
+    "乾薑"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "五苓散",
+   "herbs": [
+    "豬苓",
+    "澤瀉",
+    "白朮",
+    "茯苓",
+    "桂枝"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "茯苓甘草湯",
+   "herbs": [
+    "茯苓",
+    "桂枝",
+    "甘草",
+    "生薑"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "梔子豉湯",
+   "herbs": [
+    "梔子",
+    "香豉"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "梔子甘草豉湯",
+   "herbs": [
+    "梔子",
+    "甘草",
+    "香豉"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "梔子生薑豉湯",
+   "herbs": [
+    "梔子",
+    "生薑",
+    "香豉"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "梔子厚朴湯",
+   "herbs": [
+    "梔子",
+    "厚朴",
+    "枳實"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "梔子乾薑湯",
+   "herbs": [
+    "梔子",
+    "乾薑"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "真武湯",
+   "herbs": [
+    "茯苓",
+    "芍藥",
+    "生薑",
+    "白朮",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "小建中湯",
+   "herbs": [
+    "桂枝",
+    "甘草",
+    "大棗",
+    "芍藥",
+    "生薑",
+    "膠飴"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "大柴胡湯",
+   "herbs": [
+    "柴胡",
+    "黃芩",
+    "芍藥",
+    "半夏",
+    "生薑",
+    "枳實",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "柴胡加芒消湯",
+   "herbs": [
+    "柴胡",
+    "黃芩",
+    "人參",
+    "甘草",
+    "生薑",
+    "半夏",
+    "大棗",
+    "芒消"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏",
+    "芒硝"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桃核承氣湯",
+   "herbs": [
+    "桃仁",
+    "大黃",
+    "桂枝",
+    "甘草",
+    "芒消"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "桃仁",
+    "芒硝"
+   ],
+   "lower_grade_herbs": [
+    "大黃",
+    "桃仁"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "柴胡加龍骨牡蠣湯",
+   "herbs": [
+    "柴胡",
+    "龍骨",
+    "黃芩",
+    "生薑",
+    "鉛丹",
+    "人參",
+    "桂枝",
+    "茯苓",
+    "半夏",
+    "大黃",
+    "牡蠣",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "半夏",
+    "大黃",
+    "鉛丹"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝去芍藥加蜀漆牡蠣龍骨救逆湯",
+   "herbs": [
+    "桂枝",
+    "甘草",
+    "生薑",
+    "大棗",
+    "牡蠣",
+    "蜀漆",
+    "龍骨"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "蜀漆"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝加桂湯",
+   "herbs": [
+    "桂枝",
+    "芍藥",
+    "生薑",
+    "甘草",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝甘草龍骨牡蠣湯",
+   "herbs": [
+    "桂枝",
+    "甘草",
+    "牡蠣",
+    "龍骨"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "抵當湯",
+   "herbs": [
+    "水蛭",
+    "虻蟲",
+    "桃仁",
+    "大黃"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桃仁",
+    "水蛭",
+    "虻蟲"
+   ],
+   "lower_grade_herbs": [
+    "大黃",
+    "桃仁",
+    "水蛭"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "抵當丸",
+   "herbs": [
+    "水蛭",
+    "虻蟲",
+    "桃仁",
+    "大黃"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桃仁",
+    "水蛭",
+    "虻蟲"
+   ],
+   "lower_grade_herbs": [
+    "大黃",
+    "桃仁",
+    "水蛭"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "大陷胸丸",
+   "herbs": [
+    "大黃",
+    "葶藶子",
+    "芒消",
+    "杏仁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "芒硝"
+   ],
+   "lower_grade_herbs": [
+    "大黃",
+    "杏仁",
+    "葶藶"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "大陷胸湯",
+   "herbs": [
+    "大黃",
+    "芒消",
+    "甘遂"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "芒硝"
+   ],
+   "lower_grade_herbs": [
+    "大黃",
+    "甘遂"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "小陷胸湯",
+   "herbs": [
+    "黃連",
+    "半夏",
+    "栝樓實"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "文蛤散",
+   "herbs": [
+    "文蛤"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "白散",
+   "herbs": [
+    "桔梗",
+    "巴豆",
+    "貝母"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "巴豆"
+   ],
+   "lower_grade_herbs": [
+    "巴豆",
+    "桔梗"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "柴胡桂枝湯",
+   "herbs": [
+    "桂枝",
+    "黃芩",
+    "人參",
+    "甘草",
+    "半夏",
+    "芍藥",
+    "大棗",
+    "生薑",
+    "柴胡"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "柴胡桂枝乾薑湯",
+   "herbs": [
+    "柴胡",
+    "桂枝",
+    "乾薑",
+    "栝樓根",
+    "黃芩",
+    "牡蠣",
+    "甘草"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "半夏瀉心湯",
+   "herbs": [
+    "半夏",
+    "黃芩",
+    "乾薑",
+    "人參",
+    "甘草",
+    "黃連",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "十棗湯",
+   "herbs": [
+    "芫花",
+    "甘遂",
+    "大戟"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "大戟",
+    "芫花"
+   ],
+   "lower_grade_herbs": [
+    "大戟",
+    "甘遂",
+    "芫花"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "大黃黃連瀉心湯",
+   "herbs": [
+    "大黃",
+    "黃連"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "附子瀉心湯",
+   "herbs": [
+    "大黃",
+    "黃連",
+    "黃芩",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "大黃",
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "生薑瀉心湯",
+   "herbs": [
+    "生薑",
+    "甘草",
+    "人參",
+    "乾薑",
+    "黃芩",
+    "半夏",
+    "黃連",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "甘草瀉心湯",
+   "herbs": [
+    "甘草",
+    "黃芩",
+    "乾薑",
+    "半夏",
+    "大棗",
+    "黃連"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "赤石脂禹餘糧湯",
+   "herbs": [
+    "赤石脂",
+    "太一禹餘糧"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "旋復代赭湯",
+   "herbs": [
+    "旋復花",
+    "人參",
+    "生薑",
+    "代赭",
+    "甘草",
+    "半夏",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "代赭",
+    "半夏",
+    "旋覆花"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "麻黃杏子甘草石膏湯",
+   "herbs": [
+    "麻黃",
+    "杏仁",
+    "甘草",
+    "石膏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝人參湯",
+   "herbs": [
+    "桂枝",
+    "甘草",
+    "白朮",
+    "人參",
+    "乾薑"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "瓜蒂散",
+   "herbs": [
+    "瓜蒂",
+    "赤小豆"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "黃芩湯",
+   "herbs": [
+    "黃芩",
+    "芍藥",
+    "甘草",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "黃芩加半夏生薑湯",
+   "herbs": [
+    "黃芩",
+    "芍藥",
+    "甘草",
+    "大棗",
+    "半夏",
+    "生薑"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "黃連湯",
+   "herbs": [
+    "黃連",
+    "甘草",
+    "乾薑",
+    "桂枝",
+    "人參",
+    "半夏",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "半夏",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝附子湯",
+   "herbs": [
+    "桂枝",
+    "附子",
+    "生薑",
+    "大棗",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "去桂加白朮湯",
+   "herbs": [
+    "附子",
+    "白朮",
+    "生薑",
+    "甘草",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "甘草附子湯",
+   "herbs": [
+    "甘草",
+    "附子",
+    "白朮",
+    "桂枝"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "白虎湯",
+   "herbs": [
+    "知母",
+    "石膏",
+    "甘草",
+    "粳米"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "炙甘草湯",
+   "herbs": [
+    "甘草",
+    "生薑",
+    "人參",
+    "生地黃",
+    "桂枝",
+    "阿膠",
+    "麥門冬",
+    "麻仁",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "大承氣湯",
+   "herbs": [
+    "大黃",
+    "厚朴",
+    "枳實",
+    "芒消"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "芒硝"
+   ],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "小承氣湯",
+   "herbs": [
+    "大黃",
+    "厚朴",
+    "枳實"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "豬苓湯",
+   "herbs": [
+    "豬苓",
+    "茯苓",
+    "澤瀉",
+    "阿膠",
+    "滑石"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "蜜煎導",
+   "herbs": [
+    "食蜜"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "茵陳蒿湯",
+   "herbs": [
+    "茵陳蒿",
+    "梔子",
+    "大黃"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "吳茱萸湯",
+   "herbs": [
+    "吳茱萸",
+    "人參",
+    "生薑",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "麻子仁丸",
+   "herbs": [
+    "麻子仁",
+    "芍藥",
+    "枳實",
+    "大黃",
+    "厚朴",
+    "杏仁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃",
+    "杏仁"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "梔子蘗皮湯",
+   "herbs": [
+    "梔子",
+    "甘草",
+    "黃柏"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "麻黃連軺赤小豆湯",
+   "herbs": [
+    "麻黃",
+    "連軺",
+    "杏仁",
+    "赤小豆",
+    "大棗",
+    "生梓白皮",
+    "生薑",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝加芍藥湯",
+   "herbs": [
+    "桂枝",
+    "芍藥",
+    "甘草",
+    "大棗",
+    "生薑"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桂枝加大黃湯",
+   "herbs": [
+    "桂枝",
+    "大黃",
+    "芍藥",
+    "生薑",
+    "甘草",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "麻黃細辛附子湯",
+   "herbs": [
+    "麻黃",
+    "細辛",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "麻黃附子甘草湯",
+   "herbs": [
+    "麻黃",
+    "甘草",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "黃連阿膠湯",
+   "herbs": [
+    "黃連",
+    "黃芩",
+    "芍藥",
+    "雞子黃",
+    "阿膠"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "附子湯",
+   "herbs": [
+    "附子",
+    "茯苓",
+    "人參",
+    "白朮",
+    "芍藥"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桃花湯",
+   "herbs": [
+    "赤石脂",
+    "乾薑",
+    "粳米"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "豬膚湯",
+   "herbs": [
+    "豬膚"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "甘草湯",
+   "herbs": [
+    "甘草"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "桔梗湯",
+   "herbs": [
+    "桔梗",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "桔梗"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "苦酒湯",
+   "herbs": [
+    "半夏",
+    "雞子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "半夏散及湯",
+   "herbs": [
+    "半夏",
+    "桂枝",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "白通湯",
+   "herbs": [
+    "葱白",
+    "乾薑",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "白通加豬膽汁湯",
+   "herbs": [
+    "葱白",
+    "乾薑",
+    "附子",
+    "人尿",
+    "豬膽汁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "通脈四逆湯",
+   "herbs": [
+    "甘草",
+    "附子",
+    "乾薑"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "四逆散",
+   "herbs": [
+    "甘草",
+    "枳實",
+    "柴胡",
+    "芍藥"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "烏梅丸",
+   "herbs": [
+    "烏梅",
+    "細辛",
+    "乾薑",
+    "黃連",
+    "當歸",
+    "附子",
+    "蜀椒",
+    "桂枝",
+    "人參",
+    "黃柏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "乾薑",
+    "桂枝",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "蜀椒",
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "當歸四逆湯",
+   "herbs": [
+    "當歸",
+    "桂枝",
+    "芍藥",
+    "細辛",
+    "甘草",
+    "通草",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-02",
+     "type": "監管與品種",
+     "herbs": [
+      "通草"
+     ],
+     "severity": "caution",
+     "finding": "古籍「通草」相當於今之木通類；關木通（馬兜鈴科）已取消標準，不得代用"
+    },
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "桂枝",
+    "通草"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "當歸四逆加吳茱萸生薑湯",
+   "herbs": [
+    "當歸",
+    "芍藥",
+    "甘草",
+    "通草",
+    "桂枝",
+    "細辛",
+    "生薑",
+    "吳茱萸",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-02",
+     "type": "監管與品種",
+     "herbs": [
+      "通草"
+     ],
+     "severity": "caution",
+     "finding": "古籍「通草」相當於今之木通類；關木通（馬兜鈴科）已取消標準，不得代用"
+    },
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "桂枝",
+    "通草"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "麻黃升麻湯",
+   "herbs": [
+    "麻黃",
+    "升麻",
+    "當歸",
+    "知母",
+    "黃芩",
+    "萎蕤",
+    "芍藥",
+    "天門冬",
+    "桂枝",
+    "茯苓",
+    "甘草",
+    "石膏",
+    "白朮",
+    "乾薑"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "乾薑黃芩黃連人參湯",
+   "herbs": [
+    "乾薑",
+    "黃芩",
+    "黃連",
+    "人參"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "白頭翁湯",
+   "herbs": [
+    "白頭翁",
+    "黃柏",
+    "黃連",
+    "秦皮"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "白頭翁"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "四逆加人參湯",
+   "herbs": [
+    "甘草",
+    "附子",
+    "乾薑",
+    "人參"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "理中丸",
+   "herbs": [
+    "人參",
+    "乾薑",
+    "甘草",
+    "白朮"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "通脈四逆加豬膽汁湯",
+   "herbs": [
+    "甘草",
+    "乾薑",
+    "附子",
+    "豬膽汁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "燒褌散",
+   "herbs": [
+    "婦人中褌"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "枳實梔子豉湯",
+   "herbs": [
+    "枳實",
+    "梔子",
+    "香豉"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "傷寒論",
+   "formula": "牡蠣澤瀉散",
+   "herbs": [
+    "牡蠣",
+    "澤瀉",
+    "蜀漆",
+    "葶藶子",
+    "商陸根",
+    "海藻",
+    "栝樓根"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "商陸",
+    "葶藶",
+    "蜀漆"
+   ]
+  },
+  {
+   "book": "傷寒論",
+   "formula": "竹葉石膏湯",
+   "herbs": [
+    "竹葉",
+    "石膏",
+    "半夏",
+    "麥門冬",
+    "人參",
+    "甘草",
+    "粳米"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "括蔞桂枝湯",
+   "herbs": [
+    "括蔞根",
+    "桂枝",
+    "芍藥",
+    "甘草",
+    "生薑",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "葛根湯",
+   "herbs": [
+    "葛根",
+    "麻黃",
+    "桂枝",
+    "芍藥",
+    "甘草",
+    "生薑",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "大承氣湯",
+   "herbs": [
+    "大黃",
+    "厚朴",
+    "枳實",
+    "芒硝"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "芒硝"
+   ],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "麻黃加朮湯",
+   "herbs": [
+    "麻黃",
+    "桂枝",
+    "甘草",
+    "杏仁",
+    "白朮"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桂枝附子湯",
+   "herbs": [
+    "桂枝",
+    "生薑",
+    "附子",
+    "甘草",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "去桂加白朮湯",
+   "herbs": [
+    "白朮",
+    "附子",
+    "甘草",
+    "生薑",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "甘草附子湯",
+   "herbs": [
+    "甘草",
+    "附子",
+    "白朮",
+    "桂枝"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "白虎人參湯",
+   "herbs": [
+    "知母",
+    "石膏",
+    "甘草",
+    "粳米",
+    "人參"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "甘草瀉心湯",
+   "herbs": [
+    "甘草",
+    "黃芩",
+    "人參",
+    "乾薑",
+    "黃連",
+    "大棗",
+    "半夏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "赤小豆當歸散",
+   "herbs": [
+    "赤小豆",
+    "當歸"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "升麻鼈甲湯",
+   "herbs": [
+    "升麻",
+    "當歸",
+    "蜀椒兩",
+    "甘草",
+    "鼈甲手指大一片",
+    "雄黃"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "雄黃"
+   ],
+   "lower_grade_herbs": [
+    "蜀椒"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "鼈甲煎丸",
+   "herbs": [
+    "鼈甲",
+    "烏扇",
+    "黃芩",
+    "柴胡",
+    "鼠婦",
+    "乾薑",
+    "大黃",
+    "芍藥",
+    "桂枝",
+    "葶藶",
+    "石韋",
+    "厚朴",
+    "牡丹",
+    "瞿麥",
+    "紫葳",
+    "半夏",
+    "人參",
+    "蟲",
+    "阿膠",
+    "蜂巢",
+    "赤消",
+    "蜣蜋",
+    "桃仁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "半夏",
+    "桂枝",
+    "桃仁",
+    "牡丹皮",
+    "瞿麥"
+   ],
+   "lower_grade_herbs": [
+    "半夏",
+    "大黃",
+    "射干",
+    "桃仁",
+    "葶藶",
+    "蜣螂",
+    "鼠婦"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "蜀漆散",
+   "herbs": [
+    "蜀漆",
+    "雲毋",
+    "龍骨"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "蜀漆"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "牡蠣湯",
+   "herbs": [
+    "牡蠣",
+    "麻黃",
+    "甘草",
+    "蜀漆"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "蜀漆"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "柴胡桂薑湯",
+   "herbs": [
+    "柴胡",
+    "桂枝",
+    "乾薑",
+    "括蔞根",
+    "黃芩",
+    "牡蠣",
+    "甘草"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "侯氏黑散",
+   "herbs": [
+    "者。菊花",
+    "白朮",
+    "細辛",
+    "茯苓",
+    "牡蠣",
+    "桔梗",
+    "防風",
+    "人參",
+    "礬石",
+    "黃芩",
+    "當歸",
+    "乾薑",
+    "芎藭",
+    "桂枝"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "乾薑",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "桔梗"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "風引湯",
+   "herbs": [
+    "大黃",
+    "乾薑",
+    "龍骨",
+    "桂枝",
+    "甘草",
+    "牡蠣",
+    "寒水石",
+    "滑石",
+    "赤石脂",
+    "白石脂",
+    "紫石英",
+    "石膏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [
+    {
+     "rule_id": "19W-08",
+     "type": "十九畏",
+     "herbs": [
+      "桂枝",
+      "赤石脂"
+     ],
+     "severity": "avoid"
+    }
+   ],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "防巳地黃湯",
+   "herbs": [
+    "防已",
+    "桂枝",
+    "防風",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-01",
+     "type": "監管與品種",
+     "herbs": [
+      "防己"
+     ],
+     "severity": "caution",
+     "finding": "古籍「防己」須用防己科粉防己；廣防己（馬兜鈴科）已取消標準，不得代用"
+    }
+   ],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "頭風摩散",
+   "herbs": [
+    "大附子",
+    "鹽"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桂枝芍藥知母湯",
+   "herbs": [
+    "桂枝",
+    "芍藥",
+    "甘草",
+    "麻黃",
+    "生薑",
+    "白朮",
+    "知母",
+    "防風",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "烏頭湯",
+   "herbs": [
+    "麻黃",
+    "芍藥",
+    "黃氐",
+    "甘草",
+    "川烏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "烏頭"
+   ],
+   "lower_grade_herbs": [
+    "烏頭"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "礬石湯",
+   "herbs": [
+    "礬石"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "三黃湯",
+   "herbs": [
+    "麻黃",
+    "獨活",
+    "細辛",
+    "黃茋",
+    "黃芩"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "朮附湯",
+   "herbs": [
+    "白朮",
+    "附子",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "八味丸",
+   "herbs": [
+    "乾地黃",
+    "山茱萸",
+    "署蕷",
+    "澤瀉",
+    "茯苓",
+    "牡丹皮",
+    "桂枝",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "牡丹皮",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "越婢加朮湯",
+   "herbs": [
+    "麻黃",
+    "石膏",
+    "生薑",
+    "甘草",
+    "白朮",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "黃耆桂枝五物湯",
+   "herbs": [
+    "黃耆",
+    "芍藥",
+    "桂枝",
+    "生薑",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桂枝加龍骨牡蠣湯",
+   "herbs": [
+    "桂枝",
+    "芍藥",
+    "生薑",
+    "甘草",
+    "大棗",
+    "龍骨",
+    "牡蠣"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "天雄散",
+   "herbs": [
+    "天雄",
+    "白朮",
+    "桂枝",
+    "龍骨"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "天雄",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "天雄"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "小建中湯",
+   "herbs": [
+    "桂枝",
+    "甘草",
+    "大棗",
+    "芍藥",
+    "生薑",
+    "膠飴"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "薯蕷丸",
+   "herbs": [
+    "薯蕷",
+    "當歸",
+    "桂枝",
+    "麯",
+    "乾地黃",
+    "豆黃卷",
+    "甘草",
+    "人參",
+    "芎藭",
+    "芍藥",
+    "白朮",
+    "麥門冬",
+    "杏仁",
+    "柴胡",
+    "桔梗",
+    "茯苓",
+    "阿膠",
+    "乾薑",
+    "白歛",
+    "防風",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "杏仁",
+    "桔梗",
+    "白蘞"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "酸棗湯",
+   "herbs": [
+    "酸棗仁",
+    "甘草",
+    "知母",
+    "茯苓",
+    "芎藭"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "大黃䗪蟲丸",
+   "herbs": [
+    "大黃",
+    "黃芩",
+    "甘草",
+    "桃仁",
+    "杏仁",
+    "芍藥",
+    "乾地黃",
+    "乾漆",
+    "蝱蟲",
+    "水蛭",
+    "蠐螬",
+    "䗪蟲"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾漆",
+    "桃仁",
+    "水蛭",
+    "虻蟲"
+   ],
+   "lower_grade_herbs": [
+    "大黃",
+    "杏仁",
+    "桃仁",
+    "水蛭"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "炙甘草湯",
+   "herbs": [
+    "甘草",
+    "桂枝",
+    "生薑",
+    "麥門冬",
+    "麻仁",
+    "人參",
+    "阿膠",
+    "大棗",
+    "生地黃"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "射干麻黃湯",
+   "herbs": [
+    "射干",
+    "麻黃",
+    "生薑",
+    "細辛",
+    "紫苑",
+    "欵冬花",
+    "五味子",
+    "大棗",
+    "半夏大者、洗、"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏",
+    "射干"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "皂莢丸",
+   "herbs": [
+    "皂莢"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "皂莢"
+   ],
+   "lower_grade_herbs": [
+    "皂莢"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "厚朴麻黃湯",
+   "herbs": [
+    "厚朴",
+    "麻黃",
+    "石膏",
+    "杏仁",
+    "半夏",
+    "乾薑",
+    "細辛",
+    "小麥",
+    "五味子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "乾薑",
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏",
+    "杏仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "澤漆湯",
+   "herbs": [
+    "半夏",
+    "紫參",
+    "澤漆",
+    "生薑",
+    "白前",
+    "甘草",
+    "黃芩",
+    "人參",
+    "桂枝"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "半夏",
+    "澤漆"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "麥門冬湯",
+   "herbs": [
+    "麥門冬",
+    "半夏",
+    "人參",
+    "甘草",
+    "粳米",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桔梗湯",
+   "herbs": [
+    "桔梗",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "桔梗"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "越婢加半夏湯",
+   "herbs": [
+    "麻黃",
+    "石膏",
+    "生薑",
+    "大棗",
+    "甘草",
+    "半夏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "小青龍加石膏湯",
+   "herbs": [
+    "麻黃",
+    "芍藥",
+    "桂枝",
+    "細辛",
+    "甘草",
+    "乾薑",
+    "五味子",
+    "半夏",
+    "石膏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "乾薑",
+    "半夏",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "生薑甘草湯",
+   "herbs": [
+    "生薑",
+    "人參",
+    "甘草",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桂枝去芍藥加皂莢湯",
+   "herbs": [
+    "桂枝",
+    "生薑",
+    "甘草",
+    "大棗",
+    "皂莢"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "皂莢"
+   ],
+   "lower_grade_herbs": [
+    "皂莢"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "葦莖湯",
+   "herbs": [
+    "葦莖",
+    "薏苡仁",
+    "桃仁",
+    "瓜辦"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桃仁",
+    "薏苡仁"
+   ],
+   "lower_grade_herbs": [
+    "桃仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "奔豚湯",
+   "herbs": [
+    "甘草",
+    "芎藭",
+    "當歸",
+    "半夏",
+    "黃芩",
+    "生葛",
+    "芍藥",
+    "生薑",
+    "甘李根白皮"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桂枝加桂湯",
+   "herbs": [
+    "桂枝",
+    "芍藥",
+    "甘草",
+    "生薑",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "茯苓桂枝甘草大棗湯",
+   "herbs": [
+    "茯苓",
+    "甘草",
+    "大棗",
+    "桂枝"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "括蔞薤白白酒湯",
+   "herbs": [
+    "括蔞實",
+    "薤白",
+    "白酒"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "括蔞薤白半夏湯",
+   "herbs": [
+    "括蔞實",
+    "薤白",
+    "半夏",
+    "白酒"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桂枝湯",
+   "herbs": [
+    "枳實",
+    "厚朴",
+    "薤白",
+    "桂枝",
+    "括蔞"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "人參湯",
+   "herbs": [
+    "人參",
+    "甘草",
+    "乾薑",
+    "白朮"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "茯苓杏仁甘草湯",
+   "herbs": [
+    "茯苓",
+    "杏仁",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "橘枳薑湯",
+   "herbs": [
+    "橘皮",
+    "枳實",
+    "生薑"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "薏苡附子散",
+   "herbs": [
+    "薏苡仁",
+    "大附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "薏苡仁",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桂薑枳實湯",
+   "herbs": [
+    "桂枝",
+    "生薑",
+    "枳實"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "赤石脂丸",
+   "herbs": [
+    "蜀椒",
+    "烏頭",
+    "附子",
+    "乾薑",
+    "赤石脂"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "烏頭",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "烏頭",
+    "蜀椒",
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "九痛丸",
+   "herbs": [
+    "附子",
+    "生狼牙",
+    "巴豆",
+    "人參",
+    "乾薑",
+    "吳茱萸"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "巴豆",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "巴豆",
+    "狼牙",
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "厚朴七物湯",
+   "herbs": [
+    "厚朴",
+    "甘草",
+    "大黃",
+    "大棗",
+    "枳實",
+    "桂枝",
+    "生薑"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "附子粳米湯",
+   "herbs": [
+    "附子",
+    "半夏",
+    "甘草",
+    "大棗",
+    "粳米"
+   ],
+   "status": "block",
+   "status_pregnancy": "block",
+   "incompatibility": [
+    {
+     "rule_id": "18F-WT",
+     "type": "十八反",
+     "herbs": [
+      "附子",
+      "半夏"
+     ],
+     "severity": "contraindicated"
+    }
+   ],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "半夏",
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "厚朴三物湯",
+   "herbs": [
+    "厚朴",
+    "大黃",
+    "枳實"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "大柴胡湯",
+   "herbs": [
+    "柴胡",
+    "黃芩",
+    "芍藥",
+    "半夏",
+    "枳實",
+    "大黃",
+    "大棗",
+    "生薑"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏",
+    "大黃"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "大建中湯",
+   "herbs": [
+    "蜀椒",
+    "乾薑",
+    "人參"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑"
+   ],
+   "lower_grade_herbs": [
+    "蜀椒"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "大黃附子湯",
+   "herbs": [
+    "大黃",
+    "附子",
+    "細辛"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "大黃",
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "赤丸",
+   "herbs": [
+    "茯苓",
+    "半夏",
+    "烏頭",
+    "細辛"
+   ],
+   "status": "block",
+   "status_pregnancy": "block",
+   "incompatibility": [
+    {
+     "rule_id": "18F-WT",
+     "type": "十八反",
+     "herbs": [
+      "烏頭",
+      "半夏"
+     ],
+     "severity": "contraindicated"
+    }
+   ],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "半夏",
+    "烏頭"
+   ],
+   "lower_grade_herbs": [
+    "半夏",
+    "烏頭"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "當歸生薑羊肉湯",
+   "herbs": [
+    "當歸",
+    "生薑",
+    "羊肉"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "烏頭桂枝湯",
+   "herbs": [
+    "烏頭"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "烏頭"
+   ],
+   "lower_grade_herbs": [
+    "烏頭"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "柴胡桂湯",
+   "herbs": [
+    "柴胡",
+    "黃芩",
+    "人參",
+    "芍藥",
+    "桂枝",
+    "生薑",
+    "甘草",
+    "半夏",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "瓜蒂散",
+   "herbs": [
+    "瓜蒂",
+    "赤小豆"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "麻子仁丸",
+   "herbs": [
+    "麻子仁",
+    "芍藥",
+    "枳實",
+    "大黃",
+    "厚朴",
+    "杏仁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃",
+    "杏仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "甘草乾薑茯苓白朮湯",
+   "herbs": [
+    "甘草",
+    "白朮",
+    "乾薑",
+    "茯苓"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "茯桂甘白湯",
+   "herbs": [
+    "茯苓",
+    "桂枝",
+    "白朮",
+    "甘草"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "甘遂半夏湯",
+   "herbs": [
+    "甘遂",
+    "半夏",
+    "芍藥",
+    "甘草如指大"
+   ],
+   "status": "block",
+   "status_pregnancy": "block",
+   "incompatibility": [
+    {
+     "rule_id": "18F-GC",
+     "type": "十八反",
+     "herbs": [
+      "甘草",
+      "甘遂"
+     ],
+     "severity": "contraindicated"
+    }
+   ],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏",
+    "甘遂"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "十棗湯",
+   "herbs": [
+    "芫花",
+    "甘遂",
+    "大戟"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "大戟",
+    "芫花"
+   ],
+   "lower_grade_herbs": [
+    "大戟",
+    "甘遂",
+    "芫花"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "大青龍湯",
+   "herbs": [
+    "麻黃",
+    "桂枝",
+    "甘草",
+    "杏仁",
+    "生薑",
+    "大棗",
+    "石膏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "小青龍湯",
+   "herbs": [
+    "麻黃",
+    "芍藥",
+    "五味子",
+    "乾薑",
+    "甘草",
+    "細辛",
+    "桂枝",
+    "半夏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "乾薑",
+    "半夏",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "木防巳湯",
+   "herbs": [
+    "木防巳",
+    "石膏",
+    "桂枝",
+    "人參"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-01",
+     "type": "監管與品種",
+     "herbs": [
+      "木防己"
+     ],
+     "severity": "caution",
+     "finding": "古籍「防己」須用防己科粉防己；廣防己（馬兜鈴科）已取消標準，不得代用"
+    }
+   ],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "木防巳加茯苓芒硝湯",
+   "herbs": [
+    "木防巳",
+    "桂枝",
+    "人參",
+    "芒硝",
+    "茯苓"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-01",
+     "type": "監管與品種",
+     "herbs": [
+      "木防己"
+     ],
+     "severity": "caution",
+     "finding": "古籍「防己」須用防己科粉防己；廣防己（馬兜鈴科）已取消標準，不得代用"
+    }
+   ],
+   "pregnancy": [
+    "桂枝",
+    "芒硝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "澤瀉湯",
+   "herbs": [
+    "澤瀉",
+    "白朮"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "厚朴大黃湯",
+   "herbs": [
+    "厚朴",
+    "大黃",
+    "枳實"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "小半夏湯",
+   "herbs": [
+    "半夏",
+    "生薑"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "防椒葶黃丸",
+   "herbs": [
+    "防巳",
+    "椒目",
+    "葶藶",
+    "大黃"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-01",
+     "type": "監管與品種",
+     "herbs": [
+      "防己"
+     ],
+     "severity": "caution",
+     "finding": "古籍「防己」須用防己科粉防己；廣防己（馬兜鈴科）已取消標準，不得代用"
+    }
+   ],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃",
+    "葶藶"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "小半夏加茯苓湯",
+   "herbs": [
+    "半夏",
+    "生薑",
+    "茯苓"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "五苓散",
+   "herbs": [
+    "澤瀉",
+    "豬苓",
+    "茯苓",
+    "白朮",
+    "桂"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "茯苓飲",
+   "herbs": [
+    "茯苓",
+    "人參",
+    "白朮",
+    "枳實",
+    "橘皮",
+    "生薑"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桂苓五味甘草湯",
+   "herbs": [
+    "茯苓",
+    "桂枝",
+    "甘草",
+    "五味子"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "苓甘五味薑辛湯",
+   "herbs": [
+    "茯苓",
+    "甘草",
+    "乾薑",
+    "細辛",
+    "五味"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "乾薑"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桂苓味甘去桂四薑辛夏湯",
+   "herbs": [
+    "茯苓",
+    "甘草",
+    "細辛",
+    "乾薑",
+    "五味",
+    "半夏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "乾薑",
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "苓芍薑味辛夏仁湯",
+   "herbs": [
+    "茯苓",
+    "甘草",
+    "五味",
+    "乾薑",
+    "細辛",
+    "半夏",
+    "杏仁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "乾薑",
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏",
+    "杏仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "苓甘薑味辛夏仁黃湯",
+   "herbs": [
+    "茯苓",
+    "甘草",
+    "五味",
+    "乾薑",
+    "細辛",
+    "半夏",
+    "杏仁",
+    "大黃"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "乾薑",
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏",
+    "大黃",
+    "杏仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "文蛤散",
+   "herbs": [
+    "文蛤"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "括蔞瞿麥丸",
+   "herbs": [
+    "括蔞根",
+    "茯苓",
+    "薯蕷",
+    "附子",
+    "瞿麥"
+   ],
+   "status": "block",
+   "status_pregnancy": "block",
+   "incompatibility": [
+    {
+     "rule_id": "18F-WT",
+     "type": "十八反",
+     "herbs": [
+      "附子",
+      "栝樓根"
+     ],
+     "severity": "contraindicated"
+    }
+   ],
+   "regulatory": [],
+   "pregnancy": [
+    "瞿麥",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "蒲灰散",
+   "herbs": [
+    "蒲灰",
+    "滑石"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "滑石白魚散",
+   "herbs": [
+    "滑石",
+    "亂髮",
+    "白魚"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "茯苓戎鹽湯",
+   "herbs": [
+    "茯苓",
+    "白朮",
+    "戎鹽彈丸大"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "戎鹽"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "豬苓湯",
+   "herbs": [
+    "豬苓",
+    "茯苓",
+    "阿膠",
+    "滑石",
+    "澤瀉"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "越婢湯",
+   "herbs": [
+    "麻黃",
+    "石膏",
+    "生薑",
+    "大棗",
+    "甘草"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "防巳茯苓湯",
+   "herbs": [
+    "防已",
+    "黃耆",
+    "桂枝",
+    "茯苓",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-01",
+     "type": "監管與品種",
+     "herbs": [
+      "防己"
+     ],
+     "severity": "caution",
+     "finding": "古籍「防己」須用防己科粉防己；廣防己（馬兜鈴科）已取消標準，不得代用"
+    }
+   ],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "甘草麻黃湯",
+   "herbs": [
+    "甘草",
+    "麻黃"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "麻黃附子湯",
+   "herbs": [
+    "麻黃",
+    "甘草",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "黃耆桂苦酒湯",
+   "herbs": [
+    "黃耆",
+    "芍藥",
+    "桂枝"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桂枝加黃耆湯",
+   "herbs": [
+    "桂枝",
+    "芍藥",
+    "甘草",
+    "生薑",
+    "大棗",
+    "黃耆"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桂薑草棗黃辛附湯",
+   "herbs": [
+    "桂枝",
+    "生薑",
+    "甘草",
+    "大棗",
+    "麻黃",
+    "細辛",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "桂枝",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "枳朮湯",
+   "herbs": [
+    "枳實",
+    "白朮"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "茵陳湯",
+   "herbs": [
+    "茵陳蒿",
+    "梔子",
+    "大黃"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "消礬散",
+   "herbs": [
+    "消石",
+    "礬石"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "梔子大黃湯",
+   "herbs": [
+    "梔子",
+    "大黃",
+    "枳實",
+    "豉"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "豬膏髮煎",
+   "herbs": [
+    "豬膏",
+    "亂髮如雞子大"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "大黃硝石湯",
+   "herbs": [
+    "大黃",
+    "黃檗",
+    "硝石",
+    "梔子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "麻黃醇酒湯",
+   "herbs": [
+    "麻黃"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "半夏麻黃丸",
+   "herbs": [
+    "半夏",
+    "麻黃"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "柏葉湯",
+   "herbs": [
+    "柏葉",
+    "乾薑",
+    "艾"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "黃土湯",
+   "herbs": [
+    "甘草",
+    "乾地黃",
+    "白朮",
+    "附子",
+    "阿膠",
+    "黃芩",
+    "竃中黃土"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "瀉心湯",
+   "herbs": [
+    "大黃",
+    "黃連",
+    "黃芩"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "茱萸湯",
+   "herbs": [
+    "吳茱萸",
+    "人參",
+    "生薑",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "半夏瀉心湯",
+   "herbs": [
+    "半夏",
+    "黃芩",
+    "乾薑",
+    "人參",
+    "黃連",
+    "大棗",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "黃芩加半夏生薑湯",
+   "herbs": [
+    "黃芩",
+    "甘草",
+    "芍藥",
+    "半夏",
+    "生薑",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "豬苓散",
+   "herbs": [
+    "豬苓",
+    "茯苓",
+    "白朮"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "四逆湯",
+   "herbs": [
+    "附子",
+    "乾薑",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "小柴胡湯",
+   "herbs": [
+    "柴胡",
+    "黃芩",
+    "人參",
+    "甘草",
+    "半夏",
+    "生薑",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "大半夏湯",
+   "herbs": [
+    "半夏",
+    "人參",
+    "白蜜"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "大黃甘草湯",
+   "herbs": [
+    "大黃",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "茯苓澤瀉湯",
+   "herbs": [
+    "茯苓",
+    "澤瀉",
+    "甘草",
+    "桂枝",
+    "白朮",
+    "生薑"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "文蛤湯",
+   "herbs": [
+    "文蛤",
+    "麻黃",
+    "甘草",
+    "生薑",
+    "石膏",
+    "杏仁",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "半夏乾薑散",
+   "herbs": [
+    "半夏",
+    "乾薑"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "生薑半夏湯",
+   "herbs": [
+    "半夏",
+    "生薑汁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "橘皮湯",
+   "herbs": [
+    "橘皮",
+    "生薑"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "橘皮竹茹湯",
+   "herbs": [
+    "橘皮",
+    "竹茹",
+    "大棗",
+    "生薑",
+    "甘草",
+    "人參"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "小承氣湯",
+   "herbs": [
+    "大黃",
+    "厚朴",
+    "枳實"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桃花湯",
+   "herbs": [
+    "赤石脂",
+    "乾薑",
+    "粳米"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "白頭翁湯",
+   "herbs": [
+    "白頭翁",
+    "黃連",
+    "黃柏",
+    "秦皮"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "白頭翁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "梔子豉湯",
+   "herbs": [
+    "梔子",
+    "香豉"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "通脈四逆湯",
+   "herbs": [
+    "附子",
+    "乾薑",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "紫參湯",
+   "herbs": [
+    "紫參",
+    "甘草"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "訶梨勒散",
+   "herbs": [
+    "訶梨勒"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "薏苡附子敗醬散",
+   "herbs": [
+    "薏苡仁",
+    "附子",
+    "敗醬"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "薏苡仁",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "大黃牡丹湯",
+   "herbs": [
+    "大黃",
+    "牡丹",
+    "桃仁",
+    "瓜子",
+    "芒消"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桃仁",
+    "牡丹皮",
+    "芒硝"
+   ],
+   "lower_grade_herbs": [
+    "大黃",
+    "桃仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "王不留行散",
+   "herbs": [
+    "王不留行",
+    "蒴藋細葉",
+    "桑東南根白皮",
+    "甘草",
+    "川椒",
+    "黃芩",
+    "乾薑",
+    "芍藥",
+    "厚朴"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑"
+   ],
+   "lower_grade_herbs": [
+    "蜀椒"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "排膿散",
+   "herbs": [
+    "枳實",
+    "芍藥",
+    "桔梗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "桔梗"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "排膿湯",
+   "herbs": [
+    "甘草",
+    "桔梗",
+    "生薑",
+    "大棗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "桔梗"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "雞屎白散",
+   "herbs": [
+    "雞屎白"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "蜘蛛散",
+   "herbs": [
+    "蜘蛛",
+    "桂枝"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "甘草粉蜜湯",
+   "herbs": [
+    "甘草",
+    "粉",
+    "蜜"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "烏梅丸",
+   "herbs": [
+    "烏梅",
+    "細辛",
+    "乾薑",
+    "黃連",
+    "當歸",
+    "附子",
+    "川椒",
+    "桂枝",
+    "人參",
+    "黃蘗"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [
+    {
+     "rule_id": "REG-ID-03",
+     "type": "監管與品種",
+     "herbs": [
+      "細辛"
+     ],
+     "severity": "caution",
+     "finding": "細辛屬馬兜鈴科；現行藥典對其根及根莖規定馬兜鈴酸Ⅰ限量"
+    }
+   ],
+   "pregnancy": [
+    "乾薑",
+    "桂枝",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "蜀椒",
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "桂枝茯苓丸",
+   "herbs": [
+    "桂枝",
+    "茯苓",
+    "牡丹",
+    "桃仁",
+    "芍藥"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "桃仁",
+    "牡丹皮"
+   ],
+   "lower_grade_herbs": [
+    "桃仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "芎歸膠艾湯",
+   "herbs": [
+    "芎窮",
+    "阿膠",
+    "甘草",
+    "艾葉",
+    "當歸",
+    "芍藥",
+    "乾地黃"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "當歸芍藥散",
+   "herbs": [
+    "當歸",
+    "芍藥",
+    "茯苓",
+    "白朮",
+    "澤瀉",
+    "芎藭"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "乾薑人參半夏丸",
+   "herbs": [
+    "乾薑",
+    "人參",
+    "半夏"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "當歸貝母苦參丸",
+   "herbs": [
+    "當歸",
+    "貝母",
+    "苦參"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "葵子茯苓散",
+   "herbs": [
+    "葵子",
+    "茯苓"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "當歸散",
+   "herbs": [
+    "當歸",
+    "黃芩",
+    "芍藥",
+    "芎窮",
+    "白朮"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "白朮散",
+   "herbs": [
+    "白朮",
+    "芎窮",
+    "蜀椒",
+    "牡蠣"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "蜀椒"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "枳實芍藥散",
+   "herbs": [
+    "枳實",
+    "芍藥"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "下瘀血湯",
+   "herbs": [
+    "大黃",
+    "桃仁",
+    "䗪蟲"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桃仁"
+   ],
+   "lower_grade_herbs": [
+    "大黃",
+    "桃仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "竹葉湯",
+   "herbs": [
+    "竹葉",
+    "葛根",
+    "防風",
+    "桔梗",
+    "桂枝",
+    "人參",
+    "甘草",
+    "附子",
+    "大棗",
+    "生薑"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "桔梗",
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "竹皮大丸",
+   "herbs": [
+    "生竹茹",
+    "石膏",
+    "桂枝",
+    "甘草",
+    "白薇"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "白頭翁加甘草阿膠湯",
+   "herbs": [
+    "白頭翁",
+    "甘草",
+    "阿膠",
+    "秦皮",
+    "黃連",
+    "蘗皮"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "白頭翁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "三物黃芩湯",
+   "herbs": [
+    "黃芩",
+    "苦參",
+    "乾地黃"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "内補當歸建中湯",
+   "herbs": [
+    "當歸",
+    "桂枝",
+    "芍藥",
+    "生薑",
+    "甘草",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "半夏厚朴湯",
+   "herbs": [
+    "半夏",
+    "厚朴",
+    "茯苓",
+    "生薑",
+    "乾蘇葉"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "甘草小麥大棗湯",
+   "herbs": [
+    "甘草",
+    "小麥",
+    "大棗"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "溫經湯",
+   "herbs": [
+    "吳茱萸",
+    "當歸",
+    "芎藭",
+    "芍藥",
+    "人參",
+    "桂枝",
+    "阿膠",
+    "牡丹皮",
+    "生薑",
+    "甘草",
+    "半夏",
+    "麥門冬"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "半夏",
+    "桂枝",
+    "牡丹皮"
+   ],
+   "lower_grade_herbs": [
+    "半夏"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "土瓜根散",
+   "herbs": [
+    "土瓜根",
+    "芍藥",
+    "桂枝",
+    "䗪蟲"
+   ],
+   "status": "pass",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝"
+   ],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "旋覆花湯",
+   "herbs": [
+    "旋覆花",
+    "葱",
+    "新絳少許"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "旋覆花"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "大黃甘遂湯",
+   "herbs": [
+    "大黃",
+    "甘遂",
+    "阿膠"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "大黃",
+    "甘遂"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "抵當湯",
+   "herbs": [
+    "水蛭",
+    "蝱蟲",
+    "桃仁",
+    "大黃"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桃仁",
+    "水蛭",
+    "虻蟲"
+   ],
+   "lower_grade_herbs": [
+    "大黃",
+    "桃仁",
+    "水蛭"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "礬石丸",
+   "herbs": [
+    "礬石",
+    "杏仁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "紅藍花酒",
+   "herbs": [
+    "紅藍花"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "腎氣丸",
+   "herbs": [
+    "乾地黃",
+    "署蕷",
+    "山茱萸",
+    "澤瀉",
+    "茯苓",
+    "牡丹皮",
+    "桂枝",
+    "附子"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桂枝",
+    "牡丹皮",
+    "附子"
+   ],
+   "lower_grade_herbs": [
+    "附子"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "蛇床子散",
+   "herbs": [
+    "蛇床子仁"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "狼牙湯",
+   "herbs": [
+    "狼牙"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "狼牙"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "小兒疳蟲蝕齒",
+   "herbs": [
+    "雄黃",
+    "葶藶"
+   ],
+   "status": "warn",
+   "status_pregnancy": "block",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "雄黃"
+   ],
+   "lower_grade_herbs": [
+    "葶藶"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "退五臟虛熱四時加減柴胡飲子",
+   "herbs": [
+    "訶黎勒",
+    "陳皮",
+    "厚朴"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  },
+  {
+   "book": "金匱要略",
+   "formula": "治傷寒令愈不復紫石寒食散",
+   "herbs": [
+    "紫石英",
+    "白石英",
+    "赤石脂",
+    "鍾乳",
+    "括蔞根",
+    "防風",
+    "桔梗",
+    "文蛤",
+    "鬼臼",
+    "太",
+    "乾薑",
+    "桂枝"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [
+    {
+     "rule_id": "19W-08",
+     "type": "十九畏",
+     "herbs": [
+      "桂枝",
+      "赤石脂"
+     ],
+     "severity": "avoid"
+    }
+   ],
+   "regulatory": [],
+   "pregnancy": [
+    "乾薑",
+    "桂枝"
+   ],
+   "lower_grade_herbs": [
+    "桔梗",
+    "鬼臼"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "去齒下湯",
+   "herbs": [
+    "麻黃",
+    "杏仁",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "救溺死",
+   "herbs": [
+    "大黃",
+    "緋帛",
+    "亂髮",
+    "久用炊單布",
+    "敗蒲一握三寸",
+    "桃仁",
+    "甘草"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [
+    "桃仁"
+   ],
+   "lower_grade_herbs": [
+    "大黃",
+    "桃仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "治食馬肉中毒欲死",
+   "herbs": [
+    "香豉",
+    "杏仁"
+   ],
+   "status": "warn",
+   "status_pregnancy": "warn",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": [
+    "杏仁"
+   ]
+  },
+  {
+   "book": "金匱要略",
+   "formula": "食躁或躁",
+   "herbs": [
+    "薺苨"
+   ],
+   "status": "pass",
+   "status_pregnancy": "pass",
+   "incompatibility": [],
+   "regulatory": [],
+   "pregnancy": [],
+   "lower_grade_herbs": []
+  }
+ ]
+}
