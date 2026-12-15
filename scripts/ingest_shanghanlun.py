@@ -34,6 +34,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from tcm_aire.knowledge.classic_parser import (  # noqa: E402
     extract_pulses,
+    extract_tongue,
     match_lexicon,
     parse_clause,
 )
@@ -173,6 +174,7 @@ def main(src: str) -> int:
                 "symptoms": [{"term": s, "simp": lex_simp[s]} for s in symptoms],
                 "pulses": pulses,
                 "pulses_simp": [to_simp(x) for x in pulses],
+                "tongue": extract_tongue(parsed.text),
                 "extraction": {"method": "rule+lexicon_v1.1", "needs_review": True},
                 "source_unit": f.relative_to(src_root).as_posix(),
                 "source_id": SOURCE_ID, "license_id": LICENSE_ID,
@@ -203,6 +205,7 @@ def main(src: str) -> int:
         "conversion": "OpenCC jp2t（日本新字體→繁體）、t2s（繁體→簡體）",
         "counts": {"clauses": len(clauses), "formulas": len(formulas), "herbs": len(herbs),
                    "clauses_with_symptoms": sum(1 for c in clauses if c["symptoms"]),
+                   "clauses_with_tongue": [c["clause_no"] for c in clauses if c["tongue"]],
                    "unresolved_formula_blocks": unresolved},
         "checklist": {
             "expected": len(expected),

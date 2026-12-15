@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 LEDGER = DATA / "LEDGER.yaml"
 REQUIRED = {"source_id", "license_id", "title"}
+IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tif", ".tiff", ".heic", ".dcm"}
 
 
 def main() -> int:
@@ -25,6 +26,9 @@ def main() -> int:
         if not p.is_file() or p.name in {"LEDGER.yaml", "README.md", ".gitkeep"}:
             continue
         rel = p.relative_to(DATA).as_posix()
+        if p.suffix.lower() in IMAGE_SUFFIXES:
+            errors.append(f"{rel}: image files must not be committed (use-and-delete policy)")
+            continue
         meta = files.get(rel)
         if not meta:
             errors.append(f"{rel}: not registered in LEDGER.yaml")

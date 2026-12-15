@@ -9,7 +9,7 @@ description = "TCM-AIRE 中医自主智能研究与治疗辅助引擎 — open-s
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "Apache-2.0" }
-dependencies = ["PyYAML>=6"]
+dependencies = ["PyYAML>=6", "numpy>=1.26", "Pillow>=10"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.6"]

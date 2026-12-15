@@ -27,6 +27,8 @@ TCM-AIRE 是一套独立的开源 AI 医学研究系统，与股票量化系统�
 | M7 | 临床疗效验证引擎 | `tcm_aire.validation` | 回顾性评估、统计检验、偏倚与校准 |
 | M8 | 自主学习与进化引擎 | `tcm_aire.evolution` | 自动采集→研究→训练→测试→提出升级方案 |
 
+| — | 舌象模块 | `tcm_aire.tongue` | 舌象图片“用完即删”分析、拍摄质量检查、舌象标签体系（远程望诊输入） |
+
 横向支撑：`governance`（模型注册、审核、版本、回滚）、`privacy`（去标识化与 PHI 扫描）、
 `research`（每日/每周/每月任务）、`agents`（多 Agent 协作）、`dashboard`（研究看板）。
 
@@ -50,6 +52,7 @@ python scripts/build_dashboard.py           # 生成 dashboard/index.html
 - [数据治理与隐私](docs/data/DATA_GOVERNANCE.md)
 - [数据库结构](database/schema/001_core.sql)
 - [V1.0 独立复查请求](docs/review/REVIEW_REQUEST_V1.0.md)
+- [舌象图像模块设计](docs/design/TONGUE_IMAGE_V1.md)
 
 ## 模型生命周期（核心安全机制）
 

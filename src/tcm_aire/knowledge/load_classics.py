@@ -109,6 +109,14 @@ def load(con: sqlite3.Connection) -> dict[str, int]:
                 con.execute("INSERT OR IGNORE INTO clause_finding VALUES (?,?,?,?,1)",
                             (c["clause_id"], tid, "pulse", c["extraction"]["method"]))
 
+        for c in _rows("clauses.jsonl"):
+            for t in c.get("tongue", []):
+                for feat in t["features"]:
+                    tid = f"tongue:{feat}"
+                    _term(con, tid, feat, feat, "tongue")
+                    con.execute("INSERT OR IGNORE INTO clause_finding VALUES (?,?,?,?,1)",
+                                (c["clause_id"], tid, "tongue", c["extraction"]["method"]))
+
     def n(sql: str) -> int:
         return con.execute(sql).fetchone()[0]
 

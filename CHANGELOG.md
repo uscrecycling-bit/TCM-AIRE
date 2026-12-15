@@ -1,5 +1,13 @@
 # 更新日志
 
+## V1.2（进行中）— 舌象优先（远程场景：舌可拍照，脉无法远程采集）
+- 新增 `tcm_aire.tongue`：用完即删接收层（同意校验、去 EXIF/GPS、覆写删除、无痕审计）、拍摄质量检查与重拍建议、
+  统一舌象标签体系（含 TCM-Tongue 数据集标签映射）、Lab 颜色特征基线
+- 古籍舌象抽取 `extract_tongue`，《伤寒论》7 条舌象入库（clause_finding.tongue）
+- 辨证模型新增缺切诊模式：未采集诊法按“未知”处理并提高不确定度
+- 舌象数据集登记 `config/datasets/tongue.yaml`；CI 禁止在 data/ 提交图片
+- 设计文档 `docs/design/TONGUE_IMAGE_V1.md`
+
 ## V1.1（进行中）— 知识库首批数据：《伤寒论》宋本
 - 新增 `data/classics/shanghanlun/`：398 条、113 方、85 味药（CC BY-SA 4.0）
 - 新增 `knowledge.classic_parser`：药物剂量、方名、方证关系、症状、脉象解析
