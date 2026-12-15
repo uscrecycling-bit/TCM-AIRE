@@ -1,6 +1,6 @@
 {
   "dataset": "金匱要略（新編金匱要略方論·四部叢刊本） 結構化數據",
-  "generated_at": "2026-12-08T02:01:20+00:00",
+  "generated_at": "2026-12-08T02:06:12+00:00",
   "source": {
     "repo": "https://github.com/medicalcloud/kinkiyoryaku",
     "commit": "0c156ef12407bdb99c721d717e88c0415923acea",
@@ -41,8 +41,8 @@
     "藥名保留底本寫法（如 黃耆/黃茋、防己/防巳）；規範化見 config/classics/herb_aliases.yaml。"
   ],
   "sha256": {
-    "clauses.jsonl": "568cd5d425bbedc966e6f34f1c935c099d6e6b40b2ced648454c226de13882cc",
-    "formulas.jsonl": "cf9a4c2108d5a2e63d77e2d082d408b1856e4ffa2e5a8f2e36a5f913796fc224",
-    "herbs.jsonl": "f0433ac7e4fac493e0a43416c1a89878ba42c3228ddd536d2edadcc1ef42f046"
+    "clauses.jsonl": "18e8b2a3205c99a3e240d8e9599a7d706ac4f0fb0a4d3140926b735810b49c5a",
+    "formulas.jsonl": "6466a1574b016ff14fd804ba0232affa78d97a2aae06edd3bc8069b86cecc2b4",
+    "herbs.jsonl": "e6fedb111c0e97679a0e0c20faf0fa82aa20112ef1a4f6631547d5bb6bdef5d4"
   }
 }
