@@ -6,7 +6,7 @@ from tcm_aire.common.contracts import ModuleRequest
 from tcm_aire.evolution.engine import propose
 from tcm_aire.formula import engine as formula
 from tcm_aire.pathogenesis import engine as patho
-from tcm_aire.research.tasks import run_cadence
+from tcm_aire.research.tasks import TASKS, run_cadence
 from tcm_aire.validation.engine import AnalysisPlan, evaluate
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,9 +36,11 @@ def test_evolution_only_proposes():
     assert p.status == "proposed" and not p.recommended
 
 
-def test_daily_cadence(tmp_path):
+def test_daily_cadence(tmp_path, monkeypatch):
+    monkeypatch.setitem(TASKS, "literature_collect", lambda: {"ok": True, "receipts": [{"book": "shanghanlun"}]})
     rep = run_cadence("daily", tmp_path)
     assert rep["ok"]
+    assert next(r for r in rep["results"] if r["task"] == "literature_collect")["receipts"]
     assert list((tmp_path / "daily").glob("*.json"))
 
 

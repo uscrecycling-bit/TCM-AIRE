@@ -17,6 +17,8 @@ from pathlib import Path
 
 import yaml
 
+from .collection import collect
+
 ROOT = Path(__file__).resolve().parents[3]
 
 
@@ -52,6 +54,7 @@ TASKS = {
     "math_regression": _task_math_regression,
     "schema_check": _task_schema_check,
     "phi_scan": _task_phi_scan,
+    "literature_collect": collect,
 }
 
 
