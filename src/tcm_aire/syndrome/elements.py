@@ -17,7 +17,6 @@ import yaml
 
 from ..common.case_schema import FOUR_EXAMS, CaseInput
 from ..common.contracts import Evidence, ModuleResult
-from ..knowledge.classic_parser import match_lexicon
 
 ROOT = Path(__file__).resolve().parents[3]
 LEXICON = ROOT / "config" / "lexicon" / "symptoms_zabing.yaml"
@@ -37,15 +36,15 @@ class Lexicon:
     pulse: dict[str, dict[str, float]]
 
 
-EXTRA_LEXICONS = (ROOT / "config" / "lexicon" / "symptoms_urology.yaml",)   # 专科补充词表，同名术语后者覆盖
+URO_LEXICON = ROOT / "config" / "lexicon" / "symptoms_urology.yaml"   # 专科补充词表，由专科模块显式传入
 
 
-@lru_cache(maxsize=1)
-def lexicon() -> Lexicon:
+@lru_cache(maxsize=8)
+def lexicon(extra: tuple[Path, ...] = ()) -> Lexicon:
+    """通用词表；专科模块通过 extra 显式叠加补充词表（同名术语、同一别名以后者为准）。
+    默认不叠加任何专科词表，保证通用模型行为不受专科改动影响。"""
     a2t, tw, tongue, pulse = {}, {}, {}, {}
-    for path in (LEXICON, *EXTRA_LEXICONS):
-        if not path.exists():
-            continue
+    for path in (LEXICON, *extra):
         d = yaml.safe_load(path.read_text(encoding="utf-8"))
         for t in d.get("terms", []):
             tw[t["zh"]] = t["w"]
@@ -56,6 +55,36 @@ def lexicon() -> Lexicon:
     return Lexicon(a2t, tw, tongue, pulse)
 
 
+def alias_collisions(extra: tuple[Path, ...]) -> dict[str, tuple[str, str]]:
+    """列出补充词表把通用词表中同一别名改指到不同术语的情况：{别名: (原术语, 新术语)}。"""
+    base = lexicon()
+    merged = lexicon(extra)
+    return {a: (base.alias_to_term[a], t) for a, t in merged.alias_to_term.items()
+            if a in base.alias_to_term and base.alias_to_term[a] != t}
+
+
+NEGATORS = ("沒有", "没有", "否認", "否认", "無", "无", "沒", "没", "未", "不")
+
+
+def _narrative_hits(text: str, aliases: list[str]) -> list[tuple[int, str]]:
+    """最长优先、不重叠匹配，返回 (位置, 别名)。"""
+    taken = [False] * len(text)
+    hits = []
+    for t in sorted(set(aliases), key=len, reverse=True):
+        start = 0
+        while (k := text.find(t, start)) != -1:
+            if not any(taken[k:k + len(t)]):
+                taken[k:k + len(t)] = [True] * len(t)
+                hits.append((k, t))
+            start = k + 1
+    return sorted(hits)
+
+
+def _negated(text: str, k: int) -> bool:
+    """别名前紧邻否定词（如“无发热”“没有尿痛”）视为否定。词表中显式列出的否定式（如“不渴”）作为整体匹配，不受影响。"""
+    return any(text[max(0, k - len(n)):k] == n for n in NEGATORS)
+
+
 @dataclass
 class ElementResult:
     support: dict[str, float]
@@ -64,25 +93,33 @@ class ElementResult:
     unrecognized: list[str] = field(default_factory=list)
 
 
-def findings_of(case: CaseInput) -> tuple[list[tuple[str, float]], list[str]]:
-    """把病例中的问/望/闻所见与叙述文本映射到词表术语。返回 [(术语, 强度)], 未识别项。"""
-    lx = lexicon()
-    out, unknown = {}, []
+def findings_of(case: CaseInput, extra: tuple[Path, ...] = ()) -> tuple[list[tuple[str, float]], list[str]]:
+    """把病例中的问/望/闻所见与叙述文本映射到词表术语。返回 [(术语, 强度)], 未识别项。
+    结构化记录为否定的术语，不会再被叙述文本重新引入为阳性；叙述中带否定词的表现不计。"""
+    lx = lexicon(extra)
+    out, unknown, negated = {}, [], set()
     for f in [*case.inquiry, *case.inspection, *case.listening]:
         term = lx.alias_to_term.get(f.term)
         if term is None:
             unknown.append(f.term)
             continue
-        if not f.negated:
+        if f.negated:
+            negated.add(term)
+        else:
             out[term] = max(out.get(term, 0.0), (f.severity / 3) if f.severity is not None else 1.0)
     if case.narrative:
-        for alias in match_lexicon(case.narrative, list(lx.alias_to_term)):
-            out.setdefault(lx.alias_to_term[alias], 1.0)
+        for k, alias in _narrative_hits(case.narrative, list(lx.alias_to_term)):
+            term = lx.alias_to_term[alias]
+            if _negated(case.narrative, k):
+                negated.add(term)
+                continue
+            if term not in negated:
+                out.setdefault(term, 1.0)
     return list(out.items()), unknown
 
 
-def infer(case: CaseInput) -> ElementResult:
-    lx = lexicon()
+def infer(case: CaseInput, extra: tuple[Path, ...] = ()) -> ElementResult:
+    lx = lexicon(extra)
     miss = 1.0
     remain: dict[str, float] = {}
     evidence: dict[str, list[tuple[str, float]]] = {}
@@ -92,17 +129,17 @@ def infer(case: CaseInput) -> ElementResult:
             remain[el] = remain.get(el, 1.0) * (1 - w * strength)
             evidence.setdefault(el, []).append((src, round(w * strength, 2)))
 
-    found, unknown = findings_of(case)
+    found, unknown = findings_of(case, extra)
     for term, s in found:
         add(term, lx.term_weights[term], s)
     recognized = [t for t, _ in found]
-    for code in case.tongue:
+    for code in dict.fromkeys(case.tongue):          # 去重：同一舌象编码只计一次
         if code in lx.tongue:
             add(code, lx.tongue[code])
             recognized.append(code)
         else:
             unknown.append(code)
-    for p in case.pulse:
+    for p in dict.fromkeys(case.pulse):              # 去重：同一脉象只计一次
         if p in lx.pulse:
             add(f"脈{p}", lx.pulse[p])
             recognized.append(f"脈{p}")
