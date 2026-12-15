@@ -11,13 +11,23 @@ licenses:
     name: Creative Commons Attribution 4.0
     url: https://creativecommons.org/licenses/by/4.0/
     allows_redistribution: true
+  CC-BY-SA-4.0:
+    name: Creative Commons Attribution-ShareAlike 4.0
+    url: https://creativecommons.org/licenses/by-sa/4.0/
+    allows_redistribution: true
+    note: 派生作品須以相同授權發布並署名
   synthetic:
     name: 本项目生成的合成数据
     allows_redistribution: true
 
-files: {}
-#  示例：
-#  classics/shanghanlun.jsonl:
-#    title: 伤寒论（宋本，公有领域底本）
-#    source_id: shanghanlun-song-edition
-#    license_id: public-domain
+_shl: &shl
+  source_id: shanghanlun-song-zhao-kaimei
+  license_id: CC-BY-SA-4.0
+  attribution: 傷寒論（宋本）原文・注・現代語訳（Hideaki Takata） https://github.com/medicalcloud/shokanron
+  upstream_commit: c0c971c50fe16271a28f65bd19658936627d6de1
+
+files:
+  classics/shanghanlun/clauses.jsonl:  {<<: *shl, title: 傷寒論宋本 398 條（繁/簡、六經、方證關係、症狀、脈象）}
+  classics/shanghanlun/formulas.jsonl: {<<: *shl, title: 傷寒論宋本 113 方（組成、原文劑量、煎服法）}
+  classics/shanghanlun/herbs.jsonl:    {<<: *shl, title: 傷寒論用藥 85 味（頻次、所在方）}
+  classics/shanghanlun/MANIFEST.json:  {<<: *shl, title: 數據清單、來源 commit、校驗和}

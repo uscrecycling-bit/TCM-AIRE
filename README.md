@@ -64,13 +64,15 @@ draft → research → validated_research → clinical_candidate ⇢ clinical_ap
 
 ## 开发状态
 
-`V1.0 架构阶段` — 框架、接口、数据库与流水线已建立；各模块为可运行的骨架实现，
-待独立复查通过后进入正式开发。
+`V1.1 知识库首批数据` — 在 V1.0 框架之上，加入《伤寒论》宋本结构化数据：
+398 条、113 方、85 味药，含方证关系、症状与脉象（自动抽取，待专家复核）。
+见 [data/classics/shanghanlun](data/classics/shanghanlun/README.md)。
 
 ## 授权
 
 - 源代码：Apache-2.0（见 `LICENSE`）
-- 研究资料：仅收录公有领域或具有明确合法授权的资料，逐条记录授权来源
+- 研究资料：仅收录公有领域或具有明确合法授权的资料，逐条记录授权来源（见 `data/LEDGER.yaml`）
+- 《伤寒论》结构化数据：CC BY-SA 4.0（古籍原文为公有领域；底本句读与元数据来自 [medicalcloud/shokanron](https://github.com/medicalcloud/shokanron)）
 - 患者数据：**永不**进入本仓库
 
 ## 贡献

@@ -13,6 +13,7 @@ dependencies = ["PyYAML>=6"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.6"]
+ingest = ["opencc>=1.1"]   # 仅重新生成经典数据时需要
 
 [tool.setuptools.packages.find]
 where = ["src"]

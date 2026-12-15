@@ -56,6 +56,16 @@ def module_version(pkg: str) -> str:
     return "framework"
 
 
+def knowledge() -> str:
+    rows = ""
+    for m in sorted((ROOT / "data" / "classics").glob("*/MANIFEST.json")):
+        d = json.loads(m.read_text(encoding="utf-8"))
+        c = d["counts"]
+        rows += (f"<tr><td>{esc(d['dataset'])}</td><td>{c.get('clauses', '')}</td><td>{c.get('formulas', '')}</td>"
+                 f"<td>{c.get('herbs', '')}</td><td>{esc(d['license'])}</td><td>待專家複核</td></tr>")
+    return rows or "<tr><td colspan='6' class='muted'>尚無知識數據</td></tr>"
+
+
 def esc(x: object) -> str:
     return html.escape(str(x))
 
@@ -111,6 +121,7 @@ table{{width:100%;border-collapse:collapse;background:var(--card);border:1px sol
 <main>
 <h2>自动研究任务</h2><div class="grid">{cards}</div>
 <h2>模型注册表</h2><table><tr><th>模型</th><th>版本</th><th>模块</th><th>状态</th><th>生效</th></tr>{mrows}</table>
+<h2>知识库</h2><table><tr><th>数据集</th><th>条文</th><th>方剂</th><th>药物</th><th>授权</th><th>状态</th></tr>{knowledge()}</table>
 <h2>模块</h2><table><tr><th>#</th><th>模块</th><th>包</th><th>版本</th></tr>{mods}</table>
 </main></body></html>"""
 

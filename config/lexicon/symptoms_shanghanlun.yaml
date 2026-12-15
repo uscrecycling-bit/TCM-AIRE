@@ -1,0 +1,125 @@
+# 《伤寒论》症状词表 V1.1（繁体，与条文一致）。
+# 用途：自动抽取条文中的症状，结果标记 needs_review=true，需专家复核。
+# 规则：否定/对立形式必须显式列出（如“無汗”“不惡寒”“不渴”），抽取按最长优先、不重叠匹配。
+# method：望 / 闻 / 问 / 切（与数据库 symptom.diagnostic_method 一致）
+# red_flag：可能提示急危重症的表现，供 M6 安全模块参考（仅研究用途）。
+
+terms:
+  # —— 寒热 ——
+  - {zh: 惡寒, simp: 恶寒, method: 问}
+  - {zh: 不惡寒, simp: 不恶寒, method: 问}
+  - {zh: 反惡寒, simp: 反恶寒, method: 问}
+  - {zh: 惡風, simp: 恶风, method: 问}
+  - {zh: 發熱, simp: 发热, method: 问}
+  - {zh: 無熱, simp: 无热, method: 问}
+  - {zh: 身熱, simp: 身热, method: 问}
+  - {zh: 潮熱, simp: 潮热, method: 问}
+  - {zh: 往來寒熱, simp: 往来寒热, method: 问}
+  - {zh: 寒熱, simp: 寒热, method: 问}
+  - {zh: 振寒, simp: 振寒, method: 望}
+  - {zh: 身大熱, simp: 身大热, method: 问}
+  - {zh: 微熱, simp: 微热, method: 问}
+  # —— 汗 ——
+  - {zh: 汗出, simp: 汗出, method: 望}
+  - {zh: 自汗出, simp: 自汗出, method: 望}
+  - {zh: 無汗, simp: 无汗, method: 望}
+  - {zh: 汗出不止, simp: 汗出不止, method: 望, red_flag: true}
+  - {zh: 盜汗, simp: 盗汗, method: 问}
+  - {zh: 但頭汗出, simp: 但头汗出, method: 望}
+  # —— 头身 ——
+  - {zh: 頭痛, simp: 头痛, method: 问}
+  - {zh: 頭項強痛, simp: 头项强痛, method: 问}
+  - {zh: 項背強几几, simp: 项背强几几, method: 问}
+  - {zh: 身疼痛, simp: 身疼痛, method: 问}
+  - {zh: 身疼, simp: 身疼, method: 问}
+  - {zh: 身痛, simp: 身痛, method: 问}
+  - {zh: 身重, simp: 身重, method: 问}
+  - {zh: 腰痛, simp: 腰痛, method: 问}
+  - {zh: 骨節疼痛, simp: 骨节疼痛, method: 问}
+  - {zh: 目眩, simp: 目眩, method: 问}
+  - {zh: 頭眩, simp: 头眩, method: 问}
+  - {zh: 身瞤動, simp: 身瞤动, method: 望}
+  - {zh: 四肢拘急, simp: 四肢拘急, method: 望}
+  - {zh: 脚攣急, simp: 脚挛急, method: 望}
+  # —— 口咽饮食 ——
+  - {zh: 口苦, simp: 口苦, method: 问}
+  - {zh: 咽乾, simp: 咽干, method: 问}
+  - {zh: 咽痛, simp: 咽痛, method: 问}
+  - {zh: 口燥, simp: 口燥, method: 问}
+  - {zh: 渴, simp: 渴, method: 问}
+  - {zh: 不渴, simp: 不渴, method: 问}
+  - {zh: 消渴, simp: 消渴, method: 问}
+  - {zh: 渴欲飲水, simp: 渴欲饮水, method: 问}
+  - {zh: 嘿嘿不欲飲食, simp: 嘿嘿不欲饮食, method: 问}
+  - {zh: 不能食, simp: 不能食, method: 问}
+  - {zh: 能食, simp: 能食, method: 问}
+  # —— 胃肠 ——
+  - {zh: 嘔, simp: 呕, method: 望}
+  - {zh: 乾嘔, simp: 干呕, method: 望}
+  - {zh: 喜嘔, simp: 喜呕, method: 问}
+  - {zh: 吐, simp: 吐, method: 望}
+  - {zh: 吐逆, simp: 吐逆, method: 望}
+  - {zh: 噦, simp: 哕, method: 闻}
+  - {zh: 下利, simp: 下利, method: 问}
+  - {zh: 自利, simp: 自利, method: 问}
+  - {zh: 下利清穀, simp: 下利清谷, method: 望}
+  - {zh: 便膿血, simp: 便脓血, method: 望, red_flag: true}
+  - {zh: 不大便, simp: 不大便, method: 问}
+  - {zh: 大便硬, simp: 大便硬, method: 问}
+  - {zh: 大便鞕, simp: 大便硬, method: 问}
+  - {zh: 腹滿, simp: 腹满, method: 切}
+  - {zh: 腹痛, simp: 腹痛, method: 问}
+  - {zh: 腹中痛, simp: 腹中痛, method: 问}
+  - {zh: 心下痞, simp: 心下痞, method: 切}
+  - {zh: 心下痞鞕, simp: 心下痞硬, method: 切}
+  - {zh: 心下悸, simp: 心下悸, method: 切}
+  - {zh: 心下滿, simp: 心下满, method: 切}
+  - {zh: 結胸, simp: 结胸, method: 切}
+  - {zh: 胸脇苦滿, simp: 胸胁苦满, method: 切}
+  - {zh: 胸滿, simp: 胸满, method: 问}
+  - {zh: 脇下滿, simp: 胁下满, method: 切}
+  - {zh: 少腹急結, simp: 少腹急结, method: 切}
+  - {zh: 少腹滿, simp: 少腹满, method: 切}
+  # —— 二便 ——
+  - {zh: 小便不利, simp: 小便不利, method: 问}
+  - {zh: 小便自利, simp: 小便自利, method: 问}
+  - {zh: 小便數, simp: 小便数, method: 问}
+  - {zh: 小便難, simp: 小便难, method: 问}
+  # —— 呼吸 ——
+  - {zh: 喘, simp: 喘, method: 闻}
+  - {zh: 咳, simp: 咳, method: 闻}
+  - {zh: 短氣, simp: 短气, method: 问}
+  - {zh: 少氣, simp: 少气, method: 问}
+  - {zh: 鼻鳴, simp: 鼻鸣, method: 闻}
+  - {zh: 衄, simp: 衄, method: 望}
+  # —— 神志 ——
+  - {zh: 煩躁, simp: 烦躁, method: 望}
+  - {zh: 心煩, simp: 心烦, method: 问}
+  - {zh: 微煩, simp: 微烦, method: 问}
+  - {zh: 虛煩不得眠, simp: 虚烦不得眠, method: 问}
+  - {zh: 心中懊憹, simp: 心中懊憹, method: 问}
+  - {zh: 不得眠, simp: 不得眠, method: 问}
+  - {zh: 不得臥, simp: 不得卧, method: 问}
+  - {zh: 但欲寐, simp: 但欲寐, method: 望}
+  - {zh: 嗜臥, simp: 嗜卧, method: 望}
+  - {zh: 譫語, simp: 谵语, method: 闻, red_flag: true}
+  - {zh: 鄭聲, simp: 郑声, method: 闻, red_flag: true}
+  - {zh: 如狂, simp: 如狂, method: 望, red_flag: true}
+  - {zh: 發狂, simp: 发狂, method: 望, red_flag: true}
+  - {zh: 不識人, simp: 不识人, method: 望, red_flag: true}
+  - {zh: 循衣摸床, simp: 循衣摸床, method: 望, red_flag: true}
+  - {zh: 直視, simp: 直视, method: 望, red_flag: true}
+  # —— 四肢厥逆 ——
+  - {zh: 厥逆, simp: 厥逆, method: 切, red_flag: true}
+  - {zh: 手足厥冷, simp: 手足厥冷, method: 切, red_flag: true}
+  - {zh: 手足厥寒, simp: 手足厥寒, method: 切, red_flag: true}
+  - {zh: 四逆, simp: 四逆, method: 切, red_flag: true}
+  - {zh: 厥, simp: 厥, method: 切}
+  - {zh: 手足溫, simp: 手足温, method: 切}
+  - {zh: 手足濈然汗出, simp: 手足濈然汗出, method: 望}
+  # —— 其他 ——
+  - {zh: 身黃, simp: 身黄, method: 望}
+  - {zh: 發黃, simp: 发黄, method: 望}
+  - {zh: 蓄血, simp: 蓄血, method: 问}
+  - {zh: 吐蚘, simp: 吐蛔, method: 望}
+  - {zh: 下血, simp: 下血, method: 望, red_flag: true}
