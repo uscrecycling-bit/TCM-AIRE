@@ -49,6 +49,7 @@ files:
   classics/shanghanlun/MANIFEST.json:  {<<: *shl, title: 數據清單、來源 commit、校驗和}
   benchmarks/shl-formula-mc.jsonl: {<<: *shl, title: 評測題庫·方證對應四選一（124 題，由 clauses.jsonl 派生）}
   benchmarks/shl-channel.jsonl:    {<<: *shl, title: 評測題庫·六經歸屬六選一（330 題，由 clauses.jsonl 派生）}
+  benchmarks/jk-chapter.jsonl:     {<<: *jk, title: 評測題庫·金匱病篇歸屬二十一選一（377 題，由 jinkui/clauses.jsonl 派生，病名遮蔽）}
   classics/jinkui/clauses.jsonl:   {<<: *jk, title: 金匱要略 25 篇 595 條（繁/簡、方證關係、症狀、脈象、舌象）}
   classics/jinkui/formulas.jsonl:  {<<: *jk, title: 金匱要略方劑（組成、原文劑量、煎服法、附方出處）}
   classics/jinkui/herbs.jsonl:     {<<: *jk, title: 金匱要略用藥（底本寫法）}

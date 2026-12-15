@@ -93,8 +93,9 @@ class ChannelBayesAdapter:
         feat_by: dict[str, Counter[str]] = defaultdict(Counter)
         for i in train:
             feat_by[i.meta["channel"]].update(_features(i))
-        priors = {ch: (n_by[ch] + 1) / (len(train) + len(T.CHANNELS)) for ch in T.CHANNELS}
-        lik = {ch: {f: (feat_by[ch][f] + 1) / (n_by[ch] + 2) for f in _features(item)} for ch in T.CHANNELS}
+        labels = list(item.options.values())             # 六经题为六经，金匮病篇题为各篇
+        priors = {ch: (n_by[ch] + 1) / (len(train) + len(labels)) for ch in labels}
+        lik = {ch: {f: (feat_by[ch][f] + 1) / (n_by[ch] + 2) for f in _features(item)} for ch in labels}
         post = bayes.naive_bayes_posterior(priors, lik, _features(item))
         top = max(post, key=post.get)
         letter = next(k for k, v in item.options.items() if v == top)

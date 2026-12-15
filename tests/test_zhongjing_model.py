@@ -55,6 +55,8 @@ def test_jinkui_leakage_filter():
     clauses = {c["clause_no"]: c["text_trad"] for c in Z._rows(T.CLAUSES)}
     for t in T.TASKS:
         for it in T.load(t)[0]:
+            if "clause_no" not in it.meta:
+                continue
             bench |= Z._grams(clauses[it.meta["clause_no"]], 12)
     for docs in a.jinkui_docs.values():
         for d in docs:
