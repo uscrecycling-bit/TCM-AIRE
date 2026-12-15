@@ -1,0 +1,73 @@
+# 药名规范化（仲景著作 ↔ 《神农本草经》孙星衍辑本）。
+# canonical：知识图谱中使用的规范药名（繁体）；bencao：对应的本经条目名（孙辑本写法）。
+# certainty：high = 异写/讹字或公认同物；uncertain = 品种考证有争议或仅为同源，需专家复核。
+# raw：底本中出现的写法（含抽取残留，如“甘草如指大”）。原始数据不改，只在建图/建模时映射。
+
+herbs:
+  桂枝:     {raw: [桂枝, 桂], bencao: 牡桂, certainty: uncertain, note: 牡桂/菌桂与后世桂枝、肉桂的对应有争议}
+  茯苓:     {raw: [茯苓], bencao: 伏苓, certainty: high}
+  杏仁:     {raw: [杏仁], bencao: 杏核仁, certainty: high}
+  桃仁:     {raw: [桃仁], bencao: 桃核仁, certainty: high}
+  梔子:     {raw: [梔子, 肥梔子], bencao: 卮子, certainty: high}
+  生薑:     {raw: [生薑, 生薑汁], bencao: 乾薑, certainty: uncertain, note: 本经乾薑条云“生者尤良”，同物不同炮制}
+  乾薑:     {raw: [乾薑], bencao: 乾薑, certainty: high}
+  白朮:     {raw: [白朮, 朮], bencao: 朮, certainty: uncertain, note: 本经不分苍白}
+  牡丹皮:   {raw: [牡丹皮, 牡丹], bencao: 牡丹, certainty: high}
+  橘皮:     {raw: [橘皮, 陳皮], bencao: 橘柚, certainty: high}
+  薯蕷:     {raw: [薯蕷, 署蕷], bencao: 署豫, certainty: high}
+  芎藭:     {raw: [芎藭, 芎窮], bencao: 芎藭, certainty: high}
+  芒硝:     {raw: [芒硝, 芒消], bencao: 朴硝, certainty: uncertain, note: 芒硝由朴硝精制}
+  硝石:     {raw: [硝石, 消石], bencao: 硝石, certainty: high}
+  赤硝:     {raw: [赤消], bencao: null, certainty: uncertain}
+  葶藶:     {raw: [葶藶, 葶藶子], bencao: 亭歷, certainty: high}
+  栝樓根:   {raw: [括蔞根, 栝樓根, 栝蔞根], bencao: 栝蔞根, certainty: high}
+  栝樓實:   {raw: [括蔞實, 栝樓實, 括蔞], bencao: 栝蔞根, certainty: uncertain, note: 本经只立根条}
+  礬石:     {raw: [礬石], bencao: 涅石, certainty: high}
+  酸棗仁:   {raw: [酸棗仁], bencao: 酸棗, certainty: high}
+  麻子仁:   {raw: [麻子仁, 麻仁], bencao: 麻蕡, certainty: uncertain}
+  蜀椒:     {raw: [蜀椒, 川椒, 蜀椒兩], bencao: 蜀菽, certainty: high}
+  白蘞:     {raw: [白歛, 白蘞], bencao: 白蘞, certainty: high}
+  紫菀:     {raw: [紫苑, 紫菀], bencao: 紫菀, certainty: high}
+  款冬花:   {raw: [欵冬花, 款冬花], bencao: 款冬花, certainty: high}
+  雲母:     {raw: [雲毋, 雲母], bencao: 雲母, certainty: high}
+  萎蕤:     {raw: [萎蕤], bencao: 女萎, certainty: uncertain}
+  旋覆花:   {raw: [旋復花, 旋覆花], bencao: 旋覆花, certainty: high}
+  生地黃:   {raw: [生地黃], bencao: 乾地黃, certainty: uncertain, note: 本经乾地黄条云“生者尤良”}
+  寒水石:   {raw: [寒水石], bencao: 凝水石, certainty: high}
+  赤石脂:   {raw: [赤石脂], bencao: 青石、赤石、黃石、白石、黑石脂等, certainty: high}
+  白石脂:   {raw: [白石脂], bencao: 青石、赤石、黃石、白石、黑石脂等, certainty: high}
+  黃柏:     {raw: [黃柏, 黃檗, 黃蘗, 蘗皮], bencao: 蘖木, certainty: high}
+  黃耆:     {raw: [黃耆, 黃茋, 黃氐, 黃芪], bencao: 黃耆, certainty: high}
+  防己:     {raw: [防己, 防巳, 防已], bencao: 防己, certainty: high}
+  木防己:   {raw: [木防巳, 木防己], bencao: 防己, certainty: uncertain}
+  蛇床子:   {raw: [蛇床子, 蛇床子仁], bencao: 蛇床子, certainty: high}
+  虻蟲:     {raw: [虻蟲, 蝱蟲], bencao: 蜚虻, certainty: uncertain}
+  石鐘乳:   {raw: [鍾乳], bencao: 石鐘乳, certainty: high}
+  訶黎勒:   {raw: [訶梨勒, 訶黎勒], bencao: null, certainty: high}
+  連軺:     {raw: [連軺], bencao: 翹根, certainty: uncertain, note: 一说连翘根}
+  五味子:   {raw: [五味, 五味子], bencao: 五味子, certainty: high}
+  土瓜根:   {raw: [土瓜根], bencao: 王瓜, certainty: high}
+  烏梅:     {raw: [烏梅], bencao: 梅實, certainty: high}
+  冬葵子:   {raw: [葵子], bencao: 冬葵子, certainty: high}
+  大豆黃卷: {raw: [豆黃卷], bencao: 大豆黃卷, certainty: high}
+  蜣螂:     {raw: [蜣蜋], bencao: 蜣螂, certainty: high}
+  石韋:     {raw: [石韋], bencao: 石葦, certainty: high}
+  射干:     {raw: [烏扇, 射干], bencao: 射干, certainty: high}
+  蜂蜜:     {raw: [白蜜, 食蜜, 蜜], bencao: 石蜜, certainty: high}
+  太一禹餘糧: {raw: [太一禹餘糧], bencao: 太乙餘糧, certainty: high}
+  烏頭:     {raw: [川烏, 烏頭], bencao: 烏頭, certainty: high}
+  附子:     {raw: [附子, 大附子], bencao: 附子, certainty: high}
+  甘草:     {raw: [甘草, 甘草如指大], bencao: 甘草, certainty: high}
+  半夏:     {raw: [半夏, 半夏大者、洗、], bencao: 半夏, certainty: high}
+  戎鹽:     {raw: [戎鹽, 戎鹽彈丸大], bencao: 戎鹽, certainty: high}
+  鼈甲:     {raw: [鼈甲, 鼈甲手指大一片], bencao: 鼈甲, certainty: high}
+  亂髮:     {raw: [亂髮, 亂髮如雞子大], bencao: 髮髲, certainty: uncertain}
+  菊花:     {raw: [者。菊花, 菊花], bencao: 鞠華, certainty: high}
+  竹茹:     {raw: [竹茹, 生竹茹], bencao: null, certainty: high}
+  狼牙:     {raw: [狼牙, 生狼牙], bencao: 牙子, certainty: uncertain}
+  葛根:     {raw: [葛根, 生葛], bencao: 葛根, certainty: high}
+  葱白:     {raw: [葱白, 葱], bencao: 葱實, certainty: uncertain}
+  艾葉:     {raw: [艾, 艾葉], bencao: null, certainty: high}
+  商陸:     {raw: [商陸根, 商陸], bencao: 商陸, certainty: high}
+  香豉:     {raw: [豉, 香豉], bencao: null, certainty: high}
+  茵陳蒿:   {raw: [茵陳蒿, 茵陳], bencao: 茵陳, certainty: high}

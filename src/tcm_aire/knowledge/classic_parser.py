@@ -13,7 +13,7 @@ import re
 from dataclasses import dataclass, field
 
 NUMERALS = "一二三四五六七八九十百半"
-UNITS = ("方寸匕", "錢匕", "兩", "銖", "斤", "升", "合", "枚", "個", "箇", "分", "尺", "把", "株", "莖", "雞子大", "斗")
+UNITS = ("方寸匕", "錢匕", "錢", "兩", "銖", "斤", "升", "合", "枚", "個", "箇", "分", "尺", "把", "株", "莖", "雞子大", "斗")
 # 名称中自带数字的药物，避免被当成剂量切开
 HERBS_WITH_NUMERALS = ("五味子", "太一禹餘糧")
 # 字形规范化（OpenCC 输出中的异体字 → 常用繁体）
@@ -47,6 +47,7 @@ class FormulaBlock:
     herbs: list[HerbDose]
     preparation: str          # “右N味……”煎服法原文
     name_method: str          # 'heading' | 'inferred_last_mentioned'
+    indication: str = ""      # 附方标题后的主治文字（《金匮要略》附方）
 
 
 @dataclass
@@ -83,6 +84,11 @@ def parse_herb_line(line: str) -> list[HerbDose]:
             out.append(HerbDose(shared.group(1), "各" + shared.group(2), processing))
             pending = []
             continue
+        if tok.endswith("等分") and len(tok) > 2:          # “礬石等分”（无“各”字）
+            out += [HerbDose(n, "等分", p) for n, p in pending]
+            out.append(HerbDose(tok[:-2], "等分", processing))
+            pending = []
+            continue
         name, amount = _split_name_amount(tok)
         if not amount:
             pending.append((name, processing))
@@ -114,7 +120,7 @@ def _split_name_amount(tok: str) -> tuple[str, str]:
     return name, amount
 
 
-HAN = r"一-鿿"
+HAN = r"\u3400-\u4dbf\u4e00-\u9fff\U00020000-\U0002ebef"   # 含扩展 A/B（如“䗪”）
 NAME_TAILS = r"主之|下之|小和之|微發汗|發汗|攻之|和之"
 
 
@@ -154,19 +160,62 @@ def _formula_names_in(text: str, known: frozenset[str] = frozenset()) -> list[Fo
     return out
 
 
-def parse_clause(original: str, known: frozenset[str] = frozenset()) -> ClauseParse:
-    """original：某条“原文”部分（多段，空行分隔，繁体）。"""
+FORMULA_TAIL = r"(?:飲子|湯|散|丸|煎|酒|膏|飲|方)"
+ANNOTATED_HEADING = re.compile(rf"^([{HAN}]{{2,20}}?{FORMULA_TAIL})(?:（[^）]*）)?[　\s:：]+(.+)$", re.S)
+
+
+def _is_prep(s: str) -> bool:
+    return s.startswith(("右", "上")) and "味" in s[:6]
+
+
+def parse_clause(original: str, known: frozenset[str] = frozenset(),
+                 annotated_headings: bool = False) -> ClauseParse:
+    """original：某条“原文”部分（多段，空行分隔，繁体）。
+
+    annotated_headings：允许带括注的方名标题（“××湯方（小品云…）”）和附方标题
+    （“千金翼炙甘草湯（一云復脈湯）　治虛勞不足……”）。《伤寒论》保持关闭，
+    以保证其数据与评测题库的哈希不变。
+    """
     original = original.translate(CHAR_NORMALIZE)
     paras = [p.strip() for p in original.strip().split("\n\n") if p.strip()]
     text_parts: list[str] = []
     blocks: list[FormulaBlock] = []
     i = 0
     heading: str | None = None
+    indication = ""
     while i < len(paras):
         p = paras[i]
         nxt = paras[i + 1] if i + 1 < len(paras) else ""
-        if re.fullmatch(r"[一-鿿]{2,14}方", p.rstrip("。")):
-            heading = p.rstrip("。")[:-1]
+        head = p.rstrip("。")
+        if annotated_headings:
+            head = re.sub(r"（[^）]*）", "", head).strip()
+            m = re.match(rf"^([{HAN}]{{2,16}})方[、，](.+)$", head)
+            if m:                                   # “蛇床子散方、溫陰中坐藥。”
+                heading, indication = m.group(1), m.group(2)
+                i += 1
+                continue
+            if nxt.startswith(("右", "上")) and "味" in nxt[:6]:
+                first, _, rest = p.partition("　")
+                first = re.sub(r"（[^）]*）", "", first)
+                if rest and re.fullmatch(rf"[{HAN}]{{2,16}}{FORMULA_TAIL}", first) and parse_herb_line(rest):
+                    # “鼈甲煎丸方　鼈甲十二分（炙）……”“茯苓澤瀉湯（…）　茯苓半斤……”同行；药物炮制括注保留
+                    heading, p = (first[:-1] if first.endswith("方") else first), rest
+            m = ANNOTATED_HEADING.match(p)
+            after2 = paras[i + 2] if i + 2 < len(paras) else ""
+            if (m and not re.fullmatch(rf"[{HAN}]{{2,16}}方", head) and not _is_prep(nxt) and _is_prep(after2)
+                    and not re.search(rf"[{NUMERALS}](?:{'|'.join(UNITS)})", m.group(2)[:12])):
+                heading, indication = m.group(1), m.group(2).rstrip("。")
+                i += 1
+                continue
+        after = paras[i + 2] if i + 2 < len(paras) else ""
+        if (annotated_headings and re.fullmatch(rf"[{HAN}]{{2,16}}(?:湯|散|丸|煎)", head)
+                and after.startswith(("右", "上")) and "味" in after[:6]):
+            heading = head            # 不带“方”字的方名标题：“王不留行散”
+            i += 1
+            continue
+        max_len = 16 if annotated_headings else 14
+        if re.fullmatch(rf"[{HAN}]{{2,{max_len}}}方", head):
+            heading = head[:-1]
             i += 1
             continue
         if nxt.startswith(("右", "上")) and "味" in nxt[:6]:
@@ -174,8 +223,8 @@ def parse_clause(original: str, known: frozenset[str] = frozenset()) -> ClausePa
             shared = re.search(r"[右上][一二三四五六七八九十]+味、?(各[^、。]*?(?:分|兩|銖)|等分)", nxt)
             if shared and all(not h.amount_text for h in herbs):   # 剂量写在煎服法中：“右四味、各十分”“右三味、等分”
                 herbs = [HerbDose(h.herb, shared.group(1), h.processing) for h in herbs]
-            blocks.append(FormulaBlock(heading or "", herbs, nxt, "heading" if heading else ""))
-            heading = None
+            blocks.append(FormulaBlock(heading or "", herbs, nxt, "heading" if heading else "", indication))
+            heading, indication = None, ""
             i += 2
             continue
         if not blocks:

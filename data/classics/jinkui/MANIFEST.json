@@ -1,0 +1,48 @@
+{
+  "dataset": "金匱要略（新編金匱要略方論·四部叢刊本） 結構化數據",
+  "generated_at": "2026-12-08T02:01:20+00:00",
+  "source": {
+    "repo": "https://github.com/medicalcloud/kinkiyoryaku",
+    "commit": "0c156ef12407bdb99c721d717e88c0415923acea",
+    "attribution": "金匱要略（新編金匱要略方論）原文・注・現代語訳（Hideaki Takata） https://github.com/medicalcloud/kinkiyoryaku"
+  },
+  "license": "CC BY-SA 4.0（派生數據）；古籍原文為公有領域",
+  "conversion": "OpenCC jp2t（日本新字體→繁體）、t2s（繁體→簡體）",
+  "counts": {
+    "chapters": 25,
+    "clauses": 595,
+    "formulas": 178,
+    "herbs": 190,
+    "formulas_shared_with_shanghanlun": 32,
+    "fufang_with_attributed_source": 12,
+    "remedies_descriptive_title": 5,
+    "clauses_with_tongue": 8,
+    "unresolved_formula_blocks": [
+      "jinkui:sbck:04-006",
+      "jinkui:sbck:05-009",
+      "jinkui:sbck:07-018",
+      "jinkui:sbck:10-019",
+      "jinkui:sbck:10-021",
+      "jinkui:sbck:23-013",
+      "jinkui:sbck:24-088",
+      "jinkui:sbck:24-088",
+      "jinkui:sbck:25-013",
+      "jinkui:sbck:25-054",
+      "jinkui:sbck:25-074",
+      "jinkui:sbck:25-075"
+    ]
+  },
+  "notes": [
+    "全部自動抽取，needs_review=true。",
+    "劑量僅保留原文，不做現代克數折算；amount_text 為 null 表示原文未載。",
+    "條號為篇內條號（clause_id 含篇號），clause_seq 為全書順序號。",
+    "症狀詞表沿用《傷寒論》詞表，《金匱》雜病症狀覆蓋不全，待擴充。",
+    "第 23–25 篇（雜療方、禽獸魚蟲禁忌、果實菜穀禁忌）一併收錄；以描述性標題命名的療法記為 kind=remedy。",
+    "藥名保留底本寫法（如 黃耆/黃茋、防己/防巳）；規範化見 config/classics/herb_aliases.yaml。"
+  ],
+  "sha256": {
+    "clauses.jsonl": "568cd5d425bbedc966e6f34f1c935c099d6e6b40b2ced648454c226de13882cc",
+    "formulas.jsonl": "cf9a4c2108d5a2e63d77e2d082d408b1856e4ffa2e5a8f2e36a5f913796fc224",
+    "herbs.jsonl": "f0433ac7e4fac493e0a43416c1a89878ba42c3228ddd536d2edadcc1ef42f046"
+  }
+}
