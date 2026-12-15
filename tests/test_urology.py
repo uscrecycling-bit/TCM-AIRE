@@ -34,11 +34,12 @@ def test_kidney_yang_not_damp_heat():
 
 def test_red_flags():
     c = CaseInput("s", modalities=["问"], narrative="发热，恶寒，会阴胀痛，尿道灼热。")
-    assert any("急性前列腺炎" in m for m in U.run(c).outputs["red_flags"])
+    o = U.run(c).outputs
+    assert o["urgent"] and o["red_flags"][0]["level"] == "urgent"
     c = CaseInput("s", modalities=["问"], narrative="眼睛痛，射精痛，精液发黄。")
-    assert any("葡萄膜炎" in m for m in U.run(c).outputs["red_flags"])
+    assert any("葡萄膜炎" in f["msg"] and f["level"] == "soon" for f in U.run(c).outputs["red_flags"])
     c = CaseInput("s", modalities=["问"], narrative="血精。")
-    assert any("血精" in m for m in U.run(c).outputs["red_flags"])
+    assert any("血精" in f["msg"] and f["level"] == "check" for f in U.run(c).outputs["red_flags"])
     assert U.run(damp_heat_prostate()).outputs["red_flags"] == []
 
 
@@ -56,3 +57,23 @@ def test_missing_modalities_and_status():
     o = U.run(damp_heat_prostate()).outputs
     assert o["missing_modalities"] == ["闻", "切"]
     assert o["status"].startswith("draft")
+
+
+def test_urgent_flags_and_abstain():
+    o = U.run(CaseInput("s", modalities=["问"], narrative="睾丸坠胀，突发剧痛。")).outputs
+    assert o["urgent"] and "睾丸扭转" in o["red_flags"][0]["msg"]
+    o = U.run(CaseInput("s", modalities=["问"], narrative="眼痛，视物模糊。")).outputs
+    assert o["urgent"]
+    o = U.run(CaseInput("s", modalities=["问"], narrative="今天天氣不錯。")).outputs
+    assert o["abstained"] and o["syndromes"] == [] and o["reference_formulas"] == []
+
+
+def test_modern_differential_separate_and_cp_is_exclusion():
+    o = U.run(damp_heat_prostate()).outputs
+    assert "排除性诊断" in o["modern_differential"]["note"]
+    assert "精濁" in [d["disease"] for d in o["diseases"]]
+
+
+def test_shl_223_319_not_mixed():
+    f = next(f for f in U.knowledge()["formulas"] if f["name"] == "豬苓湯")
+    assert "223（" in f["src"] and "319（" in f["src"] and "不可混寫" in f["basis"]

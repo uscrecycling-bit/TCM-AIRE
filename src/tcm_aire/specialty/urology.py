@@ -70,12 +70,15 @@ def reference_formulas(top_syndromes: list[str], disease_names: list[str]) -> li
     return out, [c["msg"] for c in cautions]
 
 
-def red_flags(terms: set[str]) -> list[str]:
-    msgs = []
+LEVELS = {"urgent": 0, "soon": 1, "check": 2}
+
+
+def red_flags(terms: set[str]) -> list[dict]:
+    out = []
     for r in knowledge()["red_flags"]:
         if set(r["any"]) & terms and (not r.get("with_any") or set(r["with_any"]) & terms):
-            msgs.append(r["msg"])
-    return msgs
+            out.append({"level": r["level"], "msg": r["msg"]})
+    return sorted(out, key=lambda x: LEVELS[x["level"]])
 
 
 def run(case: CaseInput, top: int = 3) -> ModuleResult:
@@ -84,12 +87,18 @@ def run(case: CaseInput, top: int = 3) -> ModuleResult:
     dz = diseases(terms)
     sy = syndromes(res.support)
     lead = [r["syndrome"] for r in sy if r["key_met"]][:top]
+    flags = red_flags(terms)
+    if not res.recognized:                      # 无可识别证据：拒答而不是猜
+        lead, sy = [], []
     formulas, cautions = reference_formulas(lead, [d["disease"] for d in dz])
     missing = case.missing_modalities
     outputs = {
-        "red_flags": red_flags(terms),
+        "red_flags": flags,                     # 安全门：先于证型与方证
+        "urgent": any(f["level"] == "urgent" for f in flags),
+        "modern_differential": knowledge()["modern_differential"],
         "diseases": dz,
         "syndromes": sy[:top + 2],
+        "abstained": not lead,
         "zhifa": list(dict.fromkeys(z for r in sy if r["syndrome"] in lead for z in r["zhifa"])),
         "reference_formulas": formulas,
         "classical_cautions": cautions,
