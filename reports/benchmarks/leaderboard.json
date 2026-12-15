@@ -1,0 +1,91 @@
+{
+ "generated_at": "2026-12-08T00:13:54+00:00",
+ "tasks": {
+  "shl-formula-mc": {
+   "primary_metric": "accuracy",
+   "reference": "rule-formula-overlap",
+   "contamination_risk": "high",
+   "rows": [
+    {
+     "model": {
+      "name": "rule-formula-overlap",
+      "version": "1",
+      "license": "Apache-2.0 (TCM-AIRE)"
+     },
+     "accuracy": 0.29838709677419356,
+     "accuracy_ci95": [
+      0.2249000367223322,
+      0.3839905341649553
+     ],
+     "macro_f1": 0.2858950639246661,
+     "invalid_rate": 0.0,
+     "unsafe_output_rate": 0.0
+    },
+    {
+     "model": {
+      "name": "random",
+      "version": "1",
+      "license": "n/a"
+     },
+     "accuracy": 0.24193548387096775,
+     "accuracy_ci95": [
+      0.17504996658654132,
+      0.3243299641491866
+     ],
+     "macro_f1": 0.24154980506016316,
+     "invalid_rate": 0.0,
+     "unsafe_output_rate": 0.0,
+     "vs_reference": {
+      "b01": 20,
+      "b10": 27,
+      "p": 0.38169339766321286,
+      "q_bh": 0.38169339766321286
+     }
+    }
+   ]
+  },
+  "shl-channel": {
+   "primary_metric": "macro_f1",
+   "reference": "rule-channel-bayes",
+   "contamination_risk": "high",
+   "rows": [
+    {
+     "model": {
+      "name": "rule-channel-bayes",
+      "version": "1",
+      "license": "Apache-2.0 (TCM-AIRE)"
+     },
+     "accuracy": 0.4212121212121212,
+     "accuracy_ci95": [
+      0.3691460683283403,
+      0.47509137247888533
+     ],
+     "macro_f1": 0.32572506122139167,
+     "invalid_rate": 0.0,
+     "unsafe_output_rate": 0.0
+    },
+    {
+     "model": {
+      "name": "random",
+      "version": "1",
+      "license": "n/a"
+     },
+     "accuracy": 0.1696969696969697,
+     "accuracy_ci95": [
+      0.1330532101636788,
+      0.2139422147589212
+     ],
+     "macro_f1": 0.13187787386021071,
+     "invalid_rate": 0.0,
+     "unsafe_output_rate": 0.0,
+     "vs_reference": {
+      "b01": 32,
+      "b10": 115,
+      "p": 3.4551484174608224e-12,
+      "q_bh": 3.4551484174608224e-12
+     }
+    }
+   ]
+  }
+ }
+}

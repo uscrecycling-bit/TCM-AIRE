@@ -1,0 +1,71 @@
+# 统一评测：手动触发。默认跑两个内置基线；填 registry 则评测 config/models.yaml 中已核实授权的模型。
+# 模型须部署为 GitHub Runner 可访问的 OpenAI 兼容接口；密钥放在仓库 Secrets 的 TCM_MODEL_API_KEY。
+# 结果以 PR 提交，不直推 main，不改变任何模型状态。
+name: Benchmark
+
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        type: choice
+        options: [all, shl-formula-mc, shl-channel]
+        default: all
+      registry:
+        description: "config/models.yaml 中的模型名（留空 = 只跑内置基线）"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: benchmark
+  cancel-in-progress: false
+
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - name: Run benchmark
+        env:
+          IN_TASK: ${{ inputs.task }}
+          IN_REGISTRY: ${{ inputs.registry }}
+          TCM_MODEL_API_KEY: ${{ secrets.TCM_MODEL_API_KEY }}
+        run: |
+          if [ "$IN_TASK" = "all" ]; then TASKS="shl-formula-mc shl-channel"; else TASKS="$IN_TASK"; fi
+          for t in $TASKS; do
+            if [ -z "$IN_REGISTRY" ]; then
+              python -m tcm_aire.benchmark run --task "$t" --model random
+              python -m tcm_aire.benchmark run --task "$t" --model rule
+            else
+              python -m tcm_aire.benchmark run --task "$t" --registry "$IN_REGISTRY"
+            fi
+          done
+          python -m tcm_aire.benchmark leaderboard
+      - name: Privacy scan on reports
+        run: python -m tcm_aire.privacy.phi_scanner reports
+      - run: python scripts/build_dashboard.py
+      - name: Open PR with results
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IN_REGISTRY: ${{ inputs.registry }}
+        run: |
+          NAME="${IN_REGISTRY:-baselines}"
+          BR="auto/benchmark/${NAME//[^A-Za-z0-9._-]/_}-$(date -u +%Y%m%d-%H%M)"
+          git config user.name  "tcm-aire-bot"
+          git config user.email "tcm-aire-bot@users.noreply.github.com"
+          git checkout -b "$BR"
+          git add reports dashboard
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data(validation): benchmark $NAME $(date -u +%F)"
+          git push origin "$BR"
+          gh label create automated --color BFD4F2 --force >/dev/null 2>&1 || true
+          gh pr create --base main --head "$BR" --title "[auto] benchmark $NAME $(date -u +%F)" \
+            --body "统一评测结果（研究用途）。仅报告与看板更新，不改变任何模型状态。" --label automated

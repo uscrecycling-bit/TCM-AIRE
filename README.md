@@ -53,6 +53,7 @@ python scripts/build_dashboard.py           # 生成 dashboard/index.html
 - [数据库结构](database/schema/001_core.sql)
 - [V1.0 独立复查请求](docs/review/REVIEW_REQUEST_V1.0.md)
 - [舌象图像模块设计](docs/design/TONGUE_IMAGE_V1.md)
+- [统一评测框架](docs/design/EVALUATION_V1.md)
 
 ## 模型生命周期（核心安全机制）
 

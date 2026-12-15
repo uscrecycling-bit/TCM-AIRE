@@ -1,0 +1,33 @@
+# 外部模型登记。只有 license_status: verified 的模型才允许进入评测（runner 强制检查）。
+# 接入方式：把模型部署成 OpenAI 兼容接口（vLLM: `vllm serve <模型>`；Ollama；LM Studio；云服务），
+# 填写 base_url / model。密钥只通过环境变量传入（api_key_env），不得写在本文件。
+# 训练用途另需核对：许可证是否允许用其输出训练其他模型（蒸馏）。
+
+models:
+  shizhengpt-32b-vl:
+    source: https://huggingface.co/FreedomIntelligence/ShizhenGPT-32B-VL
+    license: Apache-2.0
+    license_status: verified
+    base_model: Qwen2.5-32B
+    modalities: [text, image]
+    base_url: http://localhost:8000/v1
+    model: FreedomIntelligence/ShizhenGPT-32B-VL
+    version: hf-main
+    allows_distillation: true     # Apache-2.0
+  qwen2.5-vl-7b-instruct:
+    source: https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct
+    license: Apache-2.0
+    license_status: verified
+    modalities: [text, image]
+    base_url: http://localhost:8000/v1
+    model: Qwen/Qwen2.5-VL-7B-Instruct
+    version: hf-main
+    allows_distillation: true
+    note: 通用模型对照组（非中医专用）
+
+  # —— 待核实（不可运行）——
+  shizhengpt-7b-omni: {source: https://huggingface.co/FreedomIntelligence, license_status: pending, note: 7B 各版本许可证待逐一核对}
+  biancang-qwen2.5-7b: {source: https://github.com/QLU-NLP/BianCang, license_status: pending, note: 训练数据含真实医院病历构建的指令数据，需核对授权}
+  zhongjing: {source: https://github.com/pariskang/CMLM-ZhongJing, license_status: pending, note: Baichuan2 基座许可证有附加条款}
+  baize-tcm: {source: Awesome-TCM-LLM 合集, license_status: pending, note: 参数规模与许可证未查到}
+  tcmchat: {source: https://huggingface.co/ZJUFanLab/TCMChat-600k, license_status: pending, note: Baichuan2 基座}

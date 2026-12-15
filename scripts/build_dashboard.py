@@ -66,6 +66,25 @@ def knowledge() -> str:
     return rows or "<tr><td colspan='6' class='muted'>尚無知識數據</td></tr>"
 
 
+def bench() -> str:
+    f = ROOT / "reports" / "benchmarks" / "leaderboard.json"
+    if not f.exists():
+        return "<p class='muted'>尚无评测结果</p>"
+    b = json.loads(f.read_text(encoding="utf-8"))
+    out = ""
+    for task, v in b["tasks"].items():
+        rows = "".join(
+            f"<tr><td>{esc(r['model']['name'])}</td><td>{r['accuracy']:.3f}</td>"
+            f"<td>{r['accuracy_ci95'][0]:.2f}–{r['accuracy_ci95'][1]:.2f}</td><td>{r['macro_f1']:.3f}</td>"
+            f"<td>{esc(r['model']['license'])}</td>"
+            f"<td>{'参照' if 'vs_reference' not in r else 'q=' + format(r['vs_reference']['q_bh'], '.3g')}</td></tr>"
+            for r in v["rows"])
+        out += (f"<h3>{esc(task)} <span class='muted'>主指标 {esc(v['primary_metric'])} · 数据污染风险 "
+                f"{esc(v['contamination_risk'])}</span></h3><table><tr><th>模型</th><th>准确率</th><th>95% CI</th>"
+                f"<th>Macro-F1</th><th>许可证</th><th>与参照基线差异</th></tr>{rows}</table>")
+    return out
+
+
 def esc(x: object) -> str:
     return html.escape(str(x))
 
@@ -121,6 +140,7 @@ table{{width:100%;border-collapse:collapse;background:var(--card);border:1px sol
 <main>
 <h2>自动研究任务</h2><div class="grid">{cards}</div>
 <h2>模型注册表</h2><table><tr><th>模型</th><th>版本</th><th>模块</th><th>状态</th><th>生效</th></tr>{mrows}</table>
+<h2>模型评测排行榜</h2>{bench()}
 <h2>知识库</h2><table><tr><th>数据集</th><th>条文</th><th>方剂</th><th>药物</th><th>授权</th><th>状态</th></tr>{knowledge()}</table>
 <h2>模块</h2><table><tr><th>#</th><th>模块</th><th>包</th><th>版本</th></tr>{mods}</table>
 </main></body></html>"""
