@@ -37,15 +37,23 @@ class Lexicon:
     pulse: dict[str, dict[str, float]]
 
 
+EXTRA_LEXICONS = (ROOT / "config" / "lexicon" / "symptoms_urology.yaml",)   # 专科补充词表，同名术语后者覆盖
+
+
 @lru_cache(maxsize=1)
-def lexicon(path: Path = LEXICON) -> Lexicon:
-    d = yaml.safe_load(path.read_text(encoding="utf-8"))
-    a2t, tw = {}, {}
-    for t in d["terms"]:
-        tw[t["zh"]] = t["w"]
-        for a in [t["zh"], *t.get("aliases", [])]:
-            a2t[a] = t["zh"]
-    return Lexicon(a2t, tw, d["tongue"], d["pulse"])
+def lexicon() -> Lexicon:
+    a2t, tw, tongue, pulse = {}, {}, {}, {}
+    for path in (LEXICON, *EXTRA_LEXICONS):
+        if not path.exists():
+            continue
+        d = yaml.safe_load(path.read_text(encoding="utf-8"))
+        for t in d.get("terms", []):
+            tw[t["zh"]] = t["w"]
+            for a in [t["zh"], *t.get("aliases", [])]:
+                a2t[a] = t["zh"]
+        tongue.update(d.get("tongue") or {})
+        pulse.update(d.get("pulse") or {})
+    return Lexicon(a2t, tw, tongue, pulse)
 
 
 @dataclass
