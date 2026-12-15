@@ -5,7 +5,7 @@ daily:
   - math_regression          # 数学库数值回归
   - schema_check             # 数据库结构自检
   - phi_scan                 # 数据目录隐私扫描
-  - literature_collect       # 公开文献增量采集（V1.1：PubMed/CNKI 开放元数据）
+  - literature_collect       # 下载已登记的古籍修订，校验并生成来源回执
   - knowledge_consistency    # 知识库一致性：孤立术语、缺失出处
 
 weekly:
