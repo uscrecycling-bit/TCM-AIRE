@@ -1,0 +1,17 @@
+# 统一换行符为 LF：数据文件的 SHA-256 预登记（MANIFEST、评测题库）要求所有平台字节一致。
+# Windows 上 Git 的 autocrlf 会把 LF 改成 CRLF，导致校验值不一致。
+* text=auto eol=lf
+
+*.jsonl text eol=lf
+*.json  text eol=lf
+*.yaml  text eol=lf
+*.yml   text eol=lf
+*.sql   text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+
+*.sqlite binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.zip    binary
