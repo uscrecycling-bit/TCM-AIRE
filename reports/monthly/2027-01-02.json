@@ -1,0 +1,42 @@
+{
+  "cadence": "monthly",
+  "generated_at": "2027-01-02T02:03:28+00:00",
+  "ok": true,
+  "results": [
+    {
+      "ok": true,
+      "task": "math_regression",
+      "seconds": 0.014
+    },
+    {
+      "ok": true,
+      "tables": 31,
+      "task": "schema_check",
+      "seconds": 0.02
+    },
+    {
+      "ok": true,
+      "findings": 0,
+      "task": "phi_scan",
+      "seconds": 0.315
+    },
+    {
+      "ok": true,
+      "note": "full_validation: V1.0 骨架，V1.1+ 接入",
+      "task": "full_validation",
+      "seconds": 0.0
+    },
+    {
+      "ok": true,
+      "note": "drift_analysis: V1.0 骨架，V1.1+ 接入",
+      "task": "drift_analysis",
+      "seconds": 0.0
+    },
+    {
+      "ok": true,
+      "note": "upgrade_proposal: V1.0 骨架，V1.1+ 接入",
+      "task": "upgrade_proposal",
+      "seconds": 0.0
+    }
+  ]
+}
